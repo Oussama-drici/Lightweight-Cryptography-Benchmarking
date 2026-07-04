@@ -1,0 +1,292 @@
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: C:\Users\DELLLA~1\AppData\Local\Temp\ccO38hVZ.ltrans0.ltrans.o: in function `.Ldebug_info0':
+<artificial>:(.debug_info+0x59): undefined reference to `experiment_timing.cpp.74aefc4d'
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: <artificial>:(.debug_info+0x6c): undefined reference to `experiment_timing.cpp.74aefc4d'
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: <artificial>:(.debug_info+0x73): undefined reference to `experiment_timing.cpp.74aefc4d'
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: <artificial>:(.debug_info+0x80): undefined reference to `experiment_timing.cpp.74aefc4d'
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: <artificial>:(.debug_info+0x8b): undefined reference to `experiment_timing.cpp.74aefc4d'
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: C:\Users\DELLLA~1\AppData\Local\Temp\ccO38hVZ.ltrans0.ltrans.o:<artificial>:(.debug_info+0x9e): more undefined references to `experiment_timing.cpp.74aefc4d' follow
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: C:\Users\DELLLA~1\AppData\Local\Temp\ccO38hVZ.ltrans0.ltrans.o: in function `.Ldebug_info0':
+<artificial>:(.debug_info+0x1db): undefined reference to `encrypt.c.23040df1'
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: <artificial>:(.debug_info+0x1ee): undefined reference to `encrypt.c.23040df1'
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: <artificial>:(.debug_info+0x1f7): undefined reference to `encrypt.c.23040df1'
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: <artificial>:(.debug_info+0x1fe): undefined reference to `encrypt.c.23040df1'
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: <artificial>:(.debug_info+0x205): undefined reference to `encrypt.c.23040df1'
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: C:\Users\DELLLA~1\AppData\Local\Temp\ccO38hVZ.ltrans0.ltrans.o:<artificial>:(.debug_info+0x20e): more undefined references to `encrypt.c.23040df1' follow
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: C:\Users\DELLLA~1\AppData\Local\Temp\ccO38hVZ.ltrans0.ltrans.o: in function `.Ldebug_info0':
+<artificial>:(.debug_info+0x298): undefined reference to `arduino_main.cpp.5dbf14d7'
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: <artificial>:(.debug_info+0x867): undefined reference to `experiment_timing.cpp.74aefc4d'
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: <artificial>:(.debug_info+0x87a): undefined reference to `experiment_timing.cpp.74aefc4d'
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: <artificial>:(.debug_info+0x883): undefined reference to `experiment_timing.cpp.74aefc4d'
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: <artificial>:(.debug_info+0x89c): undefined reference to `experiment_timing.cpp.74aefc4d'
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: <artificial>:(.debug_info+0x8a9): undefined reference to `experiment_timing.cpp.74aefc4d'
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: C:\Users\DELLLA~1\AppData\Local\Temp\ccO38hVZ.ltrans0.ltrans.o:<artificial>:(.debug_info+0x8b2): more undefined references to `experiment_timing.cpp.74aefc4d' follow
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: C:\Users\DELLLA~1\AppData\Local\Temp\ccO38hVZ.ltrans0.ltrans.o: in function `.Ldebug_info0':
+<artificial>:(.debug_info+0x23ae): undefined reference to `arduino_main.cpp.5dbf14d7'
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: <artificial>:(.debug_info+0x23c1): undefined reference to `arduino_main.cpp.5dbf14d7'
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: <artificial>:(.debug_info+0x23cd): undefined reference to `arduino_main.cpp.5dbf14d7'
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: <artificial>:(.debug_info+0x247a): undefined reference to `arduino_main.cpp.5dbf14d7'
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: <artificial>:(.debug_info+0x2483): undefined reference to `arduino_main.cpp.5dbf14d7'
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: C:\Users\DELLLA~1\AppData\Local\Temp\ccO38hVZ.ltrans0.ltrans.o:<artificial>:(.debug_info+0x2488): more undefined references to `arduino_main.cpp.5dbf14d7' follow
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: C:\Users\DELLLA~1\AppData\Local\Temp\ccO38hVZ.ltrans0.ltrans.o: in function `.Ldebug_info0':
+<artificial>:(.debug_info+0x254f): undefined reference to `experiment_timing.cpp.74aefc4d'
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: <artificial>:(.debug_info+0x2562): undefined reference to `experiment_timing.cpp.74aefc4d'
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: <artificial>:(.debug_info+0x2567): undefined reference to `arduino_main.cpp.5dbf14d7'
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: <artificial>:(.debug_info+0x257b): undefined reference to `experiment_timing.cpp.74aefc4d'
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: <artificial>:(.debug_info+0x2584): undefined reference to `experiment_timing.cpp.74aefc4d'
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: <artificial>:(.debug_info+0x25ac): undefined reference to `experiment_timing.cpp.74aefc4d'
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: <artificial>:(.debug_info+0x25c0): undefined reference to `experiment_timing.cpp.74aefc4d'
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: <artificial>:(.debug_info+0x25c5): undefined reference to `experiment_timing.cpp.74aefc4d'
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: <artificial>:(.debug_info+0x25ed): undefined reference to `utils.cpp.837861b7'
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: <artificial>:(.debug_info+0x2601): undefined reference to `utils.cpp.837861b7'
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: <artificial>:(.debug_info+0x2606): undefined reference to `utils.cpp.837861b7'
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: <artificial>:(.debug_info+0x2628): undefined reference to `experiment_timing.cpp.74aefc4d'
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: <artificial>:(.debug_info+0x263c): undefined reference to `experiment_timing.cpp.74aefc4d'
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: <artificial>:(.debug_info+0x2645): undefined reference to `experiment_timing.cpp.74aefc4d'
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: <artificial>:(.debug_info+0x266d): undefined reference to `experiment_timing.cpp.74aefc4d'
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: <artificial>:(.debug_info+0x2681): undefined reference to `experiment_timing.cpp.74aefc4d'
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: C:\Users\DELLLA~1\AppData\Local\Temp\ccO38hVZ.ltrans0.ltrans.o:<artificial>:(.debug_info+0x268a): more undefined references to `experiment_timing.cpp.74aefc4d' follow
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: C:\Users\DELLLA~1\AppData\Local\Temp\ccO38hVZ.ltrans0.ltrans.o: in function `.Ldebug_info0':
+<artificial>:(.debug_info+0x26b2): undefined reference to `utils.cpp.837861b7'
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: <artificial>:(.debug_info+0x26c6): undefined reference to `utils.cpp.837861b7'
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: <artificial>:(.debug_info+0x26cb): undefined reference to `utils.cpp.837861b7'
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: <artificial>:(.debug_info+0x26ed): undefined reference to `experiment_timing.cpp.74aefc4d'
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: <artificial>:(.debug_info+0x2701): undefined reference to `experiment_timing.cpp.74aefc4d'
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: <artificial>:(.debug_info+0x270a): undefined reference to `experiment_timing.cpp.74aefc4d'
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: <artificial>:(.debug_info+0x2732): undefined reference to `arduino_main.cpp.5dbf14d7'
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: <artificial>:(.debug_info+0x2746): undefined reference to `experiment_timing.cpp.74aefc4d'
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: <artificial>:(.debug_info+0x274f): undefined reference to `experiment_timing.cpp.74aefc4d'
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: <artificial>:(.debug_info+0x2777): undefined reference to `experiment_timing.cpp.74aefc4d'
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: <artificial>:(.debug_info+0x278b): undefined reference to `experiment_timing.cpp.74aefc4d'
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: <artificial>:(.debug_info+0x2794): undefined reference to `experiment_timing.cpp.74aefc4d'
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: C:\Users\DELLLA~1\AppData\Local\Temp\ccO38hVZ.ltrans0.ltrans.o:<artificial>:(.debug_info+0x27bc): more undefined references to `experiment_timing.cpp.74aefc4d' follow
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: C:\Users\DELLLA~1\AppData\Local\Temp\ccO38hVZ.ltrans0.ltrans.o: in function `.Ldebug_info0':
+<artificial>:(.debug_info+0x2801): undefined reference to `utils.cpp.837861b7'
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: <artificial>:(.debug_info+0x2815): undefined reference to `utils.cpp.837861b7'
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: <artificial>:(.debug_info+0x281a): undefined reference to `utils.cpp.837861b7'
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: <artificial>:(.debug_info+0x283c): undefined reference to `experiment_timing.cpp.74aefc4d'
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: <artificial>:(.debug_info+0x2850): undefined reference to `experiment_timing.cpp.74aefc4d'
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: <artificial>:(.debug_info+0x2859): undefined reference to `experiment_timing.cpp.74aefc4d'
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: <artificial>:(.debug_info+0x2881): undefined reference to `experiment_timing.cpp.74aefc4d'
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: <artificial>:(.debug_info+0x2895): undefined reference to `experiment_timing.cpp.74aefc4d'
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: C:\Users\DELLLA~1\AppData\Local\Temp\ccO38hVZ.ltrans0.ltrans.o:<artificial>:(.debug_info+0x289a): more undefined references to `experiment_timing.cpp.74aefc4d' follow
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: C:\Users\DELLLA~1\AppData\Local\Temp\ccO38hVZ.ltrans0.ltrans.o: in function `.Ldebug_info0':
+<artificial>:(.debug_info+0x28c2): undefined reference to `utils.cpp.837861b7'
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: <artificial>:(.debug_info+0x28d6): undefined reference to `utils.cpp.837861b7'
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: <artificial>:(.debug_info+0x28db): undefined reference to `utils.cpp.837861b7'
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: <artificial>:(.debug_info+0x28fd): undefined reference to `experiment_timing.cpp.74aefc4d'
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: <artificial>:(.debug_info+0x2911): undefined reference to `experiment_timing.cpp.74aefc4d'
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: <artificial>:(.debug_info+0x291a): undefined reference to `experiment_timing.cpp.74aefc4d'
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: <artificial>:(.debug_info+0x2942): undefined reference to `experiment_timing.cpp.74aefc4d'
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: <artificial>:(.debug_info+0x2956): undefined reference to `experiment_timing.cpp.74aefc4d'
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: C:\Users\DELLLA~1\AppData\Local\Temp\ccO38hVZ.ltrans0.ltrans.o:<artificial>:(.debug_info+0x295b): more undefined references to `experiment_timing.cpp.74aefc4d' follow
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: C:\Users\DELLLA~1\AppData\Local\Temp\ccO38hVZ.ltrans0.ltrans.o: in function `.Ldebug_info0':
+<artificial>:(.debug_info+0x2983): undefined reference to `utils.cpp.837861b7'
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: <artificial>:(.debug_info+0x2997): undefined reference to `utils.cpp.837861b7'
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: <artificial>:(.debug_info+0x299c): undefined reference to `utils.cpp.837861b7'
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: <artificial>:(.debug_info+0x29be): undefined reference to `experiment_timing.cpp.74aefc4d'
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: <artificial>:(.debug_info+0x29d2): undefined reference to `experiment_timing.cpp.74aefc4d'
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: <artificial>:(.debug_info+0x29db): undefined reference to `experiment_timing.cpp.74aefc4d'
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: <artificial>:(.debug_info+0x2a03): undefined reference to `experiment_timing.cpp.74aefc4d'
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: <artificial>:(.debug_info+0x2a17): undefined reference to `experiment_timing.cpp.74aefc4d'
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: C:\Users\DELLLA~1\AppData\Local\Temp\ccO38hVZ.ltrans0.ltrans.o:<artificial>:(.debug_info+0x2a1c): more undefined references to `experiment_timing.cpp.74aefc4d' follow
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: C:\Users\DELLLA~1\AppData\Local\Temp\ccO38hVZ.ltrans0.ltrans.o: in function `.Ldebug_info0':
+<artificial>:(.debug_info+0x2a44): undefined reference to `utils.cpp.837861b7'
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: <artificial>:(.debug_info+0x2a58): undefined reference to `utils.cpp.837861b7'
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: <artificial>:(.debug_info+0x2a5d): undefined reference to `utils.cpp.837861b7'
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: <artificial>:(.debug_info+0x2a7f): undefined reference to `utils.cpp.837861b7'
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: <artificial>:(.debug_info+0x2a8f): undefined reference to `utils.cpp.837861b7'
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: C:\Users\DELLLA~1\AppData\Local\Temp\ccO38hVZ.ltrans0.ltrans.o:<artificial>:(.debug_info+0x2a94): more undefined references to `utils.cpp.837861b7' follow
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: C:\Users\DELLLA~1\AppData\Local\Temp\ccO38hVZ.ltrans0.ltrans.o: in function `.Ldebug_info0':
+<artificial>:(.debug_info+0x2ff0): undefined reference to `experiment_timing.cpp.74aefc4d'
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: <artificial>:(.debug_info+0x3003): undefined reference to `experiment_timing.cpp.74aefc4d'
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: <artificial>:(.debug_info+0x3009): undefined reference to `experiment_timing.cpp.74aefc4d'
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: <artificial>:(.debug_info+0x300f): undefined reference to `experiment_timing.cpp.74aefc4d'
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: <artificial>:(.debug_info+0x3015): undefined reference to `experiment_timing.cpp.74aefc4d'
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: C:\Users\DELLLA~1\AppData\Local\Temp\ccO38hVZ.ltrans0.ltrans.o:<artificial>:(.debug_info+0x301e): more undefined references to `experiment_timing.cpp.74aefc4d' follow
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: C:\Users\DELLLA~1\AppData\Local\Temp\ccO38hVZ.ltrans0.ltrans.o: in function `.Ldebug_info0':
+<artificial>:(.debug_info+0x30da): undefined reference to `utils.cpp.837861b7'
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: <artificial>:(.debug_info+0x30ee): undefined reference to `utils.cpp.837861b7'
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: <artificial>:(.debug_info+0x30f3): undefined reference to `utils.cpp.837861b7'
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: <artificial>:(.debug_info+0x3115): undefined reference to `experiment_timing.cpp.74aefc4d'
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: <artificial>:(.debug_info+0x3122): undefined reference to `experiment_timing.cpp.74aefc4d'
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: <artificial>:(.debug_info+0x312b): undefined reference to `experiment_timing.cpp.74aefc4d'
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: <artificial>:(.debug_info+0x3134): undefined reference to `experiment_timing.cpp.74aefc4d'
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: <artificial>:(.debug_info+0x313d): undefined reference to `experiment_timing.cpp.74aefc4d'
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: C:\Users\DELLLA~1\AppData\Local\Temp\ccO38hVZ.ltrans0.ltrans.o:<artificial>:(.debug_info+0x3151): more undefined references to `experiment_timing.cpp.74aefc4d' follow
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: C:\Users\DELLLA~1\AppData\Local\Temp\ccO38hVZ.ltrans0.ltrans.o: in function `.Ldebug_info0':
+<artificial>:(.debug_info+0x32a7): undefined reference to `utils.cpp.837861b7'
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: <artificial>:(.debug_info+0x32bb): undefined reference to `utils.cpp.837861b7'
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: <artificial>:(.debug_info+0x32c0): undefined reference to `utils.cpp.837861b7'
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: <artificial>:(.debug_info+0x32df): undefined reference to `experiment_timing.cpp.74aefc4d'
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: <artificial>:(.debug_info+0x32f3): undefined reference to `experiment_timing.cpp.74aefc4d'
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: <artificial>:(.debug_info+0x32fc): undefined reference to `experiment_timing.cpp.74aefc4d'
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: <artificial>:(.debug_info+0x3324): undefined reference to `experiment_timing.cpp.74aefc4d'
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: <artificial>:(.debug_info+0x3338): undefined reference to `experiment_timing.cpp.74aefc4d'
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: C:\Users\DELLLA~1\AppData\Local\Temp\ccO38hVZ.ltrans0.ltrans.o:<artificial>:(.debug_info+0x3341): more undefined references to `experiment_timing.cpp.74aefc4d' follow
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: C:\Users\DELLLA~1\AppData\Local\Temp\ccO38hVZ.ltrans0.ltrans.o: in function `.Ldebug_info0':
+<artificial>:(.debug_info+0x3691): undefined reference to `utils.cpp.837861b7'
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: <artificial>:(.debug_info+0x36a5): undefined reference to `utils.cpp.837861b7'
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: <artificial>:(.debug_info+0x36aa): undefined reference to `utils.cpp.837861b7'
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: <artificial>:(.debug_info+0x36c5): undefined reference to `experiment_timing.cpp.74aefc4d'
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: <artificial>:(.debug_info+0x36d9): undefined reference to `experiment_timing.cpp.74aefc4d'
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: <artificial>:(.debug_info+0x36de): undefined reference to `experiment_timing.cpp.74aefc4d'
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: <artificial>:(.debug_info+0x36eb): undefined reference to `experiment_timing.cpp.74aefc4d'
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: <artificial>:(.debug_info+0x370e): undefined reference to `experiment_timing.cpp.74aefc4d'
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: C:\Users\DELLLA~1\AppData\Local\Temp\ccO38hVZ.ltrans0.ltrans.o:<artificial>:(.debug_info+0x371f): more undefined references to `experiment_timing.cpp.74aefc4d' follow
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: C:\Users\DELLLA~1\AppData\Local\Temp\ccO38hVZ.ltrans0.ltrans.o: in function `.Ldebug_info0':
+<artificial>:(.debug_info+0x3ae9): undefined reference to `utils.cpp.837861b7'
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: <artificial>:(.debug_info+0x3afd): undefined reference to `utils.cpp.837861b7'
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: <artificial>:(.debug_info+0x3b02): undefined reference to `utils.cpp.837861b7'
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: <artificial>:(.debug_info+0x3b24): undefined reference to `experiment_timing.cpp.74aefc4d'
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: <artificial>:(.debug_info+0x3b31): undefined reference to `experiment_timing.cpp.74aefc4d'
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: <artificial>:(.debug_info+0x3b3a): undefined reference to `experiment_timing.cpp.74aefc4d'
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: <artificial>:(.debug_info+0x3b43): undefined reference to `experiment_timing.cpp.74aefc4d'
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: <artificial>:(.debug_info+0x3b4c): undefined reference to `experiment_timing.cpp.74aefc4d'
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: C:\Users\DELLLA~1\AppData\Local\Temp\ccO38hVZ.ltrans0.ltrans.o:<artificial>:(.debug_info+0x3b59): more undefined references to `experiment_timing.cpp.74aefc4d' follow
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: C:\Users\DELLLA~1\AppData\Local\Temp\ccO38hVZ.ltrans0.ltrans.o: in function `.Ldebug_info0':
+<artificial>:(.debug_info+0x3dea): undefined reference to `utils.cpp.837861b7'
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: <artificial>:(.debug_info+0x3dfe): undefined reference to `utils.cpp.837861b7'
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: <artificial>:(.debug_info+0x3e03): undefined reference to `utils.cpp.837861b7'
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: <artificial>:(.debug_info+0x3e1e): undefined reference to `experiment_timing.cpp.74aefc4d'
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: <artificial>:(.debug_info+0x3e32): undefined reference to `experiment_timing.cpp.74aefc4d'
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: <artificial>:(.debug_info+0x3e37): undefined reference to `experiment_timing.cpp.74aefc4d'
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: <artificial>:(.debug_info+0x3e44): undefined reference to `experiment_timing.cpp.74aefc4d'
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: <artificial>:(.debug_info+0x3e69): undefined reference to `experiment_timing.cpp.74aefc4d'
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: C:\Users\DELLLA~1\AppData\Local\Temp\ccO38hVZ.ltrans0.ltrans.o:<artificial>:(.debug_info+0x3e7d): more undefined references to `experiment_timing.cpp.74aefc4d' follow
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: C:\Users\DELLLA~1\AppData\Local\Temp\ccO38hVZ.ltrans0.ltrans.o: in function `.Ldebug_info0':
+<artificial>:(.debug_info+0x4125): undefined reference to `utils.cpp.837861b7'
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: <artificial>:(.debug_info+0x4139): undefined reference to `utils.cpp.837861b7'
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: <artificial>:(.debug_info+0x413e): undefined reference to `utils.cpp.837861b7'
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: <artificial>:(.debug_info+0x415d): undefined reference to `experiment_timing.cpp.74aefc4d'
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: <artificial>:(.debug_info+0x4171): undefined reference to `experiment_timing.cpp.74aefc4d'
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: <artificial>:(.debug_info+0x417a): undefined reference to `experiment_timing.cpp.74aefc4d'
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: <artificial>:(.debug_info+0x41a2): undefined reference to `experiment_timing.cpp.74aefc4d'
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: <artificial>:(.debug_info+0x41b6): undefined reference to `experiment_timing.cpp.74aefc4d'
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: C:\Users\DELLLA~1\AppData\Local\Temp\ccO38hVZ.ltrans0.ltrans.o:<artificial>:(.debug_info+0x41bb): more undefined references to `experiment_timing.cpp.74aefc4d' follow
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: C:\Users\DELLLA~1\AppData\Local\Temp\ccO38hVZ.ltrans0.ltrans.o: in function `.Ldebug_info0':
+<artificial>:(.debug_info+0x44c2): undefined reference to `utils.cpp.837861b7'
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: <artificial>:(.debug_info+0x44d6): undefined reference to `utils.cpp.837861b7'
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: <artificial>:(.debug_info+0x44db): undefined reference to `utils.cpp.837861b7'
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: <artificial>:(.debug_info+0x44fd): undefined reference to `experiment_timing.cpp.74aefc4d'
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: <artificial>:(.debug_info+0x450a): undefined reference to `experiment_timing.cpp.74aefc4d'
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: <artificial>:(.debug_info+0x4513): undefined reference to `experiment_timing.cpp.74aefc4d'
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: <artificial>:(.debug_info+0x451c): undefined reference to `experiment_timing.cpp.74aefc4d'
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: <artificial>:(.debug_info+0x4525): undefined reference to `experiment_timing.cpp.74aefc4d'
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: C:\Users\DELLLA~1\AppData\Local\Temp\ccO38hVZ.ltrans0.ltrans.o:<artificial>:(.debug_info+0x4532): more undefined references to `experiment_timing.cpp.74aefc4d' follow
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: C:\Users\DELLLA~1\AppData\Local\Temp\ccO38hVZ.ltrans0.ltrans.o: in function `.Ldebug_info0':
+<artificial>:(.debug_info+0x47c1): undefined reference to `utils.cpp.837861b7'
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: <artificial>:(.debug_info+0x47d5): undefined reference to `utils.cpp.837861b7'
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: <artificial>:(.debug_info+0x47da): undefined reference to `utils.cpp.837861b7'
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: <artificial>:(.debug_info+0x47f5): undefined reference to `experiment_timing.cpp.74aefc4d'
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: <artificial>:(.debug_info+0x4809): undefined reference to `experiment_timing.cpp.74aefc4d'
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: <artificial>:(.debug_info+0x4812): undefined reference to `experiment_timing.cpp.74aefc4d'
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: <artificial>:(.debug_info+0x481c): undefined reference to `experiment_timing.cpp.74aefc4d'
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: <artificial>:(.debug_info+0x4830): undefined reference to `experiment_timing.cpp.74aefc4d'
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: C:\Users\DELLLA~1\AppData\Local\Temp\ccO38hVZ.ltrans0.ltrans.o:<artificial>:(.debug_info+0x4839): more undefined references to `experiment_timing.cpp.74aefc4d' follow
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: C:\Users\DELLLA~1\AppData\Local\Temp\ccO38hVZ.ltrans0.ltrans.o: in function `.Ldebug_info0':
+<artificial>:(.debug_info+0x4a67): undefined reference to `utils.cpp.837861b7'
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: <artificial>:(.debug_info+0x4a7b): undefined reference to `utils.cpp.837861b7'
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: <artificial>:(.debug_info+0x4a80): undefined reference to `utils.cpp.837861b7'
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: <artificial>:(.debug_info+0x4aa2): undefined reference to `experiment_timing.cpp.74aefc4d'
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: <artificial>:(.debug_info+0x4ab6): undefined reference to `experiment_timing.cpp.74aefc4d'
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: <artificial>:(.debug_info+0x4abf): undefined reference to `experiment_timing.cpp.74aefc4d'
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: <artificial>:(.debug_info+0x4ae7): undefined reference to `experiment_timing.cpp.74aefc4d'
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: <artificial>:(.debug_info+0x4afb): undefined reference to `experiment_timing.cpp.74aefc4d'
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: C:\Users\DELLLA~1\AppData\Local\Temp\ccO38hVZ.ltrans0.ltrans.o:<artificial>:(.debug_info+0x4b00): more undefined references to `experiment_timing.cpp.74aefc4d' follow
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: C:\Users\DELLLA~1\AppData\Local\Temp\ccO38hVZ.ltrans0.ltrans.o: in function `.Ldebug_info0':
+<artificial>:(.debug_info+0x525d): undefined reference to `arduino_main.cpp.5dbf14d7'
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: <artificial>:(.debug_info+0x5270): undefined reference to `arduino_main.cpp.5dbf14d7'
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: <artificial>:(.debug_info+0x5c9c): undefined reference to `utils.cpp.837861b7'
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: <artificial>:(.debug_info+0x5cb0): undefined reference to `utils.cpp.837861b7'
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: <artificial>:(.debug_info+0x5cb9): undefined reference to `utils.cpp.837861b7'
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: <artificial>:(.debug_info+0x5cc2): undefined reference to `utils.cpp.837861b7'
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: <artificial>:(.debug_info+0x5ccf): undefined reference to `utils.cpp.837861b7'
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: <artificial>:(.debug_info+0x5cd8): undefined reference to `experiment_timing.cpp.74aefc4d'
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: <artificial>:(.debug_info+0x5cec): undefined reference to `utils.cpp.837861b7'
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: <artificial>:(.debug_info+0x5cf5): undefined reference to `utils.cpp.837861b7'
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: <artificial>:(.debug_info+0x5d19): undefined reference to `utils.cpp.837861b7'
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: <artificial>:(.debug_info+0x5d2d): undefined reference to `utils.cpp.837861b7'
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: <artificial>:(.debug_info+0x5d32): undefined reference to `utils.cpp.837861b7'
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: <artificial>:(.debug_info+0x5d99): undefined reference to `experiments.cpp.aa9932d5'
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: <artificial>:(.debug_info+0x5dad): undefined reference to `experiments.cpp.aa9932d5'
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: <artificial>:(.debug_info+0x5db2): undefined reference to `experiment_timing.cpp.74aefc4d'
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: <artificial>:(.debug_info+0x5dc2): undefined reference to `experiment_timing.cpp.74aefc4d'
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: <artificial>:(.debug_info+0x5dcb): undefined reference to `experiment_timing.cpp.74aefc4d'
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: <artificial>:(.debug_info+0x5ddc): undefined reference to `experiment_timing.cpp.74aefc4d'
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: <artificial>:(.debug_info+0x5de5): undefined reference to `experiment_timing.cpp.74aefc4d'
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: C:\Users\DELLLA~1\AppData\Local\Temp\ccO38hVZ.ltrans0.ltrans.o:<artificial>:(.debug_info+0x5df6): more undefined references to `experiment_timing.cpp.74aefc4d' follow
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: C:\Users\DELLLA~1\AppData\Local\Temp\ccO38hVZ.ltrans0.ltrans.o: in function `.Ldebug_info0':
+<artificial>:(.debug_info+0x5e7a): undefined reference to `arduino_main.cpp.5dbf14d7'
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: <artificial>:(.debug_info+0x5e8e): undefined reference to `arduino_main.cpp.5dbf14d7'
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: <artificial>:(.debug_info+0x5e97): undefined reference to `arduino_main.cpp.5dbf14d7'
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: <artificial>:(.debug_info+0x5ebf): undefined reference to `utils.cpp.837861b7'
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: <artificial>:(.debug_info+0x5ed3): undefined reference to `utils.cpp.837861b7'
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: <artificial>:(.debug_info+0x5ed8): undefined reference to `utils.cpp.837861b7'
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: <artificial>:(.debug_info+0x5f2d): undefined reference to `experiment_timing.cpp.74aefc4d'
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: <artificial>:(.debug_info+0x5f36): undefined reference to `experiment_timing.cpp.74aefc4d'
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: <artificial>:(.debug_info+0x5f3b): undefined reference to `experiment_timing.cpp.74aefc4d'
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: <artificial>:(.debug_info+0x5f41): undefined reference to `experiment_timing.cpp.74aefc4d'
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: <artificial>:(.debug_info+0x5f4a): undefined reference to `experiment_timing.cpp.74aefc4d'
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: C:\Users\DELLLA~1\AppData\Local\Temp\ccO38hVZ.ltrans0.ltrans.o:<artificial>:(.debug_info+0x5f4f): more undefined references to `experiment_timing.cpp.74aefc4d' follow
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: C:\Users\DELLLA~1\AppData\Local\Temp\ccO38hVZ.ltrans0.ltrans.o: in function `.Ldebug_info0':
+<artificial>:(.debug_info+0x5fa0): undefined reference to `arduino_main.cpp.5dbf14d7'
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: <artificial>:(.debug_info+0x65ba): undefined reference to `utils.cpp.837861b7'
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: <artificial>:(.debug_info+0x6638): undefined reference to `lwc_crypto_aead.c.ce6db8c9'
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: <artificial>:(.debug_info+0x663d): undefined reference to `utils.cpp.837861b7'
+collect2.exe: error: ld returned 1 exit status
+*** [.pio\build\esp32h2-release-os\firmware.elf] Error 1
+========================= [FAILED] Took 16.68 seconds =========================
+Environment              Status    Duration
+-----------------------  --------  ------------
+esp32h2-debug            IGNORED
+esp32h2-release-os       FAILED    00:00:16.685
+esp32h2-release-o1       IGNORED
+esp32h2-release-o2       IGNORED
+esp32h2-release-o3       IGNORED
+esp32s3-debug            IGNORED
+esp32s3-release-os       IGNORED
+esp32s3-release-o1       IGNORED
+esp32s3-release-o2       IGNORED
+esp32s3-release-o3       IGNORED
+nano-debug               IGNORED
+nano-release-os          IGNORED
+nano-release-o1          IGNORED
+nano-release-o2          IGNORED
+nano-release-o3          IGNORED
+mkrzero-debug            IGNORED
+mkrzero-release-os       IGNORED
+mkrzero-release-o1       IGNORED
+mkrzero-release-o2       IGNORED
+mkrzero-release-o3       IGNORED
+nano33ble-debug          IGNORED
+nano33ble-release-os     IGNORED
+nano33ble-release-o1     IGNORED
+nano33ble-release-o2     IGNORED
+nano33ble-release-o3     IGNORED
+nano_every-debug         IGNORED
+nano_every-release-os    IGNORED
+nano_every-release-o1    IGNORED
+nano_every-release-o2    IGNORED
+nano_every-release-o3    IGNORED
+uno-debug                IGNORED
+uno-release-os           IGNORED
+uno-release-o1           IGNORED
+uno-release-o2           IGNORED
+uno-release-o3           IGNORED
+nodemcuv2-release-os     IGNORED
+nodemcuv2-release-o1     IGNORED
+nodemcuv2-release-o2     IGNORED
+nodemcuv2-release-o3     IGNORED
+chipkit_mx3-release-os   IGNORED
+chipkit_mx3-release-o1   IGNORED
+chipkit_mx3-release-o2   IGNORED
+chipkit_mx3-release-o3   IGNORED
+chipkit_uc32-release-os  IGNORED
+chipkit_uc32-release-o1  IGNORED
+chipkit_uc32-release-o2  IGNORED
+chipkit_uc32-release-o3  IGNORED
+dueUSB-release-os        IGNORED
+dueUSB-release-o1        IGNORED
+dueUSB-release-o2        IGNORED
+dueUSB-release-o3        IGNORED
+==================== 1 failed, 0 succeeded in 00:00:16.685 ====================

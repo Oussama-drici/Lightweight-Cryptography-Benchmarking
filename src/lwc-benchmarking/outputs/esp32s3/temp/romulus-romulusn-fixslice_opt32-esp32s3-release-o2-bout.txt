@@ -1,0 +1,272 @@
+Processing esp32s3-release-o2 (build_type: release; build_unflags: -Os; build_flags: -O2 "-DLWC_CONFIG=\"O2\"" "-DLWC_PLATFORM_ESP32S3"; platform: espressif32; board: esp32-s3-devkitc-1; framework: arduino; upload_port: COM14; monitor_speed: 115200)
+--------------------------------------------------------------------------------
+CONFIGURATION: https://docs.platformio.org/page/boards/espressif32/esp32-s3-devkitc-1.html
+PLATFORM: Espressif 32 (6.12.0) > Espressif ESP32-S3-DevKitC-1-N8 (8 MB QD, No PSRAM)
+HARDWARE: ESP32S3 240MHz, 320KB RAM, 8MB Flash
+DEBUG: Current (esp-builtin) On-board (esp-builtin) External (cmsis-dap, esp-bridge, esp-prog, iot-bus-jtag, jlink, minimodule, olimex-arm-usb-ocd, olimex-arm-usb-ocd-h, olimex-arm-usb-tiny-h, olimex-jtag-tiny, tumpa)
+PACKAGES: 
+ - framework-arduinoespressif32 @ 3.20017.241212+sha.dcc1105b 
+ - tool-esptoolpy @ 2.40900.250804 (4.9.0) 
+ - toolchain-riscv32-esp @ 8.4.0+2021r2-patch5 
+ - toolchain-xtensa-esp32s3 @ 8.4.0+2021r2-patch5
+LDF: Library Dependency Finder -> https://bit.ly/configure-pio-ldf
+LDF Modes: Finder ~ chain, Compatibility ~ soft
+Found 33 compatible libraries
+Scanning dependencies...
+No dependencies
+Building in release mode
+<lambda>(["checkprogsize"], [".pio\build\esp32s3-release-o2\firmware.elf"])
+MethodWrapper(["checkprogsize"], [".pio\build\esp32s3-release-o2\firmware.elf"])
+Advanced Memory Usage is available via "PlatformIO Home > Project Inspect"
+RAM:   [=         ]   6.0% (used 19544 bytes from 327680 bytes)
+Flash: [=         ]   9.0% (used 299665 bytes from 3342336 bytes)
+.pio\build\esp32s3-release-o2\firmware.elf  :
+
+section                                                                                                                   size         addr
+
+.rtc.text                                                                                                                    0   1611653120
+
+.rtc.dummy                                                                                                                   0   1611653120
+
+.rtc.force_fast                                                                                                              0   1611653120
+
+.rtc_noinit                                                                                                                 16   1342177280
+
+.rtc.force_slow                                                                                                              0   1342177296
+
+.iram0.vectors                                                                                                            1027   1077362688
+
+.iram0.text                                                                                                              55367   1077363716
+
+.dram0.dummy                                                                                                             40012   1070104576
+
+.dram0.data                                                                                                              14288   1070144592
+
+.noinit                                                                                                                      0   1070158880
+
+.dram0.bss                                                                                                                5256   1070158880
+
+.flash.text                                                                                                             173795   1107296288
+
+.flash_rodata_dummy                                                                                                     196608   1006632992
+
+.flash.appdesc                                                                                                             256   1006829600
+
+.flash.rodata                                                                                                            55188   1006829856
+
+.flash.rodata_noload                                                                                                         0   1006885044
+
+.iram0.text_end                                                                                                              0   1077419083
+
+.iram0.data                                                                                                                  1   1077419083
+
+.iram0.bss                                                                                                                   0   1077419084
+
+.dram0.heap_start                                                                                                            0   1070164136
+
+.xt.prop                                                                                                                169476            0
+
+.xt.lit                                                                                                                   5552            0
+
+.xtensa.info                                                                                                                56            0
+
+.comment                                                                                                                   140            0
+
+.xt.lit._Z20print_benchmark_infoI12timer_micros8aead_ctxEvRKT0_                                                              8            0
+
+.xt.lit._Z4sortIjEvPT_S1_                                                                                                    0            0
+
+.xt.lit._Z14benchmark_aeadI12timer_microsLi5E11LinearRangeILj0ELj128ELj8EES2_EiRK8aead_ctxT1_T2_b                            8            0
+
+.xt.lit._Z14benchmark_aeadI12timer_microsLi5E11LinearRangeILj0ELj0ELj1EES1_ILj256ELj512ELj128EEEiRK8aead_ctxT1_T2_b          8            0
+
+.xt.lit._Z14benchmark_aeadI12timer_microsLi5E11LinearRangeILj256ELj512ELj128EES1_ILj0ELj0ELj1EEEiRK8aead_ctxT1_T2_b          0            0
+
+.xt.prop._Z20print_benchmark_infoI12timer_micros8aead_ctxEvRKT0_                                                            48            0
+
+.xt.prop._Z4sortIjEvPT_S1_                                                                                                  72            0
+
+.xt.prop._Z14benchmark_aeadI12timer_microsLi5E11LinearRangeILj0ELj128ELj8EES2_EiRK8aead_ctxT1_T2_b                         336            0
+
+.xt.prop._Z14benchmark_aeadI12timer_microsLi5E11LinearRangeILj0ELj0ELj1EES1_ILj256ELj512ELj128EEEiRK8aead_ctxT1_T2_b       300            0
+
+.xt.prop._Z14benchmark_aeadI12timer_microsLi5E11LinearRangeILj256ELj512ELj128EES1_ILj0ELj0ELj1EEEiRK8aead_ctxT1_T2_b       240            0
+
+.xt.prop._ZN14HardwareSerial9readBytesEPcj                                                                                  36            0
+
+.xt.prop._ZTV14HardwareSerial                                                                                               12            0
+
+.xt.lit._ZN3nvs4Lock4initEv                                                                                                  0            0
+
+.xt.prop._ZN3nvs4Lock4initEv                                                                                                72            0
+
+.xt.lit._ZN14intrusive_listIN3nvs7Storage14NamespaceEntryEE17clearAndFreeNodesEv                                             0            0
+
+.xt.prop._ZN14intrusive_listIN3nvs7Storage14NamespaceEntryEE17clearAndFreeNodesEv                                          108            0
+
+.xt.prop._ZN14intrusive_listIN3nvs7Storage14NamespaceEntryEE9push_backEPS2_                                                 60            0
+
+.xt.lit._ZN3nvs12NVSPartitionD5Ev                                                                                            0            0
+
+.xt.prop._ZN3nvs12NVSPartitionD5Ev                                                                                           0            0
+
+.xt.prop._ZN3nvs12NVSPartitionD2Ev                                                                                          36            0
+
+.xt.prop._ZN3nvs12NVSPartitionD0Ev                                                                                          36            0
+
+.xt.prop._ZTVN3nvs12NVSPartitionE                                                                                           12            0
+
+.xt.lit._ZN3nvs19NVSPartitionManagerD5Ev                                                                                     0            0
+
+.xt.prop._ZN3nvs19NVSPartitionManagerD5Ev                                                                                    0            0
+
+.xt.prop._ZN3nvs19NVSPartitionManagerD2Ev                                                                                   36            0
+
+.xt.prop._ZN3nvs19NVSPartitionManagerD0Ev                                                                                   36            0
+
+.xt.prop._ZN14intrusive_listIN3nvs12NVSPartitionEE5eraseENS2_8iteratorE                                                     84            0
+
+.xt.prop._ZTVN3nvs19NVSPartitionManagerE                                                                                    12            0
+
+.xt.prop._ZN14intrusive_listIN3nvs8HashList13HashListBlockEE5eraseENS3_8iteratorE                                           84            0
+
+.xt.lit._ZN3nvs4ItemC5EhNS_8ItemTypeEhPKch                                                                                   0            0
+
+.xt.prop._ZN3nvs4ItemC5EhNS_8ItemTypeEhPKch                                                                                  0            0
+
+.xt.prop._ZN3nvs20isVariableLengthTypeENS_8ItemTypeE                                                                        48            0
+
+.xt.prop._ZN3nvs4ItemC2EhNS_8ItemTypeEhPKch                                                                                 60            0
+
+.xt.prop._ZNK19CompressedEnumTableIN3nvs4Page10EntryStateELj2ELj126EE3getEjPS2_                                             48            0
+
+.xt.lit._ZN14intrusive_listIN3nvs4PageEE5clearEv                                                                             0            0
+
+.xt.prop._ZN14intrusive_listIN3nvs4PageEE5clearEv                                                                           60            0
+
+.xt.prop._ZN14intrusive_listIN3nvs4PageEE9push_backEPS1_                                                                    60            0
+
+.xt.prop._ZN14intrusive_listIN3nvs4PageEE5eraseENS2_8iteratorE                                                              84            0
+
+.xt.prop._ZTISt9exception                                                                                                   12            0
+
+.xt.prop._ZTISt9bad_alloc                                                                                                   12            0
+
+.xt.lit._ZNK9__gnu_cxx24__concurrence_lock_error4whatEv                                                                      8            0
+
+.xt.lit._ZNK9__gnu_cxx26__concurrence_unlock_error4whatEv                                                                    8            0
+
+.xt.lit._ZN9__gnu_cxx24__concurrence_lock_errorD5Ev                                                                          8            0
+
+.xt.lit._ZN9__gnu_cxx26__concurrence_unlock_errorD5Ev                                                                        8            0
+
+.xt.lit._ZN9__gnu_cxx7__mutex4lockEv                                                                                         8            0
+
+.xt.lit._ZN9__gnu_cxx13__scoped_lockD5Ev                                                                                     8            0
+
+.xt.prop._ZNK9__gnu_cxx24__concurrence_lock_error4whatEv                                                                    48            0
+
+.xt.prop._ZNK9__gnu_cxx26__concurrence_unlock_error4whatEv                                                                  48            0
+
+.xt.prop._ZN9__gnu_cxx24__concurrence_lock_errorD5Ev                                                                        12            0
+
+.xt.prop._ZN9__gnu_cxx26__concurrence_unlock_errorD5Ev                                                                      12            0
+
+.xt.prop._ZN9__gnu_cxx7__mutex4lockEv                                                                                       48            0
+
+.xt.prop._ZN9__gnu_cxx13__scoped_lockD5Ev                                                                                   12            0
+
+.xt.prop._ZN9__gnu_cxx24__concurrence_lock_errorD2Ev                                                                        36            0
+
+.xt.prop._ZN9__gnu_cxx26__concurrence_unlock_errorD2Ev                                                                      36            0
+
+.xt.prop._ZN9__gnu_cxx24__concurrence_lock_errorD0Ev                                                                        36            0
+
+.xt.prop._ZN9__gnu_cxx26__concurrence_unlock_errorD0Ev                                                                      36            0
+
+.xt.prop._ZN9__gnu_cxx13__scoped_lockD2Ev                                                                                   72            0
+
+.xt.prop._ZTIN9__gnu_cxx24__concurrence_lock_errorE                                                                         12            0
+
+.xt.prop._ZTIN9__gnu_cxx26__concurrence_unlock_errorE                                                                       12            0
+
+.xt.prop._ZTVN9__gnu_cxx24__concurrence_lock_errorE                                                                         12            0
+
+.xt.prop._ZTVN9__gnu_cxx26__concurrence_unlock_errorE                                                                       12            0
+
+.xt.prop._ZTVN10__cxxabiv117__class_type_infoE                                                                              12            0
+
+.xt.prop._ZTISt17bad_function_call                                                                                          12            0
+
+.xt.prop._ZTVSt17bad_function_call                                                                                          12            0
+
+.xt.prop._ZTVN10__cxxabiv120__si_class_type_infoE                                                                           12            0
+
+.debug_frame                                                                                                             68280            0
+
+.debug_info                                                                                                            3689731            0
+
+.debug_abbrev                                                                                                           287859            0
+
+.debug_loc                                                                                                              552501            0
+
+.debug_aranges                                                                                                           27016            0
+
+.debug_ranges                                                                                                            83752            0
+
+.debug_line                                                                                                            1351662            0
+
+.debug_str                                                                                                              326113            0
+
+Total                                                                                                                  7106520
+========================= [SUCCESS] Took 2.60 seconds =========================
+
+Environment              Status    Duration
+-----------------------  --------  ------------
+esp32s3-debug            IGNORED
+esp32s3-release-os       IGNORED
+esp32s3-release-o1       IGNORED
+esp32s3-release-o2       SUCCESS   00:00:02.596
+esp32s3-release-o3       IGNORED
+nano-debug               IGNORED
+nano-release-os          IGNORED
+nano-release-o1          IGNORED
+nano-release-o2          IGNORED
+nano-release-o3          IGNORED
+mkrzero-debug            IGNORED
+mkrzero-release-os       IGNORED
+mkrzero-release-o1       IGNORED
+mkrzero-release-o2       IGNORED
+mkrzero-release-o3       IGNORED
+nano33ble-debug          IGNORED
+nano33ble-release-os     IGNORED
+nano33ble-release-o1     IGNORED
+nano33ble-release-o2     IGNORED
+nano33ble-release-o3     IGNORED
+nano_every-debug         IGNORED
+nano_every-release-os    IGNORED
+nano_every-release-o1    IGNORED
+nano_every-release-o2    IGNORED
+nano_every-release-o3    IGNORED
+uno-debug                IGNORED
+uno-release-os           IGNORED
+uno-release-o1           IGNORED
+uno-release-o2           IGNORED
+uno-release-o3           IGNORED
+nodemcuv2-release-os     IGNORED
+nodemcuv2-release-o1     IGNORED
+nodemcuv2-release-o2     IGNORED
+nodemcuv2-release-o3     IGNORED
+chipkit_mx3-release-os   IGNORED
+chipkit_mx3-release-o1   IGNORED
+chipkit_mx3-release-o2   IGNORED
+chipkit_mx3-release-o3   IGNORED
+chipkit_uc32-release-os  IGNORED
+chipkit_uc32-release-o1  IGNORED
+chipkit_uc32-release-o2  IGNORED
+chipkit_uc32-release-o3  IGNORED
+dueUSB-release-os        IGNORED
+dueUSB-release-o1        IGNORED
+dueUSB-release-o2        IGNORED
+dueUSB-release-o3        IGNORED
+========================= 1 succeeded in 00:00:02.596 =========================

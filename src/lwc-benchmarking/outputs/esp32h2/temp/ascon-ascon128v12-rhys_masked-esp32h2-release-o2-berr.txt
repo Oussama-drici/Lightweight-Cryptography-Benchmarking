@@ -1,0 +1,4 @@
+src/iut/rhys_masked/aead-random.c:24: warning: "_GNU_SOURCE" redefined
+   24 | #define _GNU_SOURCE
+      | 
+<command-line>: note: this is the location of the previous definition

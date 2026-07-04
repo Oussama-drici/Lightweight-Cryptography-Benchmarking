@@ -1,0 +1,200 @@
+#include "qarma64.h"
+
+#define subcells sbox[sbox_use]
+#define subcells_inv sbox_inv[sbox_use]
+
+typedef unsigned long long int const_t;
+typedef unsigned long long int tweak_t;
+typedef uint64 text_t;
+typedef uint64 key_t;
+typedef unsigned char cell_t;
+
+static int sbox_use = 2;
+
+static const const_t alpha = 0xC0AC29B7C97C50DD;
+static const const_t c[8] = { 0x0000000000000000, 0x13198A2E03707344, 0xA4093822299F31D0, 0x082EFA98EC4E6C89,
+				 0x452821E638D01377, 0xBE5466CF34E90C6C, 0x3F84D5B5B5470917, 0x9216D5D98979FB1B };
+
+static const int sbox[3][16] = { { 0, 14,  2, 10,  9, 15,  8, 11,  6,  4,  3,  7, 13, 12,  1,  5},
+					{10, 13, 14,  6, 15,  7,  3,  5,  9,  8,  0, 12, 11,  1,  2,  4},
+					{11,  6,  8, 15, 12,  0,  9, 14,  3,  7,  4,  5, 13,  2,  1, 10} };
+
+static const int sbox_inv[3][16] = { { 0, 14,  2, 10,  9, 15,  8, 11,  6,  4,  3,  7, 13, 12,  1,  5},
+						{10, 13, 14,  6, 15,  7,  3,  5,  9,  8,  0, 12, 11,  1,  2,  4},
+						{ 5, 14, 13,  8, 10, 11,  1,  9,  2,  6, 15,  0,  4, 12,  7,  3} };
+
+static const int t[16] = { 0, 11,  6, 13, 10,  1, 12,  7,  5, 14,  3,  8, 15,  4,  9,  2 };
+static const int t_inv[16] = { 0,  5, 15, 10, 13,  8,  2,  7, 11, 14,  4,  1,  6,  3,  9, 12 };
+static const int h[16] = { 6,  5, 14, 15,  0,  1,  2,  3,  7, 12, 13,  4,  8,  9, 10, 11 };
+static const int h_inv[16] = { 4,  5,  6,  7, 11,  1,  0,  8, 12, 13, 14, 15,  9, 10,  2,  3 };
+
+static const cell_t M[16] = { 0, 1, 2, 1,
+				 1, 0, 1, 2,
+				 2, 1, 0, 1,
+				 1, 2, 1, 0 };
+
+static void text2cell(cell_t* cell, text_t is) {
+	for (int i = 0; i < 16; i++) {
+		cell[i] = (is >> (4 * (15 - i))) & 0xF;
+	}
+}
+
+static text_t cell2text(cell_t* cell) {
+	text_t is = 0;
+	for (int i = 0; i < 16; i++) {
+		is |= ((text_t)(cell[i] & 0xF) << (4 * (15 - i)));
+	}
+	return is;
+}
+
+static text_t pseudo_reflect(text_t is, key_t tk) {
+	cell_t cell[16], perm[16];
+	text2cell(cell, is);
+	for (int i = 0; i < 16; i++) perm[i] = cell[t[i]];
+	for (int x = 0; x < 4; x++) {
+		for (int y = 0; y < 4; y++) {
+			cell_t temp = 0;
+			for (int j = 0; j < 4; j++) {
+				int b = M[4 * x + j];
+				if (b) {
+					cell_t a = perm[4 * j + y];
+					temp ^= ((a << b) & 0x0F) | (a >> (4 - b));
+				}
+			}
+			cell[4 * x + y] = temp;
+		}
+	}
+	for (int i = 0; i < 16; i++) cell[i] ^= (tk >> (4 * (15 - i))) & 0xF;
+	for (int i = 0; i < 16; i++) perm[i] = cell[t_inv[i]];
+	return cell2text(perm);
+}
+
+static text_t forward(text_t is, key_t tk, int r) {
+	is ^= tk;
+	cell_t cell[16];
+	text2cell(cell, is);
+	if (r != 0) {
+		cell_t perm[16];
+		for (int i = 0; i < 16; i++) perm[i] = cell[t[i]];
+		for (int x = 0; x < 4; x++) {
+			for (int y = 0; y < 4; y++) {
+				cell_t temp = 0;
+				for (int j = 0; j < 4; j++) {
+					int b = M[4 * x + j];
+					if (b) {
+						cell_t a = perm[4 * j + y];
+						temp ^= ((a << b) & 0x0F) | (a >> (4 - b));
+					}
+				}
+				cell[4 * x + y] = temp;
+			}
+		}
+	}
+	for (int i = 0; i < 16; i++) cell[i] = subcells[cell[i]];
+	return cell2text(cell);
+}
+
+static text_t backward(text_t is, key_t tk, int r) {
+	cell_t cell[16];
+	text2cell(cell, is);
+	for (int i = 0; i < 16; i++) cell[i] = subcells_inv[cell[i]];
+	if (r != 0) {
+		cell_t mixc[16];
+		for (int x = 0; x < 4; x++) {
+			for (int y = 0; y < 4; y++) {
+				cell_t temp = 0;
+				for (int j = 0; j < 4; j++) {
+					int b = M[4 * x + j];
+					if (b) {
+						cell_t a = cell[4 * j + y];
+						temp ^= ((a << b) & 0x0F) | (a >> (4 - b));
+					}
+				}
+				mixc[4 * x + y] = temp;
+			}
+		}
+		for (int i = 0; i < 16; i++) cell[i] = mixc[t_inv[i]];
+	}
+	return cell2text(cell) ^ tk;
+}
+
+static cell_t LFSR(cell_t x) {
+	cell_t b0 = (x >> 0) & 1, b1 = (x >> 1) & 1, b2 = (x >> 2) & 1, b3 = (x >> 3) & 1;
+	return ((b0 ^ b1) << 3) | (b3 << 2) | (b2 << 1) | (b1 << 0);
+}
+
+static cell_t LFSR_inv(cell_t x) {
+	cell_t b0 = (x >> 0) & 1, b1 = (x >> 1) & 1, b2 = (x >> 2) & 1, b3 = (x >> 3) & 1;
+	return ((b0 ^ b3) << 0) | (b0 << 1) | (b1 << 2) | (b2 << 3);
+}
+
+static key_t forward_update_key(key_t T) {
+	cell_t cell[16], temp[16];
+	text2cell(cell, T);
+	for (int i = 0; i < 16; i++) temp[i] = cell[h[i]];
+	temp[0] = LFSR(temp[0]); temp[1] = LFSR(temp[1]); temp[3] = LFSR(temp[3]); temp[4] = LFSR(temp[4]);
+	temp[8] = LFSR(temp[8]); temp[11] = LFSR(temp[11]); temp[13] = LFSR(temp[13]);
+	return cell2text(temp);
+}
+
+static key_t backward_update_key(key_t T) {
+	cell_t cell[16], temp[16];
+	text2cell(cell, T);
+	cell[0] = LFSR_inv(cell[0]); cell[1] = LFSR_inv(cell[1]); cell[3] = LFSR_inv(cell[3]); cell[4] = LFSR_inv(cell[4]);
+	cell[8] = LFSR_inv(cell[8]); cell[11] = LFSR_inv(cell[11]); cell[13] = LFSR_inv(cell[13]);
+	for (int i = 0; i < 16; i++) temp[i] = cell[h_inv[i]];
+	return cell2text(temp);
+}
+
+uint64 qarma64_enc(uint64 plaintext, uint64 tweak, uint64 w0, uint64 k0, int rounds) {
+	uint64 w1 = ((w0 >> 1) | (w0 << 63)) ^ (w0 >> 63);
+	uint64 k1 = k0;
+	uint64 is = plaintext ^ w0;
+	for (int i = 0; i < rounds; i++) {
+		is = forward(is, k0 ^ tweak ^ c[i], i);
+		tweak = forward_update_key(tweak);
+	}
+	is = forward(is, w1 ^ tweak, 1);
+	is = pseudo_reflect(is, k1);
+	is = backward(is, w0 ^ tweak, 1);
+	for (int i = rounds - 1; i >= 0; i--) {
+		tweak = backward_update_key(tweak);
+		is = backward(is, k0 ^ tweak ^ c[i] ^ alpha, i);
+	}
+	return is ^ w1;
+}
+
+uint64 qarma64_dec(uint64 ciphertext, uint64 tweak, uint64 w0, uint64 k0, int rounds) {
+	uint64 w1 = w0;
+	w0 = ((w0 >> 1) | (w0 << 63)) ^ (w0 >> 63);
+	cell_t k0_cell[16], k1_cell[16];
+	text2cell(k0_cell, k0);
+	for (int x = 0; x < 4; x++) {
+		for (int y = 0; y < 4; y++) {
+			cell_t temp = 0;
+			for (int j = 0; j < 4; j++) {
+				int b = M[4 * x + j];
+				if (b) {
+					cell_t a = k0_cell[4 * j + y];
+					temp ^= ((a << b) & 0x0F) | (a >> (4 - b));
+				}
+			}
+			k1_cell[4 * x + y] = temp;
+		}
+	}
+	uint64 k1 = cell2text(k1_cell);
+	k0 ^= alpha;
+	uint64 is = ciphertext ^ w0;
+	for (int i = 0; i < rounds; i++) {
+		is = forward(is, k0 ^ tweak ^ c[i], i);
+		tweak = forward_update_key(tweak);
+	}
+	is = forward(is, w1 ^ tweak, 1);
+	is = pseudo_reflect(is, k1);
+	is = backward(is, w0 ^ tweak, 1);
+	for (int i = rounds - 1; i >= 0; i--) {
+		tweak = backward_update_key(tweak);
+		is = backward(is, k0 ^ tweak ^ c[i] ^ alpha, i);
+	}
+	return is ^ w1;
+}

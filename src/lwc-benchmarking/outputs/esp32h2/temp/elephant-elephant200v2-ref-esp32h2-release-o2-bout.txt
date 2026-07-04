@@ -1,0 +1,3 @@
+Warning! `src_filter` configuration option in section [env] is deprecated and will be removed in the next release! Please use `build_src_filter` instead
+Processing esp32h2-release-o2 (build_type: release; build_unflags: -Os; build_flags: -O2 "-DLWC_CONFIG=\"O2\"" "-DLWC_PLATFORM_ESP32H2"; platform: https://github.com/Jason2866/platform-espressif32.git#Arduino/IDF53; board: esp32-h2-devkitm-1; framework: arduino; upload_port: COM17; monitor_speed: 115200; src_filter: +<*> -<iut/felicsv01/>)
+--------------------------------------------------------------------------------

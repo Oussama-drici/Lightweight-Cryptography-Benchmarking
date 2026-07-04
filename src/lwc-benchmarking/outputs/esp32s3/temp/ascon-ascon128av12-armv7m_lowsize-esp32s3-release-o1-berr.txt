@@ -1,0 +1,131 @@
+src/iut/armv7m_lowsize/round.h: Assembler messages:
+src/iut/armv7m_lowsize/round.h:10: Error: unknown opcode or format name 'eor'
+src/iut/armv7m_lowsize/round.h:11: Error: unknown opcode or format name 'eor'
+src/iut/armv7m_lowsize/round.h:12: Error: unknown opcode or format name 'eor'
+src/iut/armv7m_lowsize/round.h:13: Error: unknown opcode or format name 'eor'
+src/iut/armv7m_lowsize/round.h:14: Error: unknown opcode or format name 'orn'
+src/iut/armv7m_lowsize/round.h:15: Error: unknown opcode or format name 'bic'
+src/iut/armv7m_lowsize/round.h:16: Error: unknown opcode or format name 'eor'
+src/iut/armv7m_lowsize/round.h:17: Error: unknown opcode or format name 'orn'
+src/iut/armv7m_lowsize/round.h:18: Error: unknown opcode or format name 'eor'
+src/iut/armv7m_lowsize/round.h:19: Error: unknown opcode or format name 'bic'
+src/iut/armv7m_lowsize/round.h:20: Error: unknown opcode or format name 'eor'
+src/iut/armv7m_lowsize/round.h:22: Error: unknown opcode or format name 'eor'
+src/iut/armv7m_lowsize/round.h:23: Error: unknown opcode or format name 'eor'
+src/iut/armv7m_lowsize/round.h:24: Error: unknown opcode or format name 'eor'
+src/iut/armv7m_lowsize/round.h:25: Error: unknown opcode or format name 'eor'
+src/iut/armv7m_lowsize/round.h:26: Error: unknown opcode or format name 'eor'
+src/iut/armv7m_lowsize/round.h:27: Error: unknown opcode or format name 'eor'
+src/iut/armv7m_lowsize/round.h:28: Error: unknown opcode or format name 'eor'
+src/iut/armv7m_lowsize/round.h:29: Error: unknown opcode or format name 'eor'
+src/iut/armv7m_lowsize/round.h:30: Error: unknown opcode or format name 'orn'
+src/iut/armv7m_lowsize/round.h:31: Error: unknown opcode or format name 'bic'
+src/iut/armv7m_lowsize/round.h:32: Error: unknown opcode or format name 'eor'
+src/iut/armv7m_lowsize/round.h:33: Error: unknown opcode or format name 'orn'
+src/iut/armv7m_lowsize/round.h:34: Error: unknown opcode or format name 'eor'
+src/iut/armv7m_lowsize/round.h:35: Error: unknown opcode or format name 'bic'
+src/iut/armv7m_lowsize/round.h:36: Error: unknown opcode or format name 'eor'
+src/iut/armv7m_lowsize/round.h:38: Error: unknown opcode or format name 'eor'
+src/iut/armv7m_lowsize/round.h:39: Error: unknown opcode or format name 'eor'
+src/iut/armv7m_lowsize/round.h:40: Error: unknown opcode or format name 'eor'
+src/iut/armv7m_lowsize/round.h:41: Error: unknown opcode or format name 'eor'
+src/iut/armv7m_lowsize/round.h:42: Error: unknown opcode or format name 'eor'
+src/iut/armv7m_lowsize/round.h:43: Error: unknown opcode or format name 'eor'
+src/iut/armv7m_lowsize/round.h:44: Error: unknown opcode or format name 'eor'
+src/iut/armv7m_lowsize/round.h:45: Error: unknown opcode or format name 'eor'
+src/iut/armv7m_lowsize/round.h:46: Error: unknown opcode or format name 'eor'
+src/iut/armv7m_lowsize/round.h:47: Error: unknown opcode or format name 'eor'
+src/iut/armv7m_lowsize/round.h:48: Error: unknown opcode or format name 'eor'
+src/iut/armv7m_lowsize/round.h:49: Error: unknown opcode or format name 'eor'
+src/iut/armv7m_lowsize/round.h:50: Error: unknown opcode or format name 'eor'
+src/iut/armv7m_lowsize/round.h:51: Error: unknown opcode or format name 'eor'
+src/iut/armv7m_lowsize/round.h:52: Error: unknown opcode or format name 'eor'
+src/iut/armv7m_lowsize/round.h:53: Error: unknown opcode or format name 'eor'
+src/iut/armv7m_lowsize/round.h:54: Error: unknown opcode or format name 'eor'
+src/iut/armv7m_lowsize/round.h:55: Error: unknown opcode or format name 'eor'
+src/iut/armv7m_lowsize/round.h:56: Error: unknown opcode or format name 'eor'
+src/iut/armv7m_lowsize/round.h:57: Error: unknown opcode or format name 'eor'
+src/iut/armv7m_lowsize/round.h:58: Error: unknown opcode or format name 'eor'
+src/iut/armv7m_lowsize/round.h:59: Error: unknown opcode or format name 'eor'
+src/iut/armv7m_lowsize/round.h:60: Error: unknown opcode or format name 'eor'
+src/iut/armv7m_lowsize/round.h:61: Error: unknown opcode or format name 'eor'
+src/iut/armv7m_lowsize/round.h:62: Error: unknown opcode or format name 'eor'
+src/iut/armv7m_lowsize/round.h:63: Error: unknown opcode or format name 'eor'
+src/iut/armv7m_lowsize/round.h:64: Error: unknown opcode or format name 'eor'
+src/iut/armv7m_lowsize/round.h:65: Error: unknown opcode or format name 'eor'
+src/iut/armv7m_lowsize/round.h:66: Error: unknown opcode or format name 'eor'
+src/iut/armv7m_lowsize/round.h:67: Error: unknown opcode or format name 'eor'
+src/iut/armv7m_lowsize/round.h:68: Error: unknown opcode or format name 'eor'
+src/iut/armv7m_lowsize/round.h:69: Error: unknown opcode or format name 'eor'
+src/iut/armv7m_lowsize/round.h:70: Error: unknown opcode or format name 'eor'
+src/iut/armv7m_lowsize/round.h:71: Error: unknown opcode or format name 'eor'
+src/iut/armv7m_lowsize/round.h:72: Error: unknown opcode or format name 'eor'
+src/iut/armv7m_lowsize/round.h:73: Error: unknown opcode or format name 'eor'
+src/iut/armv7m_lowsize/round.h:74: Error: unknown opcode or format name 'eor'
+src/iut/armv7m_lowsize/round.h:75: Error: unknown opcode or format name 'eor'
+src/iut/armv7m_lowsize/round.h:76: Error: unknown opcode or format name 'eor'
+src/iut/armv7m_lowsize/round.h:77: Error: unknown opcode or format name 'eor'
+src/iut/armv7m_lowsize/round.h:78: Error: unknown opcode or format name 'eor'
+src/iut/armv7m_lowsize/round.h:79: Error: unknown opcode or format name 'eor'
+src/iut/armv7m_lowsize/round.h:80: Error: unknown opcode or format name 'eor'
+src/iut/armv7m_lowsize/round.h:81: Error: unknown opcode or format name 'eor'
+src/iut/armv7m_lowsize/round.h:82: Error: unknown opcode or format name 'eor'
+src/iut/armv7m_lowsize/round.h:83: Error: extra comma
+src/iut/armv7m_lowsize/round.h:83: Error: syntax error
+src/iut/armv7m_lowsize/round.h:84: Error: extra comma
+src/iut/armv7m_lowsize/round.h:84: Error: syntax error
+src/iut/armv7m_lowsize/round.h:85: Error: bad register name: rbegin_46
+src/iut/armv7m_lowsize/round.h:85: Error: junk at end of line, first unrecognized character is `r'
+src/iut/armv7m_lowsize/round.h:85: Internal error in demand_empty_rest_of_line at /builds/idf/crosstool-NG/.build/HOST-x86_64-w64-mingw32/xtensa-esp32s3-elf/src/binutils/gas/read.c:3788.
+Please report this bug.
+*** [.pio\build\esp32s3-release-o1\src\iut\armv7m_lowsize\permutations.c.o] Error 1
+========================== [FAILED] Took 6.50 seconds ==========================
+Environment              Status    Duration
+-----------------------  --------  ------------
+esp32s3-debug            IGNORED
+esp32s3-release-os       IGNORED
+esp32s3-release-o1       FAILED    00:00:06.500
+esp32s3-release-o2       IGNORED
+esp32s3-release-o3       IGNORED
+nano-debug               IGNORED
+nano-release-os          IGNORED
+nano-release-o1          IGNORED
+nano-release-o2          IGNORED
+nano-release-o3          IGNORED
+mkrzero-debug            IGNORED
+mkrzero-release-os       IGNORED
+mkrzero-release-o1       IGNORED
+mkrzero-release-o2       IGNORED
+mkrzero-release-o3       IGNORED
+nano33ble-debug          IGNORED
+nano33ble-release-os     IGNORED
+nano33ble-release-o1     IGNORED
+nano33ble-release-o2     IGNORED
+nano33ble-release-o3     IGNORED
+nano_every-debug         IGNORED
+nano_every-release-os    IGNORED
+nano_every-release-o1    IGNORED
+nano_every-release-o2    IGNORED
+nano_every-release-o3    IGNORED
+uno-debug                IGNORED
+uno-release-os           IGNORED
+uno-release-o1           IGNORED
+uno-release-o2           IGNORED
+uno-release-o3           IGNORED
+nodemcuv2-release-os     IGNORED
+nodemcuv2-release-o1     IGNORED
+nodemcuv2-release-o2     IGNORED
+nodemcuv2-release-o3     IGNORED
+chipkit_mx3-release-os   IGNORED
+chipkit_mx3-release-o1   IGNORED
+chipkit_mx3-release-o2   IGNORED
+chipkit_mx3-release-o3   IGNORED
+chipkit_uc32-release-os  IGNORED
+chipkit_uc32-release-o1  IGNORED
+chipkit_uc32-release-o2  IGNORED
+chipkit_uc32-release-o3  IGNORED
+dueUSB-release-os        IGNORED
+dueUSB-release-o1        IGNORED
+dueUSB-release-o2        IGNORED
+dueUSB-release-o3        IGNORED
+==================== 1 failed, 0 succeeded in 00:00:06.500 ====================

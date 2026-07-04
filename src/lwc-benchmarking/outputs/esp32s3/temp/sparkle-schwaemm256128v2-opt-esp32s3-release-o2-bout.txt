@@ -1,0 +1,160 @@
+Warning! `src_filter` configuration option in section [env] is deprecated and will be removed in the next release! Please use `build_src_filter` instead
+Processing esp32s3-release-o2 (build_type: release; build_unflags: -Os; build_flags: -O2 "-DLWC_CONFIG=\"O2\"" "-DLWC_PLATFORM_ESP32S3"; platform: espressif32; board: esp32-s3-devkitc-1; framework: arduino; upload_port: COM14; monitor_speed: 115200; src_filter: +<*> -<iut/felicsv01/>)
+--------------------------------------------------------------------------------
+CONFIGURATION: https://docs.platformio.org/page/boards/espressif32/esp32-s3-devkitc-1.html
+PLATFORM: Espressif 32 (2025.11.30+sha.502d33a) (git+https://github.com/Jason2866/platform-espressif32.git#Arduino/IDF53) > Espressif ESP32-S3-DevKitC-1-N8 (8 MB QD, No PSRAM)
+HARDWARE: ESP32S3 240MHz, 320KB RAM, 8MB Flash
+DEBUG: Current (esp-builtin) On-board (esp-builtin) External (cmsis-dap, esp-bridge, esp-prog, iot-bus-jtag, jlink, minimodule, olimex-arm-usb-ocd, olimex-arm-usb-ocd-h, olimex-arm-usb-tiny-h, olimex-jtag-tiny, tumpa)
+PACKAGES: 
+ - contrib-piohome @ 3.4.4 
+ - framework-arduinoespressif32 @ 3.3.4+sha.dc6b90be (https://github.com/Jason2866/esp32-arduino-lib-builder/releases/download/2011-1648-5.3_orig/framework-arduinoespressif32-release_v5.3_orig-dc6b90be.tar.xz) 
+ - tool-esptoolpy @ 5.1.0 (file://C:\Users\DELL LATITUDE\.platformio\tools\tool-esptoolpy) 
+ - tool-openocd-esp32 @ 2.1200.20251215 (12.0, file://C:\.platformio\tools\tool-openocd-esp32) 
+ - tool-xtensa-esp-elf-gdb @ 16.3.0+20250913 (file://C:\.platformio\tools\tool-xtensa-esp-elf-gdb) 
+ - toolchain-xtensa-esp-elf @ 13.2.0+20250707 (file://C:\.platformio\tools\toolchain-xtensa-esp-elf)
+*** WARNING: Windows Long Path Support is disabled ***
+*** Enable it for better performance: ***
+*** 1. Run as Administrator: gpedit.msc ***
+*** 2. Navigate to: Computer Configuration > Administrative Templates > System > Filesystem ***
+*** 3. Enable 'Enable Win32 long paths' ***
+*** OR run PowerShell as Admin: ***
+*** New-ItemProperty -Path 'HKLM:\SYSTEM\CurrentControlSet\Control\FileSystem' -Name 'LongPathsEnabled' -Value 1 -PropertyType DWORD -Force ***
+*** Restart required after enabling ***
+LDF: Library Dependency Finder -> https://bit.ly/configure-pio-ldf
+LDF Modes: Finder ~ chain, Compatibility ~ soft
+Found 26 compatible libraries
+Scanning dependencies...
+No dependencies
+Building in release mode
+<lambda>(["checkprogsize"], [".pio\build\esp32s3-release-o2\firmware.elf"])
+MethodWrapper(["checkprogsize"], [".pio\build\esp32s3-release-o2\firmware.elf"])
+Advanced Memory Usage is available via "PlatformIO Home > Project Inspect"
+RAM:   [          ]   3.8% (used 12336 bytes from 327680 bytes)
+Flash: [=         ]   5.0% (used 167980 bytes from 3342336 bytes)
+.pio\build\esp32s3-release-o2\firmware.elf  :
+
+section                  size         addr
+
+.rtc.text                   0   1611653120
+
+.rtc.force_fast             0   1611653120
+
+.rtc_noinit                 0   1342181376
+
+.rtc.force_slow             0   1342181376
+
+.rtc_reserved              40   1611661272
+
+.iram0.vectors           1027   1077362688
+
+.iram0.text             45639   1077363716
+
+.dram0.dummy            30464   1070104576
+
+.dram0.data              8072   1070135040
+
+.noinit                     0   1070143112
+
+.dram0.bss               4264   1070143112
+
+.flash.text            103350   1107296288
+
+.flash_rodata_dummy    131072   1006632992
+
+.flash.appdesc            256   1006764064
+
+.flash.rodata            9892   1006764320
+
+.ext_ram.dummy         196576   1006632992
+
+.iram0.text_end           181   1077409355
+
+.iram0.data                 0   1077409536
+
+.iram0.bss                  0   1077409536
+
+.dram0.heap_start           0   1070147376
+
+.debug_aranges           3040            0
+
+.debug_info            463891            0
+
+.debug_abbrev           61207            0
+
+.debug_line            148024            0
+
+.debug_frame             6856            0
+
+.debug_str              68772            0
+
+.debug_line_str         11696            0
+
+.debug_loclists         55928            0
+
+.debug_rnglists          5973            0
+
+.comment                  122            0
+
+.xtensa.info               56            0
+
+.xt.prop                 1128            0
+
+.xt.lit                     0            0
+
+Total                 1357526
+========================= [SUCCESS] Took 4.22 seconds =========================
+
+Environment              Status    Duration
+-----------------------  --------  ------------
+esp32h2-debug            IGNORED
+esp32h2-release-os       IGNORED
+esp32h2-release-o1       IGNORED
+esp32h2-release-o2       IGNORED
+esp32h2-release-o3       IGNORED
+esp32s3-debug            IGNORED
+esp32s3-release-os       IGNORED
+esp32s3-release-o1       IGNORED
+esp32s3-release-o2       SUCCESS   00:00:04.218
+esp32s3-release-o3       IGNORED
+nano-debug               IGNORED
+nano-release-os          IGNORED
+nano-release-o1          IGNORED
+nano-release-o2          IGNORED
+nano-release-o3          IGNORED
+mkrzero-debug            IGNORED
+mkrzero-release-os       IGNORED
+mkrzero-release-o1       IGNORED
+mkrzero-release-o2       IGNORED
+mkrzero-release-o3       IGNORED
+nano33ble-debug          IGNORED
+nano33ble-release-os     IGNORED
+nano33ble-release-o1     IGNORED
+nano33ble-release-o2     IGNORED
+nano33ble-release-o3     IGNORED
+nano_every-debug         IGNORED
+nano_every-release-os    IGNORED
+nano_every-release-o1    IGNORED
+nano_every-release-o2    IGNORED
+nano_every-release-o3    IGNORED
+uno-debug                IGNORED
+uno-release-os           IGNORED
+uno-release-o1           IGNORED
+uno-release-o2           IGNORED
+uno-release-o3           IGNORED
+nodemcuv2-release-os     IGNORED
+nodemcuv2-release-o1     IGNORED
+nodemcuv2-release-o2     IGNORED
+nodemcuv2-release-o3     IGNORED
+chipkit_mx3-release-os   IGNORED
+chipkit_mx3-release-o1   IGNORED
+chipkit_mx3-release-o2   IGNORED
+chipkit_mx3-release-o3   IGNORED
+chipkit_uc32-release-os  IGNORED
+chipkit_uc32-release-o1  IGNORED
+chipkit_uc32-release-o2  IGNORED
+chipkit_uc32-release-o3  IGNORED
+dueUSB-release-os        IGNORED
+dueUSB-release-o1        IGNORED
+dueUSB-release-o2        IGNORED
+dueUSB-release-o3        IGNORED
+========================= 1 succeeded in 00:00:04.218 =========================

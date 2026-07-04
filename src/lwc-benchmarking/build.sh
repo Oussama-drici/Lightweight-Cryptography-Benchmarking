@@ -35,9 +35,17 @@
 EXT=".exe" # Windows
 #EXT="" # Mac, Linux
 
+# Add common PlatformIO installation paths to the PATH
+if [[ "$EXT" == ".exe" ]]; then
+    # Try MINGW64 style and WSL2 style paths
+    export PATH="/c/.platformio/penv/Scripts:/mnt/c/.platformio/penv/Scripts:$HOME/.platformio/penv/Scripts:$PATH"
+else
+    export PATH="$HOME/.platformio/penv/bin:$PATH"
+fi
+
 
 # Target platform names
-platform_list=("mkrzero uno nano33ble nano_every nodemcuv2 chipkit_mx3 dueUSB")
+platform_list=("mkrzero uno nano esp32s3 esp32h2 nano33ble nano_every nodemcuv2 chipkit_mx3 dueUSB")
 
 # List of experiments to be performed
 experiment_list=("size kat timing")
@@ -197,37 +205,62 @@ function verify_kat() {
                     if [[ "$EXT" == ".exe" ]]; then
                         stop_watch "uploading" 3
                         platformio$EXT run --verbose --target upload --environment $conf > $temp_folder/upload_out.txt 2> $temp_folder/upload_err.txt
-                        sleep 3s
-                        platformio$EXT device monitor > $outfile& 2> $temp_folder/serial_err.txt
-                        PID=$!
+                        if [[ "$?" -ne 0 ]]; then
+                            print_error "upload failed for $submission, $variant, $impl, $conf. Check upload_err.txt"
+                            printf ",kat_err_upload" >> $results_file
+                        else
+                            sleep 3s
+                            platformio$EXT device monitor > $outfile& 2> $temp_folder/serial_err.txt
+                            PID=$!
 
-                        wait_eof_marker
-						
-                        kill -9 $PID
+                            wait_eof_marker
+                            
+                            kill -9 $PID
+                            
+                            python$EXT trim_genkat_output.py $outfile > $temp_folder/kat.txt
+
+					        diff -w $temp_folder/kat.txt $impl_folder/$submission/$prim_dir/$variant/$kat_file > $difffile
+					        #diff -w $outfile $kat_file_full_path > $difffile
+
+					        diff_ret=$?
+
+					        if [[ $diff_ret != 0 ]]; then
+						        echo "$submission $variant $impl $conf [fail]"
+						        printf ",kat_err_mismatch" >> $results_file
+					        else
+						        echo "$submission $variant $impl $conf [success]"
+						        printf ",kat_success" >> $results_file
+					        fi
+                        fi
                     else
                         stop_watch "uploading" 3
                         platformio$EXT run --verbose --target upload --environment $conf > $temp_folder/upload_out.txt 2> $temp_folder/upload_err.txt
-                        sleep 3s
-                        platformio$EXT device monitor --filter log2file 2> $temp_folder/serial_err.txt
-                        logfile=$(ls -t platformio-device-monitor* | head -1)
-                        echo $logfile
-                        mv $logfile $outfile
+                        if [[ "$?" -ne 0 ]]; then
+                            print_error "upload failed for $submission, $variant, $impl, $conf. Check upload_err.txt"
+                            printf ",kat_err_upload" >> $results_file
+                        else
+                            sleep 3s
+                            platformio$EXT device monitor --filter log2file 2> $temp_folder/serial_err.txt
+                            logfile=$(ls -t platformio-device-monitor* | head -1)
+                            echo $logfile
+                            mv $logfile $outfile
+                            
+                            python$EXT trim_genkat_output.py $outfile > $temp_folder/kat.txt
+
+					        diff -w $temp_folder/kat.txt $impl_folder/$submission/$prim_dir/$variant/$kat_file > $difffile
+					        #diff -w $outfile $kat_file_full_path > $difffile
+
+					        diff_ret=$?
+
+					        if [[ $diff_ret != 0 ]]; then
+						        echo "$submission $variant $impl $conf [fail]"
+						        printf ",kat_err_mismatch" >> $results_file
+					        else
+						        echo "$submission $variant $impl $conf [success]"
+						        printf ",kat_success" >> $results_file
+					        fi
+                        fi
                     fi
-
-					python$EXT trim_genkat_output.py $outfile > $temp_folder/kat.txt
-
-					diff -w $temp_folder/kat.txt $impl_folder/$submission/$prim_dir/$variant/$kat_file > $difffile
-					#diff -w $outfile $kat_file_full_path > $difffile
-
-					diff_ret=$?
-
-					if [[ $diff_ret != 0 ]]; then
-						echo "$submission $variant $impl $conf [fail]"
-						printf ",kat_err_mismatch" >> $results_file
-					else
-						echo "$submission $variant $impl $conf [success]"
-						printf ",kat_success" >> $results_file
-					fi
 
 				fi # build failed
 
@@ -335,12 +368,6 @@ function measure_timing() {
 			else
 				print_info "building implementation $impl with config $conf"
 
-				platformio$EXT run --verbose --environment $conf > $buildout 2> $builderr
-
-				if [[ "$?" -ne 0 ]]; then
-					print_error "build failed for $submission, $variant, $impl, $conf"
-					echo "build failed" > $outfile
-				fi
 				if [[ "$EXT" == ".exe" ]]; then
 					platformio$EXT run --verbose --environment $conf > $buildout 2> $builderr
 
@@ -350,14 +377,19 @@ function measure_timing() {
 					else
                 		stop_watch "uploading" 3
                     	platformio$EXT run --verbose --target upload --environment $conf > $temp_folder/upload_out.txt 2> $temp_folder/upload_err.txt
-                    	sleep 3s
-                    	platformio$EXT device monitor > $outfile& 2> $temp_folder/serial_err.txt
-                    	PID=$!
+                        if [[ "$?" -ne 0 ]]; then
+                            print_error "upload failed for $submission, $variant, $impl, $conf. Check upload_err.txt"
+                            echo "upload failed" > $outfile
+                        else
+                            sleep 3s
+                            platformio$EXT device monitor > $outfile& 2> $temp_folder/serial_err.txt
+                            PID=$!
 
-                    	wait_eof_marker
-						
-                    	kill -9 $PID
-					fi
+                            wait_eof_marker
+                            
+                            kill -9 $PID
+                        fi
+				fi
                 else
 					platformio$EXT run --verbose --environment $conf > $buildout 2> $builderr
 
@@ -367,11 +399,16 @@ function measure_timing() {
 					else
 						stop_watch "uploading" 3
 						platformio$EXT run --verbose --target upload --environment $conf > $temp_folder/upload_out.txt 2> $temp_folder/upload_err.txt
-						sleep 3s
-						platformio$EXT device monitor --filter log2file 2> $temp_folder/serial_err.txt
-						logfile=$(ls -t platformio-device-monitor* | head -1)
-						echo $logfile
-						mv $logfile $outfile
+                        if [[ "$?" -ne 0 ]]; then
+                            print_error "upload failed for $submission, $variant, $impl, $conf. Check upload_err.txt"
+                            echo "upload failed" > $outfile
+                        else
+                            sleep 3s
+                            platformio$EXT device monitor --filter log2file 2> $temp_folder/serial_err.txt
+                            logfile=$(ls -t platformio-device-monitor* | head -1)
+                            echo $logfile
+                            mv $logfile $outfile
+                        fi
 					fi
 				fi
 			fi
@@ -626,6 +663,8 @@ elif [[ "$target" == "nano_every" ]]; then
 	supported_impl="avr"
 elif [[ "$target" == "nodemcuv2" ]]; then
 	supported_impl="esp"
+elif [[ "$target" == "nano" ]]; then
+	supported_impl="avr"
 elif [[ "$target" == "dueUSB" ]]; then
 	supported_impl="armv6m armv7m armv67m"
 fi

@@ -1,0 +1,135 @@
+src/iut/armv7m_small/round.h: Assembler messages:
+src/iut/armv7m_small/round.h:10: Error: unrecognized opcode `eor a7,a7,a5'
+src/iut/armv7m_small/round.h:11: Error: unrecognized opcode `eor t5,t5,a3'
+src/iut/armv7m_small/round.h:12: Error: unrecognized opcode `eor a3,a3,a1'
+src/iut/armv7m_small/round.h:13: Error: unrecognized opcode `eor a7,a7,t3'
+src/iut/armv7m_small/round.h:14: Error: unrecognized opcode `orn t6,a3,t5', extension `zbb' or `zbkb' required
+src/iut/armv7m_small/round.h:15: Error: unrecognized opcode `bic t0,a7,t3'
+src/iut/armv7m_small/round.h:16: Error: unrecognized opcode `eor t5,t5,t0'
+src/iut/armv7m_small/round.h:17: Error: unrecognized opcode `orn t0,a1,a3', extension `zbb' or `zbkb' required
+src/iut/armv7m_small/round.h:18: Error: unrecognized opcode `eor a7,a7,t0'
+src/iut/armv7m_small/round.h:19: Error: unrecognized opcode `bic t0,t3,t5'
+src/iut/armv7m_small/round.h:20: Error: unrecognized opcode `eor a3,a3,t0'
+src/iut/armv7m_small/round.h:22: Error: unrecognized opcode `eor t3,t3,t0'
+src/iut/armv7m_small/round.h:23: Error: unrecognized opcode `eor a1,a1,t6'
+src/iut/armv7m_small/round.h:24: Error: unrecognized opcode `eor t3,t3,t5'
+src/iut/armv7m_small/round.h:25: Error: unrecognized opcode `eor a1,a1,a7'
+src/iut/armv7m_small/round.h:26: Error: unrecognized opcode `eor t5,t5,a3'
+src/iut/armv7m_small/round.h:27: Error: unrecognized opcode `eor t4,t4,a4'
+src/iut/armv7m_small/round.h:28: Error: unrecognized opcode `eor a4,a4,a2'
+src/iut/armv7m_small/round.h:29: Error: unrecognized opcode `eor a6,a6,t1'
+src/iut/armv7m_small/round.h:30: Error: unrecognized opcode `orn t6,a4,t4', extension `zbb' or `zbkb' required
+src/iut/armv7m_small/round.h:31: Error: unrecognized opcode `bic t0,a6,t1'
+src/iut/armv7m_small/round.h:32: Error: unrecognized opcode `eor t4,t4,t0'
+src/iut/armv7m_small/round.h:33: Error: unrecognized opcode `orn t0,a2,a4', extension `zbb' or `zbkb' required
+src/iut/armv7m_small/round.h:34: Error: unrecognized opcode `eor a6,a6,t0'
+src/iut/armv7m_small/round.h:35: Error: unrecognized opcode `bic t0,t1,t4'
+src/iut/armv7m_small/round.h:36: Error: unrecognized opcode `eor a4,a4,t0'
+src/iut/armv7m_small/round.h:38: Error: unrecognized opcode `eor t1,t1,t0'
+src/iut/armv7m_small/round.h:39: Error: unrecognized opcode `eor a2,a2,t6'
+src/iut/armv7m_small/round.h:40: Error: unrecognized opcode `eor t1,t1,t4'
+src/iut/armv7m_small/round.h:41: Error: unrecognized opcode `eor a2,a2,a6'
+src/iut/armv7m_small/round.h:42: Error: unrecognized opcode `eor t4,t4,a4'
+src/iut/armv7m_small/round.h:43: Error: unrecognized opcode `eor t6,t5,t5,lsr'
+src/iut/armv7m_small/round.h:44: Error: unrecognized opcode `eor t0,t4,t4,lsr'
+src/iut/armv7m_small/round.h:45: Error: unrecognized opcode `eor t6,t6,t4,lsl'
+src/iut/armv7m_small/round.h:46: Error: unrecognized opcode `eor t0,t0,t5,lsl'
+src/iut/armv7m_small/round.h:47: Error: unrecognized opcode `eor t6,t6,t4,lsl'
+src/iut/armv7m_small/round.h:48: Error: unrecognized opcode `eor t0,t0,t5,lsl'
+src/iut/armv7m_small/round.h:49: Error: unrecognized opcode `eor t5,t6,t5,lsr'
+src/iut/armv7m_small/round.h:50: Error: unrecognized opcode `eor t4,t0,t4,lsr'
+src/iut/armv7m_small/round.h:51: Error: unrecognized opcode `eor t6,t3,t3,lsl'
+src/iut/armv7m_small/round.h:52: Error: unrecognized opcode `eor t0,t1,t1,lsl'
+src/iut/armv7m_small/round.h:53: Error: unrecognized opcode `eor t6,t6,t1,lsr'
+src/iut/armv7m_small/round.h:54: Error: unrecognized opcode `eor t0,t0,t3,lsr'
+src/iut/armv7m_small/round.h:55: Error: unrecognized opcode `eor t6,t6,t1,lsr'
+src/iut/armv7m_small/round.h:56: Error: unrecognized opcode `eor t0,t0,t3,lsr'
+src/iut/armv7m_small/round.h:57: Error: unrecognized opcode `eor t3,t6,t3,lsl'
+src/iut/armv7m_small/round.h:58: Error: unrecognized opcode `eor t1,t0,t1,lsl'
+src/iut/armv7m_small/round.h:59: Error: unrecognized opcode `eor t6,a7,a7,lsr'
+src/iut/armv7m_small/round.h:60: Error: unrecognized opcode `eor t0,a6,a6,lsr'
+src/iut/armv7m_small/round.h:61: Error: unrecognized opcode `eor t6,t6,a6,lsl'
+src/iut/armv7m_small/round.h:62: Error: unrecognized opcode `eor t0,t0,a7,lsl'
+src/iut/armv7m_small/round.h:63: Error: unrecognized opcode `eor t6,t6,a6,lsl'
+src/iut/armv7m_small/round.h:64: Error: unrecognized opcode `eor t0,t0,a7,lsl'
+src/iut/armv7m_small/round.h:65: Error: unrecognized opcode `eor a7,t6,a7,lsr'
+src/iut/armv7m_small/round.h:66: Error: unrecognized opcode `eor a6,t0,a6,lsr'
+src/iut/armv7m_small/round.h:67: Error: unrecognized opcode `eor t6,a1,a1,lsr'
+src/iut/armv7m_small/round.h:68: Error: unrecognized opcode `eor t0,a2,a2,lsr'
+src/iut/armv7m_small/round.h:69: Error: unrecognized opcode `eor t6,t6,a2,lsl'
+src/iut/armv7m_small/round.h:70: Error: unrecognized opcode `eor t0,t0,a1,lsl'
+src/iut/armv7m_small/round.h:71: Error: unrecognized opcode `eor t6,t6,a2,lsl'
+src/iut/armv7m_small/round.h:72: Error: unrecognized opcode `eor t0,t0,a1,lsl'
+src/iut/armv7m_small/round.h:73: Error: unrecognized opcode `eor a1,t6,a1,lsr'
+src/iut/armv7m_small/round.h:74: Error: unrecognized opcode `eor a2,t0,a2,lsr'
+src/iut/armv7m_small/round.h:75: Error: unrecognized opcode `eor t6,a3,a3,lsr'
+src/iut/armv7m_small/round.h:76: Error: unrecognized opcode `eor t0,a4,a4,lsr'
+src/iut/armv7m_small/round.h:77: Error: unrecognized opcode `eor t6,t6,a4,lsl'
+src/iut/armv7m_small/round.h:78: Error: unrecognized opcode `eor t0,t0,a3,lsl'
+src/iut/armv7m_small/round.h:79: Error: unrecognized opcode `eor t6,t6,a4,lsr'
+src/iut/armv7m_small/round.h:80: Error: unrecognized opcode `eor t0,t0,a3,lsr'
+src/iut/armv7m_small/round.h:81: Error: unrecognized opcode `eor a3,t6,a3,lsl'
+src/iut/armv7m_small/round.h:82: Error: unrecognized opcode `eor a4,t0,a4,lsl'
+src/iut/armv7m_small/round.h:83: Error: illegal operands `sub a5,'
+src/iut/armv7m_small/round.h:84: Error: unrecognized opcode `cmp a5,'
+src/iut/armv7m_small/round.h:85: Error: illegal operands `bne rbegin_204'
+lto-wrapper.exe: fatal error: riscv32-esp-elf-g++ returned 1 exit status
+compilation terminated.
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: error: lto-wrapper failed
+collect2.exe: error: ld returned 1 exit status
+*** [.pio\build\esp32h2-release-o2\firmware.elf] Error 1
+========================= [FAILED] Took 16.87 seconds =========================
+Environment              Status    Duration
+-----------------------  --------  ------------
+esp32h2-debug            IGNORED
+esp32h2-release-os       IGNORED
+esp32h2-release-o1       IGNORED
+esp32h2-release-o2       FAILED    00:00:16.872
+esp32h2-release-o3       IGNORED
+esp32s3-debug            IGNORED
+esp32s3-release-os       IGNORED
+esp32s3-release-o1       IGNORED
+esp32s3-release-o2       IGNORED
+esp32s3-release-o3       IGNORED
+nano-debug               IGNORED
+nano-release-os          IGNORED
+nano-release-o1          IGNORED
+nano-release-o2          IGNORED
+nano-release-o3          IGNORED
+mkrzero-debug            IGNORED
+mkrzero-release-os       IGNORED
+mkrzero-release-o1       IGNORED
+mkrzero-release-o2       IGNORED
+mkrzero-release-o3       IGNORED
+nano33ble-debug          IGNORED
+nano33ble-release-os     IGNORED
+nano33ble-release-o1     IGNORED
+nano33ble-release-o2     IGNORED
+nano33ble-release-o3     IGNORED
+nano_every-debug         IGNORED
+nano_every-release-os    IGNORED
+nano_every-release-o1    IGNORED
+nano_every-release-o2    IGNORED
+nano_every-release-o3    IGNORED
+uno-debug                IGNORED
+uno-release-os           IGNORED
+uno-release-o1           IGNORED
+uno-release-o2           IGNORED
+uno-release-o3           IGNORED
+nodemcuv2-release-os     IGNORED
+nodemcuv2-release-o1     IGNORED
+nodemcuv2-release-o2     IGNORED
+nodemcuv2-release-o3     IGNORED
+chipkit_mx3-release-os   IGNORED
+chipkit_mx3-release-o1   IGNORED
+chipkit_mx3-release-o2   IGNORED
+chipkit_mx3-release-o3   IGNORED
+chipkit_uc32-release-os  IGNORED
+chipkit_uc32-release-o1  IGNORED
+chipkit_uc32-release-o2  IGNORED
+chipkit_uc32-release-o3  IGNORED
+dueUSB-release-os        IGNORED
+dueUSB-release-o1        IGNORED
+dueUSB-release-o2        IGNORED
+dueUSB-release-o3        IGNORED
+==================== 1 failed, 0 succeeded in 00:00:16.872 ====================

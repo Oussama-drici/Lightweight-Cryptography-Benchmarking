@@ -1,0 +1,333 @@
+Warning! `src_filter` configuration option in section [env] is deprecated and will be removed in the next release! Please use `build_src_filter` instead
+--- Terminal on COM17 | 115200 8-N-1
+--- Available filters and text transformations: colorize, debug, default, direct, hexlify, log2file, nocontrol, printable, send_on_enter, time
+--- More details at https://bit.ly/pio-monitor-filters
+--- Quit: Ctrl+C | Menu: Ctrl+T | Help: Ctrl+T followed by Ctrl+H
+
+5 seconds
+4 seconds
+3 seconds
+2 seconds
+1 seconds
+# AEAD Benchmarking
+platform = esp32h2
+config = Os
+build time = Jan 24 2026 - 19:47:44
+variant = isapa128av20
+impl = ref
+timer = ESP32-Cycle-Count
+
+ad=0 msg=0 enc=403901 dec=404044 
+ad=0 msg=8 enc=798384 dec=798535 
+ad=0 msg=16 enc=807688 dec=807840 
+ad=0 msg=24 enc=817120 dec=817145 
+ad=0 msg=32 enc=826297 dec=826449 
+ad=0 msg=40 enc=835728 dec=835753 
+ad=0 msg=48 enc=844906 dec=845057 
+ad=0 msg=56 enc=854336 dec=854361 
+ad=0 msg=64 enc=863515 dec=863665 
+ad=0 msg=72 enc=872944 dec=872969 
+ad=0 msg=80 enc=882124 dec=882273 
+ad=0 msg=88 enc=891552 dec=891577 
+ad=0 msg=96 enc=900733 dec=900881 
+ad=0 msg=104 enc=910160 dec=910185 
+ad=0 msg=112 enc=919342 dec=919489 
+ad=0 msg=120 enc=928768 dec=928793 
+ad=0 msg=128 enc=937951 dec=938097 
+ad=8 msg=0 enc=408916 dec=409059 
+ad=8 msg=8 enc=803398 dec=803673 
+ad=8 msg=16 enc=812702 dec=812852 
+ad=8 msg=24 enc=822008 dec=822284 
+ad=8 msg=32 enc=831310 dec=831462 
+ad=8 msg=40 enc=840620 dec=840895 
+ad=8 msg=48 enc=849918 dec=850072 
+ad=8 msg=56 enc=859232 dec=859503 
+ad=8 msg=64 enc=868526 dec=868682 
+ad=8 msg=72 enc=877844 dec=878111 
+ad=8 msg=80 enc=887134 dec=887292 
+ad=8 msg=88 enc=896456 dec=896719 
+ad=8 msg=96 enc=905742 dec=905902 
+ad=8 msg=104 enc=915068 dec=915327 
+ad=8 msg=112 enc=924350 dec=924512 
+ad=8 msg=120 enc=933680 dec=933935 
+ad=8 msg=128 enc=942958 dec=943122 
+ad=16 msg=0 enc=413927 dec=414070 
+ad=16 msg=8 enc=808412 dec=808558 
+ad=16 msg=16 enc=817714 dec=817864 
+ad=16 msg=24 enc=827025 dec=827171 
+ad=16 msg=32 enc=836322 dec=836476 
+ad=16 msg=40 enc=845635 dec=845781 
+ad=16 msg=48 enc=854930 dec=855086 
+ad=16 msg=56 enc=864245 dec=864391 
+ad=16 msg=64 enc=873538 dec=873696 
+ad=16 msg=72 enc=882855 dec=883001 
+ad=16 msg=80 enc=892146 dec=892306 
+ad=16 msg=88 enc=901465 dec=901611 
+ad=16 msg=96 enc=910754 dec=910916 
+ad=16 msg=104 enc=920075 dec=920221 
+ad=16 msg=112 enc=929362 dec=929526 
+ad=16 msg=120 enc=938685 dec=938831 
+ad=16 msg=128 enc=947970 dec=948136 
+ad=24 msg=0 enc=418942 dec=419085 
+ad=24 msg=8 enc=813422 dec=813573 
+ad=24 msg=16 enc=822728 dec=822879 
+ad=24 msg=24 enc=832032 dec=832186 
+ad=24 msg=32 enc=841336 dec=841491 
+ad=24 msg=40 enc=850640 dec=850796 
+ad=24 msg=48 enc=859944 dec=860101 
+ad=24 msg=56 enc=869248 dec=869406 
+ad=24 msg=64 enc=878552 dec=878711 
+ad=24 msg=72 enc=887856 dec=888016 
+ad=24 msg=80 enc=897160 dec=897321 
+ad=24 msg=88 enc=906464 dec=906626 
+ad=24 msg=96 enc=915768 dec=915931 
+ad=24 msg=104 enc=925072 dec=925236 
+ad=24 msg=112 enc=934376 dec=934541 
+ad=24 msg=120 enc=943680 dec=943846 
+ad=24 msg=128 enc=952984 dec=953151 
+ad=32 msg=0 enc=423954 dec=424097 
+ad=32 msg=8 enc=818438 dec=818586 
+ad=32 msg=16 enc=827738 dec=827892 
+ad=32 msg=24 enc=837053 dec=837199 
+ad=32 msg=32 enc=846346 dec=846504 
+ad=32 msg=40 enc=855793 dec=855809 
+ad=32 msg=48 enc=864954 dec=865114 
+ad=32 msg=56 enc=874405 dec=874419 
+ad=32 msg=64 enc=883562 dec=883724 
+ad=32 msg=72 enc=893017 dec=893029 
+ad=32 msg=80 enc=902170 dec=902334 
+ad=32 msg=88 enc=911629 dec=911639 
+ad=32 msg=96 enc=920778 dec=920944 
+ad=32 msg=104 enc=930241 dec=930249 
+ad=32 msg=112 enc=939386 dec=939554 
+ad=32 msg=120 enc=948853 dec=948859 
+ad=32 msg=128 enc=957994 dec=958164 
+ad=40 msg=0 enc=428969 dec=429112 
+ad=40 msg=8 enc=823448 dec=823600 
+ad=40 msg=16 enc=832753 dec=832906 
+ad=40 msg=24 enc=842060 dec=842213 
+ad=40 msg=32 enc=851361 dec=851518 
+ad=40 msg=40 enc=860670 dec=860823 
+ad=40 msg=48 enc=869969 dec=870128 
+ad=40 msg=56 enc=879280 dec=879433 
+ad=40 msg=64 enc=888577 dec=888738 
+ad=40 msg=72 enc=897890 dec=898043 
+ad=40 msg=80 enc=907185 dec=907348 
+ad=40 msg=88 enc=916500 dec=916653 
+ad=40 msg=96 enc=925793 dec=925958 
+ad=40 msg=104 enc=935110 dec=935263 
+ad=40 msg=112 enc=944401 dec=944568 
+ad=40 msg=120 enc=953720 dec=953873 
+ad=40 msg=128 enc=963009 dec=963178 
+ad=48 msg=0 enc=433981 dec=434124 
+ad=48 msg=8 enc=828463 dec=828613 
+ad=48 msg=16 enc=837763 dec=837919 
+ad=48 msg=24 enc=847078 dec=847226 
+ad=48 msg=32 enc=856371 dec=856531 
+ad=48 msg=40 enc=865818 dec=865836 
+ad=48 msg=48 enc=874979 dec=875141 
+ad=48 msg=56 enc=884430 dec=884446 
+ad=48 msg=64 enc=893587 dec=893751 
+ad=48 msg=72 enc=903042 dec=903056 
+ad=48 msg=80 enc=912195 dec=912361 
+ad=48 msg=88 enc=921654 dec=921666 
+ad=48 msg=96 enc=930803 dec=930971 
+ad=48 msg=104 enc=940266 dec=940276 
+ad=48 msg=112 enc=949411 dec=949581 
+ad=48 msg=120 enc=958878 dec=958886 
+ad=48 msg=128 enc=968019 dec=968191 
+ad=56 msg=0 enc=438996 dec=439139 
+ad=56 msg=8 enc=833473 dec=833627 
+ad=56 msg=16 enc=842778 dec=842933 
+ad=56 msg=24 enc=852085 dec=852240 
+ad=56 msg=32 enc=861386 dec=861545 
+ad=56 msg=40 enc=870695 dec=870850 
+ad=56 msg=48 enc=879994 dec=880155 
+ad=56 msg=56 enc=889305 dec=889460 
+ad=56 msg=64 enc=898602 dec=898765 
+ad=56 msg=72 enc=907915 dec=908070 
+ad=56 msg=80 enc=917210 dec=917375 
+ad=56 msg=88 enc=926525 dec=926680 
+ad=56 msg=96 enc=935818 dec=935985 
+ad=56 msg=104 enc=945135 dec=945290 
+ad=56 msg=112 enc=954426 dec=954595 
+ad=56 msg=120 enc=963745 dec=963900 
+ad=56 msg=128 enc=973034 dec=973205 
+ad=64 msg=0 enc=444008 dec=444151 
+ad=64 msg=8 enc=838488 dec=838640 
+ad=64 msg=16 enc=847788 dec=847946 
+ad=64 msg=24 enc=857103 dec=857253 
+ad=64 msg=32 enc=866396 dec=866558 
+ad=64 msg=40 enc=875843 dec=875863 
+ad=64 msg=48 enc=885004 dec=885168 
+ad=64 msg=56 enc=894455 dec=894473 
+ad=64 msg=64 enc=903612 dec=903778 
+ad=64 msg=72 enc=913067 dec=913083 
+ad=64 msg=80 enc=922220 dec=922388 
+ad=64 msg=88 enc=931679 dec=931693 
+ad=64 msg=96 enc=940828 dec=940998 
+ad=64 msg=104 enc=950291 dec=950303 
+ad=64 msg=112 enc=959436 dec=959608 
+ad=64 msg=120 enc=968903 dec=968913 
+ad=64 msg=128 enc=978044 dec=978218 
+ad=72 msg=0 enc=449023 dec=449166 
+ad=72 msg=8 enc=843498 dec=843654 
+ad=72 msg=16 enc=852803 dec=852960 
+ad=72 msg=24 enc=862110 dec=862267 
+ad=72 msg=32 enc=871411 dec=871572 
+ad=72 msg=40 enc=880720 dec=880877 
+ad=72 msg=48 enc=890019 dec=890182 
+ad=72 msg=56 enc=899330 dec=899487 
+ad=72 msg=64 enc=908627 dec=908792 
+ad=72 msg=72 enc=917940 dec=918097 
+ad=72 msg=80 enc=927235 dec=927402 
+ad=72 msg=88 enc=936550 dec=936707 
+ad=72 msg=96 enc=945843 dec=946012 
+ad=72 msg=104 enc=955160 dec=955317 
+ad=72 msg=112 enc=964451 dec=964622 
+ad=72 msg=120 enc=973770 dec=973927 
+ad=72 msg=128 enc=983059 dec=983232 
+ad=80 msg=0 enc=454035 dec=454178 
+ad=80 msg=8 enc=848513 dec=848667 
+ad=80 msg=16 enc=857813 dec=857973 
+ad=80 msg=24 enc=867128 dec=867280 
+ad=80 msg=32 enc=876421 dec=876585 
+ad=80 msg=40 enc=885868 dec=885890 
+ad=80 msg=48 enc=895029 dec=895195 
+ad=80 msg=56 enc=904480 dec=904500 
+ad=80 msg=64 enc=913637 dec=913805 
+ad=80 msg=72 enc=923092 dec=923110 
+ad=80 msg=80 enc=932245 dec=932415 
+ad=80 msg=88 enc=941704 dec=941720 
+ad=80 msg=96 enc=950853 dec=951025 
+ad=80 msg=104 enc=960316 dec=960330 
+ad=80 msg=112 enc=969461 dec=969635 
+ad=80 msg=120 enc=978928 dec=978940 
+ad=80 msg=128 enc=988069 dec=988245 
+ad=88 msg=0 enc=459050 dec=459193 
+ad=88 msg=8 enc=853523 dec=853681 
+ad=88 msg=16 enc=862828 dec=862987 
+ad=88 msg=24 enc=872135 dec=872294 
+ad=88 msg=32 enc=881436 dec=881599 
+ad=88 msg=40 enc=890745 dec=890904 
+ad=88 msg=48 enc=900044 dec=900209 
+ad=88 msg=56 enc=909355 dec=909514 
+ad=88 msg=64 enc=918652 dec=918819 
+ad=88 msg=72 enc=927965 dec=928124 
+ad=88 msg=80 enc=937260 dec=937429 
+ad=88 msg=88 enc=946575 dec=946734 
+ad=88 msg=96 enc=955868 dec=956039 
+ad=88 msg=104 enc=965185 dec=965344 
+ad=88 msg=112 enc=974476 dec=974649 
+ad=88 msg=120 enc=983795 dec=983954 
+ad=88 msg=128 enc=993084 dec=993259 
+ad=96 msg=0 enc=464062 dec=464205 
+ad=96 msg=8 enc=858538 dec=858694 
+ad=96 msg=16 enc=867838 dec=868000 
+ad=96 msg=24 enc=877153 dec=877307 
+ad=96 msg=32 enc=886446 dec=886612 
+ad=96 msg=40 enc=895893 dec=895917 
+ad=96 msg=48 enc=905054 dec=905222 
+ad=96 msg=56 enc=914505 dec=914527 
+ad=96 msg=64 enc=923662 dec=923832 
+ad=96 msg=72 enc=933117 dec=933137 
+ad=96 msg=80 enc=942270 dec=942442 
+ad=96 msg=88 enc=951729 dec=951747 
+ad=96 msg=96 enc=960878 dec=961052 
+ad=96 msg=104 enc=970341 dec=970357 
+ad=96 msg=112 enc=979486 dec=979662 
+ad=96 msg=120 enc=988953 dec=988967 
+ad=96 msg=128 enc=998094 dec=998272 
+ad=104 msg=0 enc=469077 dec=469220 
+ad=104 msg=8 enc=863548 dec=863708 
+ad=104 msg=16 enc=872853 dec=873014 
+ad=104 msg=24 enc=882160 dec=882321 
+ad=104 msg=32 enc=891461 dec=891626 
+ad=104 msg=40 enc=900770 dec=900931 
+ad=104 msg=48 enc=910069 dec=910236 
+ad=104 msg=56 enc=919380 dec=919541 
+ad=104 msg=64 enc=928677 dec=928846 
+ad=104 msg=72 enc=937990 dec=938151 
+ad=104 msg=80 enc=947285 dec=947456 
+ad=104 msg=88 enc=956600 dec=956761 
+ad=104 msg=96 enc=965893 dec=966066 
+ad=104 msg=104 enc=975210 dec=975371 
+ad=104 msg=112 enc=984501 dec=984676 
+ad=104 msg=120 enc=993820 dec=993981 
+ad=104 msg=128 enc=1003109 dec=1003286 
+ad=112 msg=0 enc=474089 dec=474232 
+ad=112 msg=8 enc=868563 dec=868721 
+ad=112 msg=16 enc=877863 dec=878027 
+ad=112 msg=24 enc=887178 dec=887334 
+ad=112 msg=32 enc=896471 dec=896639 
+ad=112 msg=40 enc=905918 dec=905944 
+ad=112 msg=48 enc=915079 dec=915249 
+ad=112 msg=56 enc=924530 dec=924554 
+ad=112 msg=64 enc=933687 dec=933859 
+ad=112 msg=72 enc=943142 dec=943164 
+ad=112 msg=80 enc=952295 dec=952469 
+ad=112 msg=88 enc=961754 dec=961774 
+ad=112 msg=96 enc=970903 dec=971079 
+ad=112 msg=104 enc=980366 dec=980384 
+ad=112 msg=112 enc=989511 dec=989689 
+ad=112 msg=120 enc=998978 dec=998994 
+ad=112 msg=128 enc=1008119 dec=1008299 
+ad=120 msg=0 enc=479104 dec=479247 
+ad=120 msg=8 enc=873573 dec=873735 
+ad=120 msg=16 enc=882878 dec=883041 
+ad=120 msg=24 enc=892185 dec=892348 
+ad=120 msg=32 enc=901486 dec=901653 
+ad=120 msg=40 enc=910795 dec=910958 
+ad=120 msg=48 enc=920094 dec=920263 
+ad=120 msg=56 enc=929405 dec=929568 
+ad=120 msg=64 enc=938702 dec=938873 
+ad=120 msg=72 enc=948015 dec=948178 
+ad=120 msg=80 enc=957310 dec=957483 
+ad=120 msg=88 enc=966625 dec=966788 
+ad=120 msg=96 enc=975918 dec=976093 
+ad=120 msg=104 enc=985235 dec=985398 
+ad=120 msg=112 enc=994526 dec=994703 
+ad=120 msg=120 enc=1003845 dec=1004008 
+ad=120 msg=128 enc=1013134 dec=1013313 
+ad=128 msg=0 enc=484116 dec=484259 
+ad=128 msg=8 enc=878588 dec=878748 
+ad=128 msg=16 enc=887888 dec=888054 
+ad=128 msg=24 enc=897203 dec=897361 
+ad=128 msg=32 enc=906496 dec=906666 
+ad=128 msg=40 enc=915943 dec=915971 
+ad=128 msg=48 enc=925104 dec=925276 
+ad=128 msg=56 enc=934555 dec=934581 
+ad=128 msg=64 enc=943712 dec=943886 
+ad=128 msg=72 enc=953167 dec=953191 
+ad=128 msg=80 enc=962320 dec=962496 
+ad=128 msg=88 enc=971779 dec=971801 
+ad=128 msg=96 enc=980928 dec=981106 
+ad=128 msg=104 enc=990391 dec=990411 
+ad=128 msg=112 enc=999536 dec=999716 
+ad=128 msg=120 enc=1009003 dec=1009021 
+ad=128 msg=128 enc=1018144 dec=1018326 
+# AEAD Benchmarking
+platform = esp32h2
+config = Os
+build time = Jan 24 2026 - 19:47:44
+variant = isapa128av20
+impl = ref
+timer = ESP32-Cycle-Count
+
+ad=0 msg=256 enc=1086823 dec=1086961 
+ad=0 msg=384 enc=1235695 dec=1235825 
+ad=0 msg=512 enc=1384567 dec=1384689 
+ad=0 msg=640 enc=1533439 dec=1533553 
+# AEAD Benchmarking
+platform = esp32h2
+config = Os
+build time = Jan 24 2026 - 19:47:44
+variant = isapa128av20
+impl = ref
+timer = ESP32-Cycle-Count
+
+ad=256 msg=0 enc=564332 dec=564475 
+ad=384 msg=0 enc=644548 dec=644691 
+ad=512 msg=0 enc=724764 dec=724907 
+ad=640 msg=0 enc=804980 dec=805123 
+# lwc exit 0

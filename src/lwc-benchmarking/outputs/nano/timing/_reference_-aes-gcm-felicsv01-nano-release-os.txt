@@ -1,0 +1,1937 @@
+--- Terminal on COM11 | 38400 8-N-1
+--- Available filters and text transformations: colorize, debug, default, direct, hexlify, log2file, nocontrol, printable, send_on_enter, time
+--- More details at https://bit.ly/pio-monitor-filters
+--- Quit: Ctrl+C | Menu: Ctrl+T | Help: Ctrl+T followed by Ctrl+H
+
+
+--- LWC Benchmarking Nano ---
+# MCUSR: 0
+# AEAD Benchmarking (Global Buffers)
+platform = nano
+config = Os
+build time = Jan 14 2026 - 15:20:54
+variant = aes-gcm
+impl = felicsv01
+timer = cycles
+
+ad=0 msg=0 enc=142582 dec=142832 
+ad=0 msg=8 enc=256994 dec=257240 
+ad=0 msg=16 
+
+--- LWC Benchmarking Nano ---
+# MCUSR: 0
+# AEAD Benchmarking (Global Buffers)
+platform = nano
+config = Os
+build time = Jan 14 2026 - 15:20:54
+variant = aes-gcm
+impl = felicsv01
+timer = cycles
+
+ad=0 msg=0 enc=142582 dec=142832 
+ad=0 msg=8 enc=256994 dec=257240 
+ad=0 msg=16 
+
+--- LWC Benchmarking Nano ---
+# MCUSR: 0
+# AEAD Benchmarking (Global Buffers)
+platform = nano
+config = Os
+build time = Jan 14 2026 - 15:20:54
+variant = aes-gcm
+impl = felicsv01
+timer = cycles
+
+ad=0 msg=0 enc=142582 dec=142832 
+ad=0 msg=8 enc=256994 dec=257240 
+ad=0 msg=16 
+
+--- LWC Benchmarking Nano ---
+# MCUSR: 0
+# AEAD Benchmarking (Global Buffers)
+platform = nano
+config = Os
+build time = Jan 14 2026 - 15:20:54
+variant = aes-gcm
+impl = felicsv01
+timer = cycles
+
+ad=0 msg=0 enc=142582 dec=142832 
+ad=0 msg=8 enc=256994 dec=257240 
+ad=0 msg=16 enc=257190 dec=257365 
+ad=0 msg=24 enc=371602 dec=371852 
+ad=0 msg=32 enc=371802 dec=372052 
+ad=8 msg=0 
+
+--- LWC Benchmarking Nano ---
+# MCUSR: 0
+# AEAD Benchmarking (Global Buffers)
+platform = nano
+config = Os
+build time = Jan 14 2026 - 15:20:54
+variant = aes-gcm
+impl = felicsv01
+timer = cycles
+
+ad=0 msg=0 enc=142582 dec=142832 
+ad=0 msg=8 enc=256994 dec=257240 
+ad=0 msg=16 ␀enc=257119 dec=1351974 
+ad=0 msg=24 enc=371527 dec=371852 
+ad=0 msg=32 enc=371802 dec=372048 
+ad=8 msg=0 enc=232162 dec=232388 
+ad=8 msg=8 enc=346645 dec=346820 
+ad=8 msg=16 enc=346746 dec=347020 
+ad=8 msg=24 enc=461158 dec=461479 
+ad=8 msg=32 enc=3416150 dec=461707 
+ad=16 msg=0 enc=232198 dec=232491 
+ad=16 msg=8 enc=346606 dec=346828 
+ad=16 msg=16 enc=346881 dec=347056 
+ad=16 msg=24 enc=461257 dec=461440 
+ad=16 msg=32 enc=461461 dec=461636 
+ad=24 msg=0 ␀enc=321821 dec=1417155 
+ad=24 msg=8 
+
+--- LWC Benchmarking Nano ---
+# MCUSR: 0
+# AEAD Benchmarking (Global Buffers)
+platform = nano
+config = Os
+build time = Jan 14 2026 - 15:20:54
+variant = aes-gcm
+impl = felicsv01
+timer = cycles
+
+ad=0 msg=0 enc=142582 dec=142832 
+ad=0 msg=8 enc=256994 dec=257240 
+ad=0 msg=16 ␀enc=257119 dec=1351974 
+ad=0 msg=24 enc=371527 dec=371852 
+ad=0 msg=32 enc=371802 dec=372048 
+ad=8 msg=0 enc=232162 dec=232388 
+ad=8 msg=8 enc=346645 dec=346820 
+ad=8 msg=16 enc=346746 dec=347020 
+ad=8 msg=24 enc=461158 dec=461479 
+ad=8 msg=32 ␀enc=3251053 dec=461679 
+�
+
+--- LWC Benchmarking Nano ---
+# MCUSR: 0
+# AEAD Benchmarking (Global Buffers)
+platform = nano
+config = Os
+build time = Jan 14 2026 - 15:20:54
+variant = aes-gcm
+impl = felicsv01
+timer = cycles
+
+ad=0 msg=0 enc=142582 dec=142832 
+ad=0 msg=8 enc=256994 dec=257240 
+ad=0 msg=16 enc=257190 dec=257365 
+ad=0 msg=24 enc=371602 dec=371852 
+ad=0 msg=32 enc=371802 dec=372052 
+ad=8 msg=0 
+
+--- LWC Benchmarking Nano ---
+# MCUSR: 0
+# AEAD Benchmarking (Global Buffers)
+platform = nano
+config = Os
+build time = Jan 14 2026 - 15:20:54
+variant = aes-gcm
+impl = felicsv01
+timer = cycles
+
+ad=0 msg=0 enc=142582 dec=142832 
+ad=0 msg=8 enc=256994 dec=257240 
+ad=0 msg=16 
+
+--- LWC Benchmarking Nano ---
+# MCUSR: 0
+# AEAD Benchmarking (Global Buffers)
+platform = nano
+config = Os
+build time = Jan 14 2026 - 15:20:54
+variant = aes-gcm
+impl = felicsv01
+timer = cycles
+
+ad=0 msg=0 enc=142582 dec=142832 
+ad=0 msg=8 enc=256994 dec=257240 
+ad=0 msg=16 
+
+--- LWC Benchmarking Nano ---
+# MCUSR: 0
+# AEAD Benchmarking (Global Buffers)
+platform = nano
+config = Os
+build time = Jan 14 2026 - 15:20:54
+variant = aes-gcm
+impl = felicsv01
+timer = cycles
+
+ad=0 msg=0 enc=142582 dec=142832 
+ad=0 msg=8 enc=256994 dec=257240 
+ad=0 msg=16 ␀enc=257119 dec=1351974 
+ad=0 msg=24 enc=371527 dec=371852 
+ad=0 msg=32 enc=371802 dec=372048 
+ad=8 msg=0 enc=232162 dec=232388 
+ad=8 msg=8 enc=346645 dec=346820 
+ad=8 msg=16 enc=346746 dec=347020 
+ad=8 msg=24 enc=461158 dec=461479 
+ad=8 msg=32 enc=3416150 dec=461707 
+ad=16 msg=0 enc=232198 dec=232491 
+ad=16 msg=8 enc=346606 dec=346828 
+ad=16 msg=16 enc=346881 dec=347056 
+ad=16 msg=24 enc=461257 dec=461440 
+ad=16 msg=32 enc=461461 dec=461636 
+ad=24 msg=0 ␀enc=321821 dec=1417155 
+ad=24 msg=8 
+
+--- LWC Benchmarking Nano ---
+# MCUSR: 0
+# AEAD Benchmarking (Global Buffers)
+platform = nano
+config = Os
+build time = Jan 14 2026 - 15:20:54
+variant = aes-gcm
+impl = felicsv01
+timer = cycles
+
+ad=0 msg=0 enc=142582 dec=142832 
+ad=0 msg=8 enc=256994 dec=257240 
+ad=0 msg=16 ␀enc=257119 dec=1351974 
+ad=0 msg=24 enc=371527 dec=371852 
+ad=0 msg=32 enc=371802 dec=372048 
+ad=8 msg=0 enc=232162 dec=232388 
+ad=8 msg=8 enc=346645 dec=346820 
+ad=8 msg=16 enc=346746 dec=347020 
+ad=8 msg=24 enc=461158 dec=461479 
+ad=8 msg=32 ␀enc=3251053 dec=461679 
+�
+
+--- LWC Benchmarking Nano ---
+# MCUSR: 0
+# AEAD Benchmarking (Global Buffers)
+platform = nano
+config = Os
+build time = Jan 14 2026 - 15:20:54
+variant = aes-gcm
+impl = felicsv01
+timer = cycles
+
+ad=0 msg=0 enc=142582 dec=142832 
+ad=0 msg=8 enc=256994 dec=257240 
+ad=0 msg=16 
+
+--- LWC Benchmarking Nano ---
+# MCUSR: 0
+# AEAD Benchmarking (Global Buffers)
+platform = nano
+config = Os
+build time = Jan 14 2026 - 15:20:54
+variant = aes-gcm
+impl = felicsv01
+timer = cycles
+
+ad=0 msg=0 enc=142582 dec=142832 
+ad=0 msg=8 enc=256994 dec=257240 
+ad=0 msg=16 
+
+--- LWC Benchmarking Nano ---
+# MCUSR: 0
+# AEAD Benchmarking (Global Buffers)
+platform = nano
+config = Os
+build time = Jan 14 2026 - 15:20:54
+variant = aes-gcm
+impl = felicsv01
+timer = cycles
+
+ad=0 msg=0 enc=142582 dec=142832 
+ad=0 msg=8 enc=256994 dec=257240 
+ad=0 msg=16 enc=257190 dec=257365 
+ad=0 msg=24 enc=371602 dec=371852 
+ad=0 msg=32 enc=371802 dec=372052 
+ad=8 msg=0 
+
+--- LWC Benchmarking Nano ---
+# MCUSR: 0
+# AEAD Benchmarking (Global Buffers)
+platform = nano
+config = Os
+build time = Jan 14 2026 - 15:20:54
+variant = aes-gcm
+impl = felicsv01
+timer = cycles
+
+ad=0 msg=0 enc=142582 dec=142832 
+ad=0 msg=8 enc=256994 dec=257240 
+ad=0 msg=16 
+
+--- LWC Benchmarking Nano ---
+# MCUSR: 0
+# AEAD Benchmarking (Global Buffers)
+platform = nano
+config = Os
+build time = Jan 14 2026 - 15:20:54
+variant = aes-gcm
+impl = felicsv01
+timer = cycles
+
+ad=0 msg=0 enc=142582 dec=142832 
+ad=0 msg=8 enc=256994 dec=257240 
+ad=0 msg=16 enc=257190 dec=257365 
+ad=0 msg=24 enc=371602 dec=371852 
+ad=0 msg=32 enc=371802 dec=372052 
+ad=8 msg=0 
+
+--- LWC Benchmarking Nano ---
+# MCUSR: 0
+# AEAD Benchmarking (Global Buffers)
+platform = nano
+config = Os
+build time = Jan 14 2026 - 15:20:54
+variant = aes-gcm
+impl = felicsv01
+timer = cycles
+
+ad=0 msg=0 enc=142582 dec=142832 
+ad=0 msg=8 enc=256994 dec=257240 
+ad=0 msg=16 
+
+--- LWC Benchmarking Nano ---
+# MCUSR: 0
+# AEAD Benchmarking (Global Buffers)
+platform = nano
+config = Os
+build time = Jan 14 2026 - 15:20:54
+variant = aes-gcm
+impl = felicsv01
+timer = cycles
+
+ad=0 msg=0 enc=142582 dec=142832 
+ad=0 msg=8 enc=256994 dec=257240 
+ad=0 msg=16 enc=257190 dec=257365 
+ad=0 msg=24 enc=371602 dec=371852 
+ad=0 msg=32 enc=371802 dec=372052 
+ad=8 msg=0 ad=0 msg=48647 
+
+--- LWC Benchmarking Nano ---
+# MCUSR: 0
+# AEAD Benchmarking (Global Buffers)
+platform = nano
+config = Os
+build time = Jan 14 2026 - 15:20:54
+variant = aes-gcm
+impl = felicsv01
+timer = cycles
+
+ad=0 msg=0 enc=142582 dec=142832 
+ad=0 msg=8 enc=256994 dec=257240 
+ad=0 msg=16 ␀enc=257119 dec=1351974 
+ad=0 msg=24 enc=371527 dec=371852 
+ad=0 msg=32 enc=371802 dec=372048 
+ad=8 msg=0 enc=232162 dec=232388 
+ad=8 msg=8 enc=346645 dec=346820 
+ad=8 msg=16 enc=346746 dec=347020 
+ad=8 msg=24 enc=461158 dec=461479 
+ad=8 msg=32 enc=3416150 dec=461707 
+ad=16 msg=0 enc=232198 dec=232491 
+ad=16 msg=8 enc=346606 dec=346828 
+ad=16 msg=16 enc=346881 dec=347056 
+ad=16 msg=24 enc=461257 dec=461440 
+ad=16 msg=32 enc=461461 dec=461636 
+ad=24 msg=0 enc=321821 dec=322000 
+ad=24 msg=8 enc=436233 dec=436483 
+ad=24 msg=16 enc=436433 dec=436580 
+ad=24 msg=24 enc=550845 dec=551020 
+ad=24 msg=32 ␀enc=1615787 dec=551267 
+ad=32 msg=0 enc=321782 dec=322103 
+ad=32 msg=8 ␀␀enc=436265 dec=3255536 
+ad=32 msg=16 
+
+--- LWC Benchmarking Nano ---
+# MCUSR: 0
+# AEAD Benchmarking (Global Buffers)
+platform = nano
+config = Os
+build time = Jan 14 2026 - 15:20:54
+variant = aes-gcm
+impl = felicsv01
+timer = cycles
+
+ad=0 msg=0 enc=142582 dec=142832 
+ad=0 msg=8 enc=256994 dec=257240 
+ad=0 msg=16 
+
+--- LWC Benchmarking Nano ---
+# MCUSR: 0
+# AEAD Benchmarking (Global Buffers)
+platform = nano
+config = Os
+build time = Jan 14 2026 - 15:20:54
+variant = aes-gcm
+impl = felicsv01
+timer = cycles
+
+ad=0 msg=0 enc=142582 dec=142832 
+ad=0 msg=8 enc=256994 dec=257240 
+ad=0 msg=16 
+
+--- LWC Benchmarking Nano ---
+# MCUSR: 0
+# AEAD Benchmarking (Global Buffers)
+platform = nano
+config = Os
+build time = Jan 14 2026 - 15:20:54
+variant = aes-gcm
+impl = felicsv01
+timer = cycles
+
+ad=0 msg=0 enc=142582 dec=142832 
+ad=0 msg=8 enc=256994 dec=257240 
+ad=0 msg=16 enc=257190 dec=257365 
+ad=0 msg=24 enc=371602 dec=371852 
+ad=0 msg=32 enc=371802 dec=372052 
+ad=8 msg=0 ad=0 msg=48647 
+
+--- LWC Benchmarking Nano ---
+# MCUSR: 0
+# AEAD Benchmarking (Global Buffers)
+platform = nano
+config = Os
+build time = Jan 14 2026 - 15:20:54
+variant = aes-gcm
+impl = felicsv01
+timer = cycles
+
+ad=0 msg=0 enc=142582 dec=142832 
+ad=0 msg=8 enc=256994 dec=257240 
+ad=0 msg=16 ␀enc=257119 dec=1351974 
+ad=0 msg=24 enc=371527 dec=371852 
+ad=0 msg=32 enc=371802 dec=372048 
+ad=8 msg=0 enc=232162 dec=232388 
+ad=8 msg=8 enc=346645 dec=346820 
+ad=8 msg=16 enc=346746 dec=347020 
+ad=8 msg=24 enc=461158 dec=461479 
+ad=8 msg=32 enc=3416150 dec=461707 
+ad=16 msg=0 enc=232198 dec=232491 
+ad=16 msg=8 enc=346606 dec=346828 
+ad=16 msg=16 enc=346881 dec=347056 
+ad=16 msg=24 enc=461257 dec=461440 
+ad=16 msg=32 enc=461461 dec=461636 
+ad=24 msg=0 enc=321821 dec=322000 
+ad=24 msg=8 enc=436233 dec=436483 
+ad=24 msg=16 enc=436433 dec=436580 
+ad=24 msg=24 enc=550845 dec=551020 
+ad=24 msg=32 enc=550970 dec=551263 
+ad=32 msg=0 ␀
+
+--- LWC Benchmarking Nano ---
+# MCUSR: 0
+# AEAD Benchmarking (Global Buffers)
+platform = nano
+config = Os
+build time = Jan 14 2026 - 15:20:54
+variant = aes-gcm
+impl = felicsv01
+timer = cycles
+
+ad=0 msg=0 enc=142582 dec=142832 
+ad=0 msg=8 enc=256994 dec=257240 
+ad=0 msg=16 ␀enc=257119 dec=1351974 
+ad=0 msg=24 enc=371527 dec=371852 
+ad=0 msg=32 enc=371802 dec=372048 
+ad=8 msg=0 enc=232162 dec=232388 
+ad=8 msg=8 enc=346645 dec=346820 
+ad=8 msg=16 enc=346746 dec=347020 
+ad=8 msg=24 enc=461158 dec=461479 
+ad=8 msg=32 enc=3416150 dec=461707 
+ad=16 msg=0 enc=232198 dec=232491 
+ad=16 msg=8 enc=346606 dec=346828 
+ad=16 msg=16 enc=346881 dec=347056 
+ad=16 msg=24 enc=461257 dec=461440 
+ad=16 msg=32 enc=461461 dec=461636 
+ad=24 msg=0 enc=321821 dec=322000 
+ad=24 msg=8 enc=436233 dec=436483 
+ad=24 msg=16 enc=436433 dec=436580 
+ad=24 msg=24 enc=550845 dec=551020 
+ad=24 msg=32 enc=550970 dec=551263 
+ad=32 msg=0 ␀
+
+--- LWC Benchmarking Nano ---
+# MCUSR: 0
+# AEAD Benchmarking (Global Buffers)
+platform = nano
+config = Os
+build time = Jan 14 2026 - 15:20:54
+variant = aes-gcm
+impl = felicsv01
+timer = cycles
+
+ad=0 msg=0 enc=142582 dec=142832 
+ad=0 msg=8 enc=256994 dec=257240 
+ad=0 msg=16 
+
+--- LWC Benchmarking Nano ---
+# MCUSR: 0
+# AEAD Benchmarking (Global Buffers)
+platform = nano
+config = Os
+build time = Jan 14 2026 - 15:20:54
+variant = aes-gcm
+impl = felicsv01
+timer = cycles
+
+ad=0 msg=0 enc=142582 dec=142832 
+ad=0 msg=8 enc=256994 dec=257240 
+ad=0 msg=16 enc=257190 dec=257365 
+ad=0 msg=24 enc=371602 dec=371852 
+ad=0 msg=32 enc=371802 dec=372052 
+ad=8 msg=0 
+
+--- LWC Benchmarking Nano ---
+# MCUSR: 0
+# AEAD Benchmarking (Global Buffers)
+platform = nano
+config = Os
+build time = Jan 14 2026 - 15:20:54
+variant = aes-gcm
+impl = felicsv01
+timer = cycles
+
+ad=0 msg=0 enc=142582 dec=142832 
+ad=0 msg=8 enc=256994 dec=257240 
+ad=0 msg=16 
+
+--- LWC Benchmarking Nano ---
+# MCUSR: 0
+# AEAD Benchmarking (Global Buffers)
+platform = nano
+config = Os
+build time = Jan 14 2026 - 15:20:54
+variant = aes-gcm
+impl = felicsv01
+timer = cycles
+
+ad=0 msg=0 enc=142582 dec=142832 
+ad=0 msg=8 enc=256994 dec=257240 
+ad=0 msg=16 
+
+--- LWC Benchmarking Nano ---
+# MCUSR: 0
+# AEAD Benchmarking (Global Buffers)
+platform = nano
+config = Os
+build time = Jan 14 2026 - 15:20:54
+variant = aes-gcm
+impl = felicsv01
+timer = cycles
+
+ad=0 msg=0 enc=142582 dec=142832 
+ad=0 msg=8 enc=256994 dec=257240 
+ad=0 msg=16 enc=257190 dec=257365 
+ad=0 msg=24 enc=371602 dec=371852 
+ad=0 msg=32 enc=371802 dec=372052 
+ad=8 msg=0 ad=0 msg=48647 
+
+--- LWC Benchmarking Nano ---
+# MCUSR: 0
+# AEAD Benchmarking (Global Buffers)
+platform = nano
+config = Os
+build time = Jan 14 2026 - 15:20:54
+variant = aes-gcm
+impl = felicsv01
+timer = cycles
+
+ad=0 msg=0 enc=142582 dec=142832 
+ad=0 msg=8 enc=256994 dec=257240 
+ad=0 msg=16 
+
+--- LWC Benchmarking Nano ---
+# MCUSR: 0
+# AEAD Benchmarking (Global Buffers)
+platform = nano
+config = Os
+build time = Jan 14 2026 - 15:20:54
+variant = aes-gcm
+impl = felicsv01
+timer = cycles
+
+ad=0 msg=0 enc=142582 dec=142832 
+ad=0 msg=8 enc=256994 dec=257240 
+ad=0 msg=16 
+
+--- LWC Benchmarking Nano ---
+# MCUSR: 0
+# AEAD Benchmarking (Global Buffers)
+platform = nano
+config = Os
+build time = Jan 14 2026 - 15:20:54
+variant = aes-gcm
+impl = felicsv01
+timer = cycles
+
+ad=0 msg=0 enc=142582 dec=142832 
+ad=0 msg=8 enc=256994 dec=257240 
+ad=0 msg=16 ␀enc=257119 dec=1351974 
+ad=0 msg=24 enc=371527 dec=371852 
+ad=0 msg=32 enc=371802 dec=372048 
+ad=8 msg=0 enc=232162 dec=232388 
+ad=8 msg=8 enc=346645 dec=346820 
+ad=8 msg=16 enc=346746 dec=347020 
+ad=8 msg=24 enc=461158 dec=461479 
+ad=8 msg=32 enc=2186231 dec=461679 
+ad=16 msg=0 enc=232198 dec=232519 
+ad=16 msg=8 enc=346649 dec=346856 
+ad=16 msg=16 enc=346877 dec=347028 
+ad=16 msg=24 enc=2186218 dec=461436 
+ad=16 msg=32 
+
+--- LWC Benchmarking Nano ---
+# MCUSR: 0
+# AEAD Benchmarking (Global Buffers)
+platform = nano
+config = Os
+build time = Jan 14 2026 - 15:20:54
+variant = aes-gcm
+impl = felicsv01
+timer = cycles
+
+ad=0 msg=0 enc=142582 dec=142832 
+ad=0 msg=8 enc=256994 dec=257240 
+ad=0 msg=16 enc=257190 dec=257365 
+ad=0 msg=24 enc=371602 dec=371852 
+ad=0 msg=32 enc=371802 dec=372052 
+ad=8 msg=0 ad=0 msg=48647 
+
+--- LWC Benchmarking Nano ---
+# MCUSR: 0
+# AEAD Benchmarking (Global Buffers)
+platform = nano
+config = Os
+build time = Jan 14 2026 - 15:20:54
+variant = aes-gcm
+impl = felicsv01
+timer = cycles
+
+ad=0 msg=0 enc=142582 dec=142832 
+ad=0 msg=8 enc=256994 dec=257240 
+ad=0 msg=16 enc=257190 dec=257365 
+ad=0 msg=24 enc=371602 dec=371852 
+ad=0 msg=32 enc=371802 dec=372052 
+ad=8 msg=0 
+
+--- LWC Benchmarking Nano ---
+# MCUSR: 0
+# AEAD Benchmarking (Global Buffers)
+platform = nano
+config = Os
+build time = Jan 14 2026 - 15:20:54
+variant = aes-gcm
+impl = felicsv01
+timer = cycles
+
+ad=0 msg=0 enc=142582 dec=142832 
+ad=0 msg=8 enc=256994 dec=257240 
+ad=0 msg=16 
+
+--- LWC Benchmarking Nano ---
+# MCUSR: 0
+# AEAD Benchmarking (Global Buffers)
+platform = nano
+config = Os
+build time = Jan 14 2026 - 15:20:54
+variant = aes-gcm
+impl = felicsv01
+timer = cycles
+
+ad=0 msg=0 enc=142582 dec=142832 
+ad=0 msg=8 enc=256994 dec=257240 
+ad=0 msg=16 
+
+--- LWC Benchmarking Nano ---
+# MCUSR: 0
+# AEAD Benchmarking (Global Buffers)
+platform = nano
+config = Os
+build time = Jan 14 2026 - 15:20:54
+variant = aes-gcm
+impl = felicsv01
+timer = cycles
+
+ad=0 msg=0 enc=142582 dec=142832 
+ad=0 msg=8 enc=256994 dec=257240 
+ad=0 msg=16 
+
+--- LWC Benchmarking Nano ---
+# MCUSR: 0
+# AEAD Benchmarking (Global Buffers)
+platform = nano
+config = Os
+build time = Jan 14 2026 - 15:20:54
+variant = aes-gcm
+impl = felicsv01
+timer = cycles
+
+ad=0 msg=0 enc=142582 dec=142832 
+ad=0 msg=8 enc=256994 dec=257240 
+ad=0 msg=16 ␀enc=257119 dec=1351974 
+ad=0 msg=24 enc=371527 dec=371852 
+ad=0 msg=32 enc=371802 dec=372048 
+ad=8 msg=0 enc=232162 dec=232388 
+ad=8 msg=8 enc=346645 dec=346820 
+ad=8 msg=16 enc=346746 dec=347020 
+ad=8 msg=24 enc=461158 dec=461479 
+ad=8 msg=32 enc=3416150 dec=461707 
+ad=16 msg=0 enc=232198 dec=232491 
+ad=16 msg=8 enc=346606 dec=346828 
+ad=16 msg=16 enc=346881 dec=347056 
+ad=16 msg=24 enc=461257 dec=461440 
+ad=16 msg=32 enc=461461 dec=461636 
+ad=24 msg=0 ␀enc=321821 dec=1417155 
+ad=24 msg=8 
+
+--- LWC Benchmarking Nano ---
+# MCUSR: 0
+# AEAD Benchmarking (Global Buffers)
+platform = nano
+config = Os
+build time = Jan 14 2026 - 15:20:54
+variant = aes-gcm
+impl = felicsv01
+timer = cycles
+
+ad=0 msg=0 enc=142582 dec=142832 
+ad=0 msg=8 enc=256994 dec=257240 
+ad=0 msg=16 enc=257190 dec=257365 
+ad=0 msg=24 enc=371602 dec=371852 
+ad=0 msg=32 enc=371802 dec=372052 
+ad=8 msg=0 
+
+--- LWC Benchmarking Nano ---
+# MCUSR: 0
+# AEAD Benchmarking (Global Buffers)
+platform = nano
+config = Os
+build time = Jan 14 2026 - 15:20:54
+variant = aes-gcm
+impl = felicsv01
+timer = cycles
+
+ad=0 msg=0 enc=142582 dec=142832 
+ad=0 msg=8 enc=256994 dec=257240 
+ad=0 msg=16 
+
+--- LWC Benchmarking Nano ---
+# MCUSR: 0
+# AEAD Benchmarking (Global Buffers)
+platform = nano
+config = Os
+build time = Jan 14 2026 - 15:20:54
+variant = aes-gcm
+impl = felicsv01
+timer = cycles
+
+ad=0 msg=0 enc=142582 dec=142832 
+ad=0 msg=8 enc=256994 dec=257240 
+ad=0 msg=16 
+
+--- LWC Benchmarking Nano ---
+# MCUSR: 0
+# AEAD Benchmarking (Global Buffers)
+platform = nano
+config = Os
+build time = Jan 14 2026 - 15:20:54
+variant = aes-gcm
+impl = felicsv01
+timer = cycles
+
+ad=0 msg=0 enc=142582 dec=142832 
+ad=0 msg=8 enc=256994 dec=257240 
+ad=0 msg=16 
+
+--- LWC Benchmarking Nano ---
+# MCUSR: 0
+# AEAD Benchmarking (Global Buffers)
+platform = nano
+config = Os
+build time = Jan 14 2026 - 15:20:54
+variant = aes-gcm
+impl = felicsv01
+timer = cycles
+
+ad=0 msg=0 enc=142582 dec=142832 
+ad=0 msg=8 enc=256994 dec=257240 
+ad=0 msg=16 ␀enc=257119 dec=1351974 
+ad=0 msg=24 enc=371527 dec=371852 
+ad=0 msg=32 enc=371802 dec=372048 
+ad=8 msg=0 enc=232162 dec=232388 
+ad=8 msg=8 enc=346645 dec=346820 
+ad=8 msg=16 enc=346746 dec=347020 
+ad=8 msg=24 enc=461158 dec=461479 
+ad=8 msg=32 ␀enc=3251053 dec=461679 
+�
+
+--- LWC Benchmarking Nano ---
+# MCUSR: 0
+# AEAD Benchmarking (Global Buffers)
+platform = nano
+config = Os
+build time = Jan 14 2026 - 15:20:54
+variant = aes-gcm
+impl = felicsv01
+timer = cycles
+
+ad=0 msg=0 enc=142582 dec=142832 
+ad=0 msg=8 enc=256994 dec=257240 
+ad=0 msg=16 
+
+--- LWC Benchmarking Nano ---
+# MCUSR: 0
+# AEAD Benchmarking (Global Buffers)
+platform = nano
+config = Os
+build time = Jan 14 2026 - 15:20:54
+variant = aes-gcm
+impl = felicsv01
+timer = cycles
+
+ad=0 msg=0 enc=142582 dec=142832 
+ad=0 msg=8 enc=256994 dec=257240 
+ad=0 msg=16 
+
+--- LWC Benchmarking Nano ---
+# MCUSR: 0
+# AEAD Benchmarking (Global Buffers)
+platform = nano
+config = Os
+build time = Jan 14 2026 - 15:20:54
+variant = aes-gcm
+impl = felicsv01
+timer = cycles
+
+ad=0 msg=0 enc=142582 dec=142832 
+ad=0 msg=8 enc=256994 dec=257240 
+ad=0 msg=16 enc=257190 dec=257365 
+ad=0 msg=24 enc=371602 dec=371852 
+ad=0 msg=32 enc=371802 dec=372052 
+ad=8 msg=0 
+
+--- LWC Benchmarking Nano ---
+# MCUSR: 0
+# AEAD Benchmarking (Global Buffers)
+platform = nano
+config = Os
+build time = Jan 14 2026 - 15:20:54
+variant = aes-gcm
+impl = felicsv01
+timer = cycles
+
+ad=0 msg=0 enc=142582 dec=142832 
+ad=0 msg=8 enc=256994 dec=257240 
+ad=0 msg=16 enc=257190 dec=257365 
+ad=0 msg=24 enc=371602 dec=371852 
+ad=0 msg=32 enc=371802 dec=372052 
+ad=8 msg=0 
+
+--- LWC Benchmarking Nano ---
+# MCUSR: 0
+# AEAD Benchmarking (Global Buffers)
+platform = nano
+config = Os
+build time = Jan 14 2026 - 15:20:54
+variant = aes-gcm
+impl = felicsv01
+timer = cycles
+
+ad=0 msg=0 enc=142582 dec=142832 
+ad=0 msg=8 enc=256994 dec=257240 
+ad=0 msg=16 ␀enc=257119 dec=1351974 
+ad=0 msg=24 enc=371527 dec=371852 
+ad=0 msg=32 enc=371802 dec=372048 
+ad=8 msg=0 enc=232162 dec=232388 
+ad=8 msg=8 enc=346645 dec=346820 
+ad=8 msg=16 enc=346746 dec=347020 
+ad=8 msg=24 enc=461158 dec=461479 
+ad=8 msg=32 enc=3416150 dec=461707 
+ad=16 msg=0 enc=232198 dec=232491 
+ad=16 msg=8 enc=346606 dec=346828 
+ad=16 msg=16 enc=346881 dec=347056 
+ad=16 msg=24 enc=461257 dec=461440 
+ad=16 msg=32 enc=461461 dec=461636 
+ad=24 msg=0 ␀enc=321821 dec=1417155 
+ad=24 msg=8 
+
+--- LWC Benchmarking Nano ---
+# MCUSR: 0
+# AEAD Benchmarking (Global Buffers)
+platform = nano
+config = Os
+build time = Jan 14 2026 - 15:20:54
+variant = aes-gcm
+impl = felicsv01
+timer = cycles
+
+ad=0 msg=0 enc=142582 dec=142832 
+ad=0 msg=8 enc=256994 dec=257240 
+ad=0 msg=16 
+
+--- LWC Benchmarking Nano ---
+# MCUSR: 0
+# AEAD Benchmarking (Global Buffers)
+platform = nano
+config = Os
+build time = Jan 14 2026 - 15:20:54
+variant = aes-gcm
+impl = felicsv01
+timer = cycles
+
+ad=0 msg=0 enc=142582 dec=142832 
+ad=0 msg=8 enc=256994 dec=257240 
+ad=0 msg=16 
+
+--- LWC Benchmarking Nano ---
+# MCUSR: 0
+# AEAD Benchmarking (Global Buffers)
+platform = nano
+config = Os
+build time = Jan 14 2026 - 15:20:54
+variant = aes-gcm
+impl = felicsv01
+timer = cycles
+
+ad=0 msg=0 enc=142582 dec=142832 
+ad=0 msg=8 enc=256994 dec=257240 
+ad=0 msg=16 ␀enc=257119 dec=1351974 
+ad=0 msg=24 enc=371527 dec=371852 
+ad=0 msg=32 enc=371802 dec=372048 
+ad=8 msg=0 enc=232162 dec=232388 
+ad=8 msg=8 enc=346645 dec=346820 
+ad=8 msg=16 enc=346746 dec=347020 
+ad=8 msg=24 enc=461158 dec=461479 
+ad=8 msg=32 ␀enc=3251053 dec=461679 
+a=16 msg=0 enc=232166 dec=232444 
+ad=16 msg=8 ␀enc=3368388 dec=346856 
+ad=16 msg=16 enc=346778 dec=347056 
+ad=16 msg=24 ␀enc=1525842 dec=461440 
+ad=16 msg=32 enc=461461 dec=461711 
+ad=24 msg=0 
+
+--- LWC Benchmarking Nano ---
+# MCUSR: 0
+# AEAD Benchmarking (Global Buffers)
+platform = nano
+config = Os
+build time = Jan 14 2026 - 15:20:54
+variant = aes-gcm
+impl = felicsv01
+timer = cycles
+
+ad=0 msg=0 enc=142582 dec=142832 
+ad=0 msg=8 enc=256994 dec=257240 
+ad=0 msg=16 ␀enc=257119 dec=1351974 
+ad=0 msg=24 enc=371527 dec=371852 
+ad=0 msg=32 enc=371802 dec=372048 
+ad=8 msg=0 enc=232162 dec=232388 
+ad=8 msg=8 enc=346645 dec=346820 
+ad=8 msg=16 enc=346746 dec=347020 
+ad=8 msg=24 enc=461158 dec=461479 
+ad=8 msg=32 enc=3416150 dec=461707 
+ad=16 msg=0 enc=232198 dec=232491 
+ad=16 msg=8 enc=346606 dec=346828 
+ad=16 msg=16 enc=346881 dec=347056 
+ad=16 msg=24 enc=461257 dec=461440 
+ad=16 msg=32 enc=461461 dec=461636 
+ad=24 msg=0 ␀enc=321821 dec=1417155 
+ad=24 msg=8 
+
+--- LWC Benchmarking Nano ---
+# MCUSR: 0
+# AEAD Benchmarking (Global Buffers)
+platform = nano
+config = Os
+build time = Jan 14 2026 - 15:20:54
+variant = aes-gcm
+impl = felicsv01
+timer = cycles
+
+ad=0 msg=0 enc=142582 dec=142832 
+ad=0 msg=8 enc=256994 dec=257240 
+ad=0 msg=16 enc=257190 dec=257365 
+ad=0 msg=24 enc=371602 dec=371852 
+ad=0 msg=32 enc=371802 dec=372052 
+ad=8 msg=0 ad=0 msg=48647 
+
+--- LWC Benchmarking Nano ---
+# MCUSR: 0
+# AEAD Benchmarking (Global Buffers)
+platform = nano
+config = Os
+build time = Jan 14 2026 - 15:20:54
+variant = aes-gcm
+impl = felicsv01
+timer = cycles
+
+ad=0 msg=0 enc=142582 dec=142832 
+ad=0 msg=8 enc=256994 dec=257240 
+ad=0 msg=16 enc=257190 dec=257365 
+ad=0 msg=24 enc=371602 dec=371852 
+ad=0 msg=32 enc=371802 dec=372052 
+ad=8 msg=0 
+
+--- LWC Benchmarking Nano ---
+# MCUSR: 0
+# AEAD Benchmarking (Global Buffers)
+platform = nano
+config = Os
+build time = Jan 14 2026 - 15:20:54
+variant = aes-gcm
+impl = felicsv01
+timer = cycles
+
+ad=0 msg=0 enc=142582 dec=142832 
+ad=0 msg=8 enc=256994 dec=257240 
+ad=0 msg=16 enc=257190 dec=257365 
+ad=0 msg=24 enc=371602 dec=371852 
+ad=0 msg=32 enc=371802 dec=372052 
+ad=8 msg=0 ad=0 msg=48647 
+
+--- LWC Benchmarking Nano ---
+# MCUSR: 0
+# AEAD Benchmarking (Global Buffers)
+platform = nano
+config = Os
+build time = Jan 14 2026 - 15:20:54
+variant = aes-gcm
+impl = felicsv01
+timer = cycles
+
+ad=0 msg=0 enc=142582 dec=142832 
+ad=0 msg=8 enc=256994 dec=257240 
+ad=0 msg=16 ␀enc=257119 dec=1351974 
+ad=0 msg=24 enc=371527 dec=371852 
+ad=0 msg=32 enc=371802 dec=372048 
+ad=8 msg=0 enc=232162 dec=232388 
+ad=8 msg=8 enc=346645 dec=346820 
+ad=8 msg=16 enc=346746 dec=347020 
+ad=8 msg=24 enc=461158 dec=461479 
+ad=8 msg=32 ␀enc=3251053 dec=461679 
+�
+
+--- LWC Benchmarking Nano ---
+# MCUSR: 0
+# AEAD Benchmarking (Global Buffers)
+platform = nano
+config = Os
+build time = Jan 14 2026 - 15:20:54
+variant = aes-gcm
+impl = felicsv01
+timer = cycles
+
+ad=0 msg=0 enc=142582 dec=142832 
+ad=0 msg=8 enc=256994 dec=257240 
+ad=0 msg=16 enc=257190 dec=257365 
+ad=0 msg=24 enc=371602 dec=371852 
+ad=0 msg=32 enc=371802 dec=372052 
+ad=8 msg=0 ad=0 msg=48647 
+
+--- LWC Benchmarking Nano ---
+# MCUSR: 0
+# AEAD Benchmarking (Global Buffers)
+platform = nano
+config = Os
+build time = Jan 14 2026 - 15:20:54
+variant = aes-gcm
+impl = felicsv01
+timer = cycles
+
+ad=0 msg=0 enc=142582 dec=142832 
+ad=0 msg=8 enc=256994 dec=257240 
+ad=0 msg=16 
+
+--- LWC Benchmarking Nano ---
+# MCUSR: 0
+# AEAD Benchmarking (Global Buffers)
+platform = nano
+config = Os
+build time = Jan 14 2026 - 15:20:54
+variant = aes-gcm
+impl = felicsv01
+timer = cycles
+
+ad=0 msg=0 enc=142582 dec=142832 
+ad=0 msg=8 enc=256994 dec=257240 
+ad=0 msg=16 
+
+--- LWC Benchmarking Nano ---
+# MCUSR: 0
+# AEAD Benchmarking (Global Buffers)
+platform = nano
+config = Os
+build time = Jan 14 2026 - 15:20:54
+variant = aes-gcm
+impl = felicsv01
+timer = cycles
+
+ad=0 msg=0 enc=142582 dec=142832 
+ad=0 msg=8 enc=256994 dec=257240 
+ad=0 msg=16 
+
+--- LWC Benchmarking Nano ---
+# MCUSR: 0
+# AEAD Benchmarking (Global Buffers)
+platform = nano
+config = Os
+build time = Jan 14 2026 - 15:20:54
+variant = aes-gcm
+impl = felicsv01
+timer = cycles
+
+ad=0 msg=0 enc=142582 dec=142832 
+ad=0 msg=8 enc=256994 dec=257240 
+ad=0 msg=16 enc=257190 dec=257365 
+ad=0 msg=24 enc=371602 dec=371852 
+ad=0 msg=32 enc=371802 dec=372052 
+ad=8 msg=0 ad=0 msg=48647 
+
+--- LWC Benchmarking Nano ---
+# MCUSR: 0
+# AEAD Benchmarking (Global Buffers)
+platform = nano
+config = Os
+build time = Jan 14 2026 - 15:20:54
+variant = aes-gcm
+impl = felicsv01
+timer = cycles
+
+ad=0 msg=0 enc=142582 dec=142832 
+ad=0 msg=8 enc=256994 dec=257240 
+ad=0 msg=16 enc=257190 dec=257365 
+ad=0 msg=24 enc=371602 dec=371852 
+ad=0 msg=32 enc=371802 dec=372052 
+ad=8 msg=0 
+
+--- LWC Benchmarking Nano ---
+# MCUSR: 0
+# AEAD Benchmarking (Global Buffers)
+platform = nano
+config = Os
+build time = Jan 14 2026 - 15:20:54
+variant = aes-gcm
+impl = felicsv01
+timer = cycles
+
+ad=0 msg=0 enc=142582 dec=142832 
+ad=0 msg=8 enc=256994 dec=257240 
+ad=0 msg=16 enc=257190 dec=257365 
+ad=0 msg=24 enc=371602 dec=371852 
+ad=0 msg=32 enc=371802 dec=372052 
+ad=8 msg=0 ad=0 msg=48647 
+
+--- LWC Benchmarking Nano ---
+# MCUSR: 0
+# AEAD Benchmarking (Global Buffers)
+platform = nano
+config = Os
+build time = Jan 14 2026 - 15:20:54
+variant = aes-gcm
+impl = felicsv01
+timer = cycles
+
+ad=0 msg=0 enc=142582 dec=142832 
+ad=0 msg=8 enc=256994 dec=257240 
+ad=0 msg=16 enc=257190 dec=257365 
+ad=0 msg=24 enc=371602 dec=371852 
+ad=0 msg=32 enc=371802 dec=372052 
+ad=8 msg=0 ad=0 msg=48647 
+
+--- LWC Benchmarking Nano ---
+# MCUSR: 0
+# AEAD Benchmarking (Global Buffers)
+platform = nano
+config = Os
+build time = Jan 14 2026 - 15:20:54
+variant = aes-gcm
+impl = felicsv01
+timer = cycles
+
+ad=0 msg=0 enc=142582 dec=142832 
+ad=0 msg=8 enc=256994 dec=257240 
+ad=0 msg=16 enc=257190 dec=257365 
+ad=0 msg=24 enc=371602 dec=371852 
+ad=0 msg=32 enc=371802 dec=372052 
+ad=8 msg=0 
+
+--- LWC Benchmarking Nano ---
+# MCUSR: 0
+# AEAD Benchmarking (Global Buffers)
+platform = nano
+config = Os
+build time = Jan 14 2026 - 15:20:54
+variant = aes-gcm
+impl = felicsv01
+timer = cycles
+
+ad=0 msg=0 enc=142582 dec=142832 
+ad=0 msg=8 enc=256994 dec=257240 
+ad=0 msg=16 enc=257190 dec=257365 
+ad=0 msg=24 enc=371602 dec=371852 
+ad=0 msg=32 enc=371802 dec=372052 
+ad=8 msg=0 ad=0 msg=48647 
+
+--- LWC Benchmarking Nano ---
+# MCUSR: 0
+# AEAD Benchmarking (Global Buffers)
+platform = nano
+config = Os
+build time = Jan 14 2026 - 15:20:54
+variant = aes-gcm
+impl = felicsv01
+timer = cycles
+
+ad=0 msg=0 enc=142582 dec=142832 
+ad=0 msg=8 enc=256994 dec=257240 
+ad=0 msg=16 
+
+--- LWC Benchmarking Nano ---
+# MCUSR: 0
+# AEAD Benchmarking (Global Buffers)
+platform = nano
+config = Os
+build time = Jan 14 2026 - 15:20:54
+variant = aes-gcm
+impl = felicsv01
+timer = cycles
+
+ad=0 msg=0 enc=142582 dec=142832 
+ad=0 msg=8 enc=256994 dec=257240 
+ad=0 msg=16 ␀enc=257119 dec=1351974 
+ad=0 msg=24 enc=371527 dec=371852 
+ad=0 msg=32 enc=371802 dec=372048 
+ad=8 msg=0 enc=232162 dec=232388 
+ad=8 msg=8 enc=346645 dec=346820 
+ad=8 msg=16 enc=346746 dec=347020 
+ad=8 msg=24 enc=461158 dec=461479 
+ad=8 msg=32 enc=2186231 dec=461679 
+ad=16 msg=0 enc=232198 dec=232519 
+ad=16 msg=8 enc=346649 dec=346856 
+ad=16 msg=16 enc=346877 dec=347028 
+ad=16 msg=24 enc=2186218 dec=461436 
+ad=16 msg=32 
+
+--- LWC Benchmarking Nano ---
+# MCUSR: 0
+# AEAD Benchmarking (Global Buffers)
+platform = nano
+config = Os
+build time = Jan 14 2026 - 15:20:54
+variant = aes-gcm
+impl = felicsv01
+timer = cycles
+
+ad=0 msg=0 enc=142582 dec=142832 
+ad=0 msg=8 enc=256994 dec=257240 
+ad=0 msg=16 
+
+--- LWC Benchmarking Nano ---
+# MCUSR: 0
+# AEAD Benchmarking (Global Buffers)
+platform = nano
+config = Os
+build time = Jan 14 2026 - 15:20:54
+variant = aes-gcm
+impl = felicsv01
+timer = cycles
+
+ad=0 msg=0 enc=142582 dec=142832 
+ad=0 msg=8 enc=256994 dec=257240 
+ad=0 msg=16 enc=257190 dec=257365 
+ad=0 msg=24 enc=371602 dec=371852 
+ad=0 msg=32 enc=371802 dec=372052 
+ad=8 msg=0 
+
+--- LWC Benchmarking Nano ---
+# MCUSR: 0
+# AEAD Benchmarking (Global Buffers)
+platform = nano
+config = Os
+build time = Jan 14 2026 - 15:20:54
+variant = aes-gcm
+impl = felicsv01
+timer = cycles
+
+ad=0 msg=0 enc=142582 dec=142832 
+ad=0 msg=8 enc=256994 dec=257240 
+ad=0 msg=16 enc=257190 dec=257365 
+ad=0 msg=24 enc=371602 dec=371852 
+ad=0 msg=32 enc=371802 dec=372052 
+ad=8 msg=0 ad=0 msg=48647 
+
+--- LWC Benchmarking Nano ---
+# MCUSR: 0
+# AEAD Benchmarking (Global Buffers)
+platform = nano
+config = Os
+build time = Jan 14 2026 - 15:20:54
+variant = aes-gcm
+impl = felicsv01
+timer = cycles
+
+ad=0 msg=0 enc=142582 dec=142832 
+ad=0 msg=8 enc=256994 dec=257240 
+ad=0 msg=16 enc=257190 dec=257365 
+ad=0 msg=24 enc=371602 dec=371852 
+ad=0 msg=32 enc=371802 dec=372052 
+ad=8 msg=0 
+
+--- LWC Benchmarking Nano ---
+# MCUSR: 0
+# AEAD Benchmarking (Global Buffers)
+platform = nano
+config = Os
+build time = Jan 14 2026 - 15:20:54
+variant = aes-gcm
+impl = felicsv01
+timer = cycles
+
+ad=0 msg=0 enc=142582 dec=142832 
+ad=0 msg=8 enc=256994 dec=257240 
+ad=0 msg=16 enc=257190 dec=257365 
+ad=0 msg=24 enc=371602 dec=371852 
+ad=0 msg=32 enc=371802 dec=372052 
+ad=8 msg=0 ad=0 msg=48647 
+
+--- LWC Benchmarking Nano ---
+# MCUSR: 0
+# AEAD Benchmarking (Global Buffers)
+platform = nano
+config = Os
+build time = Jan 14 2026 - 15:20:54
+variant = aes-gcm
+impl = felicsv01
+timer = cycles
+
+ad=0 msg=0 enc=142582 dec=142832 
+ad=0 msg=8 enc=256994 dec=257240 
+ad=0 msg=16 
+
+--- LWC Benchmarking Nano ---
+# MCUSR: 0
+# AEAD Benchmarking (Global Buffers)
+platform = nano
+config = Os
+build time = Jan 14 2026 - 15:20:54
+variant = aes-gcm
+impl = felicsv01
+timer = cycles
+
+ad=0 msg=0 enc=142582 dec=142832 
+ad=0 msg=8 enc=256994 dec=257240 
+ad=0 msg=16 enc=257190 dec=257365 
+ad=0 msg=24 enc=371602 dec=371852 
+ad=0 msg=32 enc=371802 dec=372052 
+ad=8 msg=0 
+
+--- LWC Benchmarking Nano ---
+# MCUSR: 0
+# AEAD Benchmarking (Global Buffers)
+platform = nano
+config = Os
+build time = Jan 14 2026 - 15:20:54
+variant = aes-gcm
+impl = felicsv01
+timer = cycles
+
+ad=0 msg=0 enc=142582 dec=142832 
+ad=0 msg=8 enc=256994 dec=257240 
+ad=0 msg=16 ␀enc=257119 dec=1351974 
+ad=0 msg=24 enc=371527 dec=371852 
+ad=0 msg=32 enc=371802 dec=372048 
+ad=8 msg=0 enc=232162 dec=232388 
+ad=8 msg=8 enc=346645 dec=346820 
+ad=8 msg=16 enc=346746 dec=347020 
+ad=8 msg=24 enc=461158 dec=461479 
+ad=8 msg=32 enc=3416150 dec=461707 
+ad=16 msg=0 enc=232198 dec=232491 
+ad=16 msg=8 enc=346606 dec=346828 
+ad=16 msg=16 enc=346881 dec=347056 
+ad=16 msg=24 enc=461257 dec=461440 
+ad=16 msg=32 enc=461461 dec=461636 
+ad=24 msg=0 ␀enc=321821 dec=1417155 
+ad=24 msg=8 
+
+--- LWC Benchmarking Nano ---
+# MCUSR: 0
+# AEAD Benchmarking (Global Buffers)
+platform = nano
+config = Os
+build time = Jan 14 2026 - 15:20:54
+variant = aes-gcm
+impl = felicsv01
+timer = cycles
+
+ad=0 msg=0 enc=142582 dec=142832 
+ad=0 msg=8 enc=256994 dec=257240 
+ad=0 msg=16 ␀enc=257119 dec=1351974 
+ad=0 msg=24 enc=371527 dec=371852 
+ad=0 msg=32 enc=371802 dec=372048 
+ad=8 msg=0 enc=232162 dec=232388 
+ad=8 msg=8 enc=346645 dec=346820 
+ad=8 msg=16 enc=346746 dec=347020 
+ad=8 msg=24 enc=461158 dec=461479 
+ad=8 msg=32 enc=2186231 dec=461679 
+ad=16 msg=0 enc=232198 dec=232519 
+ad=16 msg=8 enc=346649 dec=346856 
+ad=16 msg=16 enc=346877 dec=347028 
+ad=16 msg=24 enc=2186218 dec=461436 
+ad=16 msg=32 
+
+--- LWC Benchmarking Nano ---
+# MCUSR: 0
+# AEAD Benchmarking (Global Buffers)
+platform = nano
+config = Os
+build time = Jan 14 2026 - 15:20:54
+variant = aes-gcm
+impl = felicsv01
+timer = cycles
+
+ad=0 msg=0 enc=142582 dec=142832 
+ad=0 msg=8 enc=256994 dec=257240 
+ad=0 msg=16 enc=257190 dec=257365 
+ad=0 msg=24 enc=371602 dec=371852 
+ad=0 msg=32 enc=371802 dec=372052 
+ad=8 msg=0 ad=0 msg=48647 
+
+--- LWC Benchmarking Nano ---
+# MCUSR: 0
+# AEAD Benchmarking (Global Buffers)
+platform = nano
+config = Os
+build time = Jan 14 2026 - 15:20:54
+variant = aes-gcm
+impl = felicsv01
+timer = cycles
+
+ad=0 msg=0 enc=142582 dec=142832 
+ad=0 msg=8 enc=256994 dec=257240 
+ad=0 msg=16 ␀enc=257119 dec=1351974 
+ad=0 msg=24 enc=371527 dec=371852 
+ad=0 msg=32 enc=371802 dec=372048 
+ad=8 msg=0 enc=232162 dec=232388 
+ad=8 msg=8 enc=346645 dec=346820 
+ad=8 msg=16 enc=346746 dec=347020 
+ad=8 msg=24 enc=461158 dec=461479 
+ad=8 msg=32 enc=2186231 dec=461679 
+ad=16 msg=0 enc=232198 dec=232519 
+ad=16 msg=8 enc=346649 dec=346856 
+ad=16 msg=16 enc=346877 dec=347028 
+ad=16 msg=24 enc=2186218 dec=461436 
+ad=16 msg=32 
+
+--- LWC Benchmarking Nano ---
+# MCUSR: 0
+# AEAD Benchmarking (Global Buffers)
+platform = nano
+config = Os
+build time = Jan 14 2026 - 15:20:54
+variant = aes-gcm
+impl = felicsv01
+timer = cycles
+
+ad=0 msg=0 enc=142582 dec=142832 
+ad=0 msg=8 enc=256994 dec=257240 
+ad=0 msg=16 enc=257190 dec=257365 
+ad=0 msg=24 enc=371602 dec=371852 
+ad=0 msg=32 enc=371802 dec=372052 
+ad=8 msg=0 
+
+--- LWC Benchmarking Nano ---
+# MCUSR: 0
+# AEAD Benchmarking (Global Buffers)
+platform = nano
+config = Os
+build time = Jan 14 2026 - 15:20:54
+variant = aes-gcm
+impl = felicsv01
+timer = cycles
+
+ad=0 msg=0 enc=142582 dec=142832 
+ad=0 msg=8 enc=256994 dec=257240 
+ad=0 msg=16 
+
+--- LWC Benchmarking Nano ---
+# MCUSR: 0
+# AEAD Benchmarking (Global Buffers)
+platform = nano
+config = Os
+build time = Jan 14 2026 - 15:20:54
+variant = aes-gcm
+impl = felicsv01
+timer = cycles
+
+ad=0 msg=0 enc=142582 dec=142832 
+ad=0 msg=8 enc=256994 dec=257240 
+ad=0 msg=16 
+
+--- LWC Benchmarking Nano ---
+# MCUSR: 0
+# AEAD Benchmarking (Global Buffers)
+platform = nano
+config = Os
+build time = Jan 14 2026 - 15:20:54
+variant = aes-gcm
+impl = felicsv01
+timer = cycles
+
+ad=0 msg=0 enc=142582 dec=142832 
+ad=0 msg=8 enc=256994 dec=257240 
+ad=0 msg=16 
+
+--- LWC Benchmarking Nano ---
+# MCUSR: 0
+# AEAD Benchmarking (Global Buffers)
+platform = nano
+config = Os
+build time = Jan 14 2026 - 15:20:54
+variant = aes-gcm
+impl = felicsv01
+timer = cycles
+
+ad=0 msg=0 enc=142582 dec=142832 
+ad=0 msg=8 enc=256994 dec=257240 
+ad=0 msg=16 enc=257190 dec=257365 
+ad=0 msg=24 enc=371602 dec=371852 
+ad=0 msg=32 enc=371802 dec=372052 
+ad=8 msg=0 
+
+--- LWC Benchmarking Nano ---
+# MCUSR: 0
+# AEAD Benchmarking (Global Buffers)
+platform = nano
+config = Os
+build time = Jan 14 2026 - 15:20:54
+variant = aes-gcm
+impl = felicsv01
+timer = cycles
+
+ad=0 msg=0 enc=142582 dec=142832 
+ad=0 msg=8 enc=256994 dec=257240 
+ad=0 msg=16 enc=257190 dec=257365 
+ad=0 msg=24 enc=371602 dec=371852 
+ad=0 msg=32 enc=371802 dec=372052 
+ad=8 msg=0 ad=0 msg=48647 
+
+--- LWC Benchmarking Nano ---
+# MCUSR: 0
+# AEAD Benchmarking (Global Buffers)
+platform = nano
+config = Os
+build time = Jan 14 2026 - 15:20:54
+variant = aes-gcm
+impl = felicsv01
+timer = cycles
+
+ad=0 msg=0 enc=142582 dec=142832 
+ad=0 msg=8 enc=256994 dec=257240 
+ad=0 msg=16 enc=257190 dec=257365 
+ad=0 msg=24 enc=371602 dec=371852 
+ad=0 msg=32 enc=371802 dec=372052 
+ad=8 msg=0 
+
+--- LWC Benchmarking Nano ---
+# MCUSR: 0
+# AEAD Benchmarking (Global Buffers)
+platform = nano
+config = Os
+build time = Jan 14 2026 - 15:20:54
+variant = aes-gcm
+impl = felicsv01
+timer = cycles
+
+ad=0 msg=0 enc=142582 dec=142832 
+ad=0 msg=8 enc=256994 dec=257240 
+ad=0 msg=16 ␀enc=257119 dec=1351974 
+ad=0 msg=24 enc=371527 dec=371852 
+ad=0 msg=32 enc=371802 dec=372048 
+ad=8 msg=0 enc=232162 dec=232388 
+ad=8 msg=8 enc=346645 dec=346820 
+ad=8 msg=16 enc=346746 dec=347020 
+ad=8 msg=24 enc=461158 dec=461479 
+ad=8 msg=32 ␀enc=3251053 dec=461679 
+�
+
+--- LWC Benchmarking Nano ---
+# MCUSR: 0
+# AEAD Benchmarking (Global Buffers)
+platform = nano
+config = Os
+build time = Jan 14 2026 - 15:20:54
+variant = aes-gcm
+impl = felicsv01
+timer = cycles
+
+ad=0 msg=0 enc=142582 dec=142832 
+ad=0 msg=8 enc=256994 dec=257240 
+ad=0 msg=16 ␀enc=257119 dec=1351974 
+ad=0 msg=24 enc=371527 dec=371852 
+ad=0 msg=32 enc=371802 dec=372048 
+ad=8 msg=0 enc=232162 dec=232388 
+ad=8 msg=8 enc=346645 dec=346820 
+ad=8 msg=16 enc=346746 dec=347020 
+ad=8 msg=24 enc=461158 dec=461479 
+ad=8 msg=32 ␀enc=3251053 dec=461679 
+�
+
+--- LWC Benchmarking Nano ---
+# MCUSR: 0
+# AEAD Benchmarking (Global Buffers)
+platform = nano
+config = Os
+build time = Jan 14 2026 - 15:20:54
+variant = aes-gcm
+impl = felicsv01
+timer = cycles
+
+ad=0 msg=0 enc=142582 dec=142832 
+ad=0 msg=8 enc=256994 dec=257240 
+ad=0 msg=16 
+
+--- LWC Benchmarking Nano ---
+# MCUSR: 0
+# AEAD Benchmarking (Global Buffers)
+platform = nano
+config = Os
+build time = Jan 14 2026 - 15:20:54
+variant = aes-gcm
+impl = felicsv01
+timer = cycles
+
+ad=0 msg=0 enc=142582 dec=142832 
+ad=0 msg=8 enc=256994 dec=257240 
+ad=0 msg=16 
+
+--- LWC Benchmarking Nano ---
+# MCUSR: 0
+# AEAD Benchmarking (Global Buffers)
+platform = nano
+config = Os
+build time = Jan 14 2026 - 15:20:54
+variant = aes-gcm
+impl = felicsv01
+timer = cycles
+
+ad=0 msg=0 enc=142582 dec=142832 
+ad=0 msg=8 enc=256994 dec=257240 
+ad=0 msg=16 enc=257190 dec=257365 
+ad=0 msg=24 enc=371602 dec=371852 
+ad=0 msg=32 enc=371802 dec=372052 
+ad=8 msg=0 
+
+--- LWC Benchmarking Nano ---
+# MCUSR: 0
+# AEAD Benchmarking (Global Buffers)
+platform = nano
+config = Os
+build time = Jan 14 2026 - 15:20:54
+variant = aes-gcm
+impl = felicsv01
+timer = cycles
+
+ad=0 msg=0 enc=142582 dec=142832 
+ad=0 msg=8 enc=256994 dec=257240 
+ad=0 msg=16 enc=257190 dec=257365 
+ad=0 msg=24 enc=371602 dec=371852 
+ad=0 msg=32 enc=371802 dec=372052 
+ad=8 msg=0 
+
+--- LWC Benchmarking Nano ---
+# MCUSR: 0
+# AEAD Benchmarking (Global Buffers)
+platform = nano
+config = Os
+build time = Jan 14 2026 - 15:20:54
+variant = aes-gcm
+impl = felicsv01
+timer = cycles
+
+ad=0 msg=0 enc=142582 dec=142832 
+ad=0 msg=8 enc=256994 dec=257240 
+ad=0 msg=16 
+
+--- LWC Benchmarking Nano ---
+# MCUSR: 0
+# AEAD Benchmarking (Global Buffers)
+platform = nano
+config = Os
+build time = Jan 14 2026 - 15:20:54
+variant = aes-gcm
+impl = felicsv01
+timer = cycles
+
+ad=0 msg=0 enc=142582 dec=142832 
+ad=0 msg=8 enc=256994 dec=257240 
+ad=0 msg=16 
+
+--- LWC Benchmarking Nano ---
+# MCUSR: 0
+# AEAD Benchmarking (Global Buffers)
+platform = nano
+config = Os
+build time = Jan 14 2026 - 15:20:54
+variant = aes-gcm
+impl = felicsv01
+timer = cycles
+
+ad=0 msg=0 enc=142582 dec=142832 
+ad=0 msg=8 enc=256994 dec=257240 
+ad=0 msg=16 
+
+--- LWC Benchmarking Nano ---
+# MCUSR: 0
+# AEAD Benchmarking (Global Buffers)
+platform = nano
+config = Os
+build time = Jan 14 2026 - 15:20:54
+variant = aes-gcm
+impl = felicsv01
+timer = cycles
+
+ad=0 msg=0 enc=142582 dec=142832 
+ad=0 msg=8 enc=256994 dec=257240 
+ad=0 msg=16 
+
+--- LWC Benchmarking Nano ---
+# MCUSR: 0
+# AEAD Benchmarking (Global Buffers)
+platform = nano
+config = Os
+build time = Jan 14 2026 - 15:20:54
+variant = aes-gcm
+impl = felicsv01
+timer = cycles
+
+ad=0 msg=0 enc=142582 dec=142832 
+ad=0 msg=8 enc=256994 dec=257240 
+ad=0 msg=16 
+
+--- LWC Benchmarking Nano ---
+# MCUSR: 0
+# AEAD Benchmarking (Global Buffers)
+platform = nano
+config = Os
+build time = Jan 14 2026 - 15:20:54
+variant = aes-gcm
+impl = felicsv01
+timer = cycles
+
+ad=0 msg=0 enc=142582 dec=142832 
+ad=0 msg=8 enc=256994 dec=257240 
+ad=0 msg=16 enc=257190 dec=257365 
+ad=0 msg=24 enc=371602 dec=371852 
+ad=0 msg=32 enc=371802 dec=372052 
+ad=8 msg=0 ad=0 msg=48647 
+
+--- LWC Benchmarking Nano ---
+# MCUSR: 0
+# AEAD Benchmarking (Global Buffers)
+platform = nano
+config = Os
+build time = Jan 14 2026 - 15:20:54
+variant = aes-gcm
+impl = felicsv01
+timer = cycles
+
+ad=0 msg=0 enc=142582 dec=142832 
+ad=0 msg=8 enc=256994 dec=257240 
+ad=0 msg=16 enc=257190 dec=257365 
+ad=0 msg=24 enc=371602 dec=371852 
+ad=0 msg=32 enc=371802 dec=372052 
+ad=8 msg=0 ad=0 msg=48647 
+
+--- LWC Benchmarking Nano ---
+# MCUSR: 0
+# AEAD Benchmarking (Global Buffers)
+platform = nano
+config = Os
+build time = Jan 14 2026 - 15:20:54
+variant = aes-gcm
+impl = felicsv01
+timer = cycles
+
+ad=0 msg=0 enc=142582 dec=142832 
+ad=0 msg=8 enc=256994 dec=257240 
+ad=0 msg=16 
+
+--- LWC Benchmarking Nano ---
+# MCUSR: 0
+# AEAD Benchmarking (Global Buffers)
+platform = nano
+config = Os
+build time = Jan 14 2026 - 15:20:54
+variant = aes-gcm
+impl = felicsv01
+timer = cycles
+
+ad=0 msg=0 enc=142582 dec=142832 
+ad=0 msg=8 enc=256994 dec=257240 
+ad=0 msg=16 enc=257190 dec=257365 
+ad=0 msg=24 enc=371602 dec=371852 
+ad=0 msg=32 enc=371802 dec=372052 
+ad=8 msg=0 ad=0 msg=48647 
+
+--- LWC Benchmarking Nano ---
+# MCUSR: 0
+# AEAD Benchmarking (Global Buffers)
+platform = nano
+config = Os
+build time = Jan 14 2026 - 15:20:54
+variant = aes-gcm
+impl = felicsv01
+timer = cycles
+
+ad=0 msg=0 enc=142582 dec=142832 
+ad=0 msg=8 enc=256994 dec=257240 
+ad=0 msg=16 enc=257190 dec=257365 
+ad=0 msg=24 enc=371602 dec=371852 
+ad=0 msg=32 enc=371802 dec=372052 
+ad=8 msg=0 
+
+--- LWC Benchmarking Nano ---
+# MCUSR: 0
+# AEAD Benchmarking (Global Buffers)
+platform = nano
+config = Os
+build time = Jan 14 2026 - 15:20:54
+variant = aes-gcm
+impl = felicsv01
+timer = cycles
+
+ad=0 msg=0 enc=142582 dec=142832 
+ad=0 msg=8 enc=256994 dec=257240 
+ad=0 msg=16 
+
+--- LWC Benchmarking Nano ---
+# MCUSR: 0
+# AEAD Benchmarking (Global Buffers)
+platform = nano
+config = Os
+build time = Jan 14 2026 - 15:20:54
+variant = aes-gcm
+impl = felicsv01
+timer = cycles
+
+ad=0 msg=0 enc=142582 dec=142832 
+ad=0 msg=8 enc=256994 dec=257240 
+ad=0 msg=16 
+
+--- LWC Benchmarking Nano ---
+# MCUSR: 0
+# AEAD Benchmarking (Global Buffers)
+platform = nano
+config = Os
+build time = Jan 14 2026 - 15:20:54
+variant = aes-gcm
+impl = felicsv01
+timer = cycles
+
+ad=0 msg=0 enc=142582 dec=142832 
+ad=0 msg=8 enc=256994 dec=257240 
+ad=0 msg=16 ␀enc=257119 dec=1351974 
+ad=0 msg=24 enc=371527 dec=371852 
+ad=0 msg=32 enc=371802 dec=372048 
+ad=8 msg=0 enc=232162 dec=232388 
+ad=8 msg=8 enc=346645 dec=346820 
+ad=8 msg=16 enc=346746 dec=347020 
+ad=8 msg=24 enc=461158 dec=461479 
+ad=8 msg=32 ␀enc=3251053 dec=461679 
+�
+
+--- LWC Benchmarking Nano ---
+# MCUSR: 0
+# AEAD Benchmarking (Global Buffers)
+platform = nano
+config = Os
+build time = Jan 14 2026 - 15:20:54
+variant = aes-gcm
+impl = felicsv01
+timer = cycles
+
+ad=0 msg=0 enc=142582 dec=142832 
+ad=0 msg=8 enc=256994 dec=257240 
+ad=0 msg=16 enc=257190 dec=257365 
+ad=0 msg=24 enc=371602 dec=371852 
+ad=0 msg=32 enc=371802 dec=372052 
+ad=8 msg=0 
+
+--- LWC Benchmarking Nano ---
+# MCUSR: 0
+# AEAD Benchmarking (Global Buffers)
+platform = nano
+config = Os
+build time = Jan 14 2026 - 15:20:54
+variant = aes-gcm
+impl = felicsv01
+timer = cycles
+
+ad=0 msg=0 enc=142582 dec=142832 
+ad=0 msg=8 enc=256994 dec=257240 
+ad=0 msg=16 
+
+--- LWC Benchmarking Nano ---
+# MCUSR: 0
+# AEAD Benchmarking (Global Buffers)
+platform = nano
+config = Os
+build time = Jan 14 2026 - 15:20:54
+variant = aes-gcm
+impl = felicsv01
+timer = cycles
+
+ad=0 msg=0 enc=142582 dec=142832 
+ad=0 msg=8 enc=256994 dec=257240 
+ad=0 msg=16 ␀enc=257119 dec=1351974 
+ad=0 msg=24 enc=371527 dec=371852 
+ad=0 msg=32 enc=371802 dec=372048 
+ad=8 msg=0 enc=232162 dec=232388 
+ad=8 msg=8 enc=346645 dec=346820 
+ad=8 msg=16 enc=346746 dec=347020 
+ad=8 msg=24 enc=461158 dec=461479 
+ad=8 msg=32 ␀enc=1555973 dec=461608 
+ad=16 msg=0 enc=232170 dec=232444 
+ad=16 msg=8 enc=346606 dec=346828 
+ad=16 msg=16 enc=346778 dec=347056 
+ad=16 msg=24 enc=461186 dec=461436 
+ad=16 msg=32 enc=3887393 dec=461707 
+ad=24 msg=0 ␀enc=321821 dec=1416610 
+ad=24 msg=8 enc=436134 dec=436483 
+ad=24 msg=16 ␀enc=1531026 dec=436683 
+ad=24 msg=24 ␀enc=1615411 dec=551095 
+ad=24 msg=32 enc=551045 dec=551192 
+ad=32 msg=0 enc=321853 dec=322107 
+ad=32 msg=8 enc=436166 dec=436515 
+ad=32 msg=16 enc=436465 dec=436715 
+ad=32 msg=24 enc=550845 dec=551127 
+ad=32 msg=32 enc=551077 dec=551327 
+# AEAD Benchmarking (Global Buffers)
+platform = nano
+config = Os
+build time = Jan 14 2026 - 15:20:54
+variant = aes-gcm
+impl = felicsv01
+timer = cycles
+
+ad=0 msg=48 enc=486402 dec=486628 
+ad=0 msg=64 enc=600986 dec=601264 
+# AEAD Benchmarking (Global Buffers)
+platform = nano
+config = Os
+build time = Jan 14 2026 - 15:20:54
+variant = aes-gcm
+impl = felicsv01
+timer = cycles
+
+ad=48 msg=0 enc=411459 dec=411685 
+ad=64 msg=0 enc=501122 dec=501344 
+# lwc exit 0

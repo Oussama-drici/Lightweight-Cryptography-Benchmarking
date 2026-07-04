@@ -1,0 +1,216 @@
+src/iut/armv6m_lowsize/round.h: Assembler messages:
+src/iut/armv6m_lowsize/round.h:9: Error: junk at end of line, first unrecognized character is `@'
+src/iut/armv6m_lowsize/round.h:11: Error: unrecognized opcode `eor a6,a6,t5'
+src/iut/armv6m_lowsize/round.h:12: Error: unrecognized opcode `push {t5}'
+src/iut/armv6m_lowsize/round.h:13: Error: unrecognized opcode `eor t4,t4,a4'
+src/iut/armv6m_lowsize/round.h:14: Error: unrecognized opcode `eor a4,a4,a2'
+src/iut/armv6m_lowsize/round.h:15: Error: unrecognized opcode `eor a6,a6,t1'
+src/iut/armv6m_lowsize/round.h:16: Error: unrecognized opcode `mvn t6,t4'
+src/iut/armv6m_lowsize/round.h:17: Error: unrecognized opcode `orr t6,t6,a4'
+src/iut/armv6m_lowsize/round.h:18: Error: unrecognized opcode `movs t5,a6'
+src/iut/armv6m_lowsize/round.h:19: Error: unrecognized opcode `bic t5,t5,t1'
+src/iut/armv6m_lowsize/round.h:20: Error: unrecognized opcode `eor t4,t4,t5'
+src/iut/armv6m_lowsize/round.h:21: Error: unrecognized opcode `mvn t5,a4'
+src/iut/armv6m_lowsize/round.h:22: Error: unrecognized opcode `orr t5,t5,a2'
+src/iut/armv6m_lowsize/round.h:23: Error: unrecognized opcode `eor a6,a6,t5'
+src/iut/armv6m_lowsize/round.h:24: Error: unrecognized opcode `movs t5,t1'
+src/iut/armv6m_lowsize/round.h:25: Error: unrecognized opcode `bic t5,t5,t4'
+src/iut/armv6m_lowsize/round.h:26: Error: unrecognized opcode `eor a4,a4,t5'
+src/iut/armv6m_lowsize/round.h:27: Error: unrecognized opcode `movs t5,a2'
+src/iut/armv6m_lowsize/round.h:29: Error: unrecognized opcode `eor t5,t1,t5'
+src/iut/armv6m_lowsize/round.h:30: Error: unrecognized opcode `eor t6,a2,t6'
+src/iut/armv6m_lowsize/round.h:31: Error: unrecognized opcode `eor t6,t6,a6'
+src/iut/armv6m_lowsize/round.h:32: Error: unrecognized opcode `eor t5,t5,t4'
+src/iut/armv6m_lowsize/round.h:33: Error: unrecognized opcode `eor t4,t4,a4'
+src/iut/armv6m_lowsize/round.h:34: Error: unrecognized opcode `movs t1,t3'
+src/iut/armv6m_lowsize/round.h:35: Error: unrecognized opcode `movs a2,a7'
+src/iut/armv6m_lowsize/round.h:36: Error: unrecognized opcode `movs t3,a6'
+src/iut/armv6m_lowsize/round.h:37: Error: unrecognized opcode `movs a7,t4'
+src/iut/armv6m_lowsize/round.h:38: Error: unrecognized opcode `movs t4,a1'
+src/iut/armv6m_lowsize/round.h:39: Error: unrecognized opcode `movs a6,a3'
+src/iut/armv6m_lowsize/round.h:40: Error: unrecognized opcode `movs t2,a5'
+src/iut/armv6m_lowsize/round.h:41: Error: unrecognized opcode `movs a1,t6'
+src/iut/armv6m_lowsize/round.h:42: Error: unrecognized opcode `movs a3,a4'
+src/iut/armv6m_lowsize/round.h:43: Error: unrecognized opcode `eor t1,t1,t2'
+src/iut/armv6m_lowsize/round.h:44: Error: unrecognized opcode `eor t2,t2,a6'
+src/iut/armv6m_lowsize/round.h:45: Error: unrecognized opcode `eor t4,t4,a2'
+src/iut/armv6m_lowsize/round.h:46: Error: unrecognized opcode `mvn t6,t1'
+src/iut/armv6m_lowsize/round.h:47: Error: unrecognized opcode `orr t6,t6,t2'
+src/iut/armv6m_lowsize/round.h:48: Error: unrecognized opcode `movs a4,t4'
+src/iut/armv6m_lowsize/round.h:49: Error: unrecognized opcode `bic a4,a4,a2'
+src/iut/armv6m_lowsize/round.h:50: Error: unrecognized opcode `eor t1,t1,a4'
+src/iut/armv6m_lowsize/round.h:51: Error: unrecognized opcode `mvn a4,t2'
+src/iut/armv6m_lowsize/round.h:52: Error: unrecognized opcode `orr a4,a4,a6'
+src/iut/armv6m_lowsize/round.h:53: Error: unrecognized opcode `eor t4,t4,a4'
+src/iut/armv6m_lowsize/round.h:54: Error: unrecognized opcode `movs a4,a2'
+src/iut/armv6m_lowsize/round.h:55: Error: unrecognized opcode `bic a4,a4,t1'
+src/iut/armv6m_lowsize/round.h:56: Error: unrecognized opcode `eor t2,t2,a4'
+src/iut/armv6m_lowsize/round.h:57: Error: unrecognized opcode `movs a4,a6'
+src/iut/armv6m_lowsize/round.h:59: Error: unrecognized opcode `eor a2,a2,a4'
+src/iut/armv6m_lowsize/round.h:60: Error: unrecognized opcode `eor a6,a6,t6'
+src/iut/armv6m_lowsize/round.h:61: Error: unrecognized opcode `eor a6,a6,t4'
+src/iut/armv6m_lowsize/round.h:62: Error: unrecognized opcode `eor a2,a2,t1'
+src/iut/armv6m_lowsize/round.h:63: Error: unrecognized opcode `eor t1,t1,t2'
+src/iut/armv6m_lowsize/round.h:64: Error: unrecognized opcode `movs a5,a6'
+src/iut/armv6m_lowsize/round.h:65: Error: unrecognized opcode `movs a6,t3'
+src/iut/armv6m_lowsize/round.h:66: Error: unrecognized opcode `movs t3,t1'
+src/iut/armv6m_lowsize/round.h:67: Error: unrecognized opcode `lsr a4,t4,'
+src/iut/armv6m_lowsize/round.h:68: Error: unrecognized opcode `lsl t1,a6,'
+src/iut/armv6m_lowsize/round.h:69: Error: unrecognized opcode `lsr t6,a6,'
+src/iut/armv6m_lowsize/round.h:70: Error: unrecognized opcode `eor a4,a4,t1'
+src/iut/armv6m_lowsize/round.h:71: Error: unrecognized opcode `lsl t1,t4,'
+src/iut/armv6m_lowsize/round.h:72: Error: unrecognized opcode `eor t6,t6,t1'
+src/iut/armv6m_lowsize/round.h:73: Error: unrecognized opcode `lsr t1,t4,'
+src/iut/armv6m_lowsize/round.h:74: Error: unrecognized opcode `eor a4,a4,t1'
+src/iut/armv6m_lowsize/round.h:75: Error: unrecognized opcode `lsl t1,a6,'
+src/iut/armv6m_lowsize/round.h:76: Error: unrecognized opcode `eor a4,a4,t1'
+src/iut/armv6m_lowsize/round.h:77: Error: unrecognized opcode `lsr t1,a6,'
+src/iut/armv6m_lowsize/round.h:78: Error: unrecognized opcode `eor t6,t6,t1'
+src/iut/armv6m_lowsize/round.h:79: Error: unrecognized opcode `lsl t1,t4,'
+src/iut/armv6m_lowsize/round.h:80: Error: unrecognized opcode `eor t6,t6,t1'
+src/iut/armv6m_lowsize/round.h:81: Error: unrecognized opcode `eor t4,t4,a4'
+src/iut/armv6m_lowsize/round.h:82: Error: unrecognized opcode `eor a6,a6,t6'
+src/iut/armv6m_lowsize/round.h:83: Error: unrecognized opcode `lsl a4,a2,'
+src/iut/armv6m_lowsize/round.h:84: Error: unrecognized opcode `lsr t1,t5,'
+src/iut/armv6m_lowsize/round.h:85: Error: unrecognized opcode `lsl t6,t5,'
+src/iut/armv6m_lowsize/round.h:86: Error: unrecognized opcode `eor a4,a4,t1'
+src/iut/armv6m_lowsize/round.h:87: Error: unrecognized opcode `lsr t1,a2,'
+src/iut/armv6m_lowsize/round.h:88: Error: unrecognized opcode `eor t6,t6,t1'
+src/iut/armv6m_lowsize/round.h:89: Error: unrecognized opcode `lsl t1,a2,'
+src/iut/armv6m_lowsize/round.h:90: Error: unrecognized opcode `eor a4,a4,t1'
+src/iut/armv6m_lowsize/round.h:91: Error: unrecognized opcode `lsr t1,t5,'
+src/iut/armv6m_lowsize/round.h:92: Error: unrecognized opcode `eor a4,a4,t1'
+src/iut/armv6m_lowsize/round.h:93: Error: unrecognized opcode `lsl t1,t5,'
+src/iut/armv6m_lowsize/round.h:94: Error: unrecognized opcode `eor t6,t6,t1'
+src/iut/armv6m_lowsize/round.h:95: Error: unrecognized opcode `lsr t1,a2,'
+src/iut/armv6m_lowsize/round.h:96: Error: unrecognized opcode `eor t6,t6,t1'
+src/iut/armv6m_lowsize/round.h:97: Error: unrecognized opcode `eor a2,a2,a4'
+src/iut/armv6m_lowsize/round.h:98: Error: unrecognized opcode `eor t5,t5,t6'
+src/iut/armv6m_lowsize/round.h:99: Error: unrecognized opcode `movs a4,a3'
+src/iut/armv6m_lowsize/round.h:100: Error: unrecognized opcode `movs a3,t5'
+src/iut/armv6m_lowsize/round.h:101: Error: unrecognized opcode `lsl t5,t2,'
+src/iut/armv6m_lowsize/round.h:102: Error: unrecognized opcode `lsr t1,a4,'
+src/iut/armv6m_lowsize/round.h:103: Error: unrecognized opcode `lsl t6,a4,'
+src/iut/armv6m_lowsize/round.h:104: Error: unrecognized opcode `eor t5,t5,t1'
+src/iut/armv6m_lowsize/round.h:105: Error: unrecognized opcode `lsr t1,t2,'
+src/iut/armv6m_lowsize/round.h:106: Error: unrecognized opcode `eor t6,t6,t1'
+src/iut/armv6m_lowsize/round.h:107: Error: unrecognized opcode `lsr t1,t2,'
+src/iut/armv6m_lowsize/round.h:108: Error: unrecognized opcode `eor t5,t5,t1'
+src/iut/armv6m_lowsize/round.h:109: Error: unrecognized opcode `lsl t1,a4,'
+src/iut/armv6m_lowsize/round.h:110: Error: unrecognized opcode `eor t5,t5,t1'
+src/iut/armv6m_lowsize/round.h:111: Error: unrecognized opcode `lsr t1,a4,'
+src/iut/armv6m_lowsize/round.h:112: Error: unrecognized opcode `eor t6,t6,t1'
+src/iut/armv6m_lowsize/round.h:113: Error: unrecognized opcode `lsl t1,t2,'
+src/iut/armv6m_lowsize/round.h:114: Error: unrecognized opcode `eor t6,t6,t1'
+src/iut/armv6m_lowsize/round.h:115: Error: unrecognized opcode `eor t2,t2,t5'
+src/iut/armv6m_lowsize/round.h:116: Error: unrecognized opcode `eor a4,a4,t6'
+src/iut/armv6m_lowsize/round.h:117: Error: unrecognized opcode `movs t1,a3'
+src/iut/armv6m_lowsize/round.h:118: Error: unrecognized opcode `movs t5,a5'
+src/iut/armv6m_lowsize/round.h:119: Error: unrecognized opcode `movs a5,t2'
+src/iut/armv6m_lowsize/round.h:120: Error: unrecognized opcode `movs a3,a2'
+src/iut/armv6m_lowsize/round.h:121: Error: unrecognized opcode `movs a2,a1'
+src/iut/armv6m_lowsize/round.h:122: Error: unrecognized opcode `movs a1,t4'
+src/iut/armv6m_lowsize/round.h:123: Error: unrecognized opcode `lsr t2,t5,'
+src/iut/armv6m_lowsize/round.h:124: Error: unrecognized opcode `lsl t4,a2,'
+src/iut/armv6m_lowsize/round.h:125: Error: unrecognized opcode `lsr t6,a2,'
+src/iut/armv6m_lowsize/round.h:126: Error: unrecognized opcode `eor t2,t2,t4'
+src/iut/armv6m_lowsize/round.h:127: Error: unrecognized opcode `lsl t4,t5,'
+src/iut/armv6m_lowsize/round.h:128: Error: unrecognized opcode `eor t6,t6,t4'
+src/iut/armv6m_lowsize/round.h:129: Error: unrecognized opcode `lsr t4,t5,'
+src/iut/armv6m_lowsize/round.h:130: Error: unrecognized opcode `eor t2,t2,t4'
+src/iut/armv6m_lowsize/round.h:131: Error: unrecognized opcode `lsl t4,a2,'
+src/iut/armv6m_lowsize/round.h:132: Error: unrecognized opcode `eor t2,t2,t4'
+src/iut/armv6m_lowsize/round.h:133: Error: unrecognized opcode `lsr t4,a2,'
+src/iut/armv6m_lowsize/round.h:134: Error: unrecognized opcode `eor t6,t6,t4'
+src/iut/armv6m_lowsize/round.h:135: Error: unrecognized opcode `lsl t4,t5,'
+src/iut/armv6m_lowsize/round.h:136: Error: unrecognized opcode `eor t6,t6,t4'
+src/iut/armv6m_lowsize/round.h:137: Error: unrecognized opcode `eor t5,t5,t2'
+src/iut/armv6m_lowsize/round.h:138: Error: unrecognized opcode `eor a2,a2,t6'
+src/iut/armv6m_lowsize/round.h:139: Error: unrecognized opcode `movs t6,t3'
+src/iut/armv6m_lowsize/round.h:140: Error: unrecognized opcode `movs t4,a7'
+src/iut/armv6m_lowsize/round.h:141: Error: unrecognized opcode `movs t3,a4'
+src/iut/armv6m_lowsize/round.h:142: Error: unrecognized opcode `movs a7,a3'
+src/iut/armv6m_lowsize/round.h:143: Error: unrecognized opcode `movs a3,t5'
+src/iut/armv6m_lowsize/round.h:144: Error: unrecognized opcode `lsr a4,t6,'
+src/iut/armv6m_lowsize/round.h:145: Error: unrecognized opcode `lsl t5,t4,'
+src/iut/armv6m_lowsize/round.h:146: Error: unrecognized opcode `lsr t2,t4,'
+src/iut/armv6m_lowsize/round.h:147: Error: unrecognized opcode `eor a4,a4,t5'
+src/iut/armv6m_lowsize/round.h:148: Error: unrecognized opcode `lsl t5,t6,'
+src/iut/armv6m_lowsize/round.h:149: Error: unrecognized opcode `eor t2,t2,t5'
+src/iut/armv6m_lowsize/round.h:150: Error: unrecognized opcode `lsr t5,t6,'
+src/iut/armv6m_lowsize/round.h:151: Error: unrecognized opcode `eor a4,a4,t5'
+src/iut/armv6m_lowsize/round.h:152: Error: unrecognized opcode `lsl t5,t4,'
+src/iut/armv6m_lowsize/round.h:153: Error: unrecognized opcode `eor a4,a4,t5'
+src/iut/armv6m_lowsize/round.h:154: Error: unrecognized opcode `lsr t5,t4,'
+src/iut/armv6m_lowsize/round.h:155: Error: unrecognized opcode `eor t2,t2,t5'
+src/iut/armv6m_lowsize/round.h:156: Error: unrecognized opcode `lsl t5,t6,'
+src/iut/armv6m_lowsize/round.h:157: Error: unrecognized opcode `eor t2,t2,t5'
+src/iut/armv6m_lowsize/round.h:158: Error: unrecognized opcode `pop {t5}'
+src/iut/armv6m_lowsize/round.h:159: Error: unrecognized opcode `eor t6,t6,a4'
+src/iut/armv6m_lowsize/round.h:160: Error: unrecognized opcode `eor t4,t4,t2'
+src/iut/armv6m_lowsize/round.h:161: Error: unrecognized opcode `movs a4,t3'
+src/iut/armv6m_lowsize/round.h:162: Error: unrecognized opcode `movs t3,t6'
+src/iut/armv6m_lowsize/round.h:163: Error: illegal operands `sub t5,t5,'
+src/iut/armv6m_lowsize/round.h:164: Error: unrecognized opcode `cmp t5,'
+src/iut/armv6m_lowsize/round.h:165: Error: illegal operands `beq rend_602'
+src/iut/armv6m_lowsize/round.h:166: Error: unrecognized opcode `b rbegin_602'
+lto-wrapper.exe: fatal error: riscv32-esp-elf-g++ returned 1 exit status
+compilation terminated.
+C:/.platformio/packages/toolchain-riscv32-esp/bin/../lib/gcc/riscv32-esp-elf/13.2.0/../../../../riscv32-esp-elf/bin/ld.exe: error: lto-wrapper failed
+collect2.exe: error: ld returned 1 exit status
+*** [.pio\build\esp32h2-release-os\firmware.elf] Error 1
+========================= [FAILED] Took 17.79 seconds =========================
+Environment              Status    Duration
+-----------------------  --------  ------------
+esp32h2-debug            IGNORED
+esp32h2-release-os       FAILED    00:00:17.794
+esp32h2-release-o1       IGNORED
+esp32h2-release-o2       IGNORED
+esp32h2-release-o3       IGNORED
+esp32s3-debug            IGNORED
+esp32s3-release-os       IGNORED
+esp32s3-release-o1       IGNORED
+esp32s3-release-o2       IGNORED
+esp32s3-release-o3       IGNORED
+nano-debug               IGNORED
+nano-release-os          IGNORED
+nano-release-o1          IGNORED
+nano-release-o2          IGNORED
+nano-release-o3          IGNORED
+mkrzero-debug            IGNORED
+mkrzero-release-os       IGNORED
+mkrzero-release-o1       IGNORED
+mkrzero-release-o2       IGNORED
+mkrzero-release-o3       IGNORED
+nano33ble-debug          IGNORED
+nano33ble-release-os     IGNORED
+nano33ble-release-o1     IGNORED
+nano33ble-release-o2     IGNORED
+nano33ble-release-o3     IGNORED
+nano_every-debug         IGNORED
+nano_every-release-os    IGNORED
+nano_every-release-o1    IGNORED
+nano_every-release-o2    IGNORED
+nano_every-release-o3    IGNORED
+uno-debug                IGNORED
+uno-release-os           IGNORED
+uno-release-o1           IGNORED
+uno-release-o2           IGNORED
+uno-release-o3           IGNORED
+nodemcuv2-release-os     IGNORED
+nodemcuv2-release-o1     IGNORED
+nodemcuv2-release-o2     IGNORED
+nodemcuv2-release-o3     IGNORED
+chipkit_mx3-release-os   IGNORED
+chipkit_mx3-release-o1   IGNORED
+chipkit_mx3-release-o2   IGNORED
+chipkit_mx3-release-o3   IGNORED
+chipkit_uc32-release-os  IGNORED
+chipkit_uc32-release-o1  IGNORED
+chipkit_uc32-release-o2  IGNORED
+chipkit_uc32-release-o3  IGNORED
+dueUSB-release-os        IGNORED
+dueUSB-release-o1        IGNORED
+dueUSB-release-o2        IGNORED
+dueUSB-release-o3        IGNORED
+==================== 1 failed, 0 succeeded in 00:00:17.794 ====================

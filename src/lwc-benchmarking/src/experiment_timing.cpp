@@ -39,7 +39,7 @@ const uint32_t ShortInputStep = 8;
 #if defined(LWC_PLATFORM_UNO) || defined(LWC_PLATFORM_NANOEVERY) || defined(LWC_PLATFORM_DUEUSB)
     using timer = timer_micros;
     const uint32_t Trials = 5;
-    const uint32_t MaxLongInputLength = 512;
+    const uint32_t MaxLongInputLength = 128;
     const uint32_t MaxShortInputLength = 128;
     const uint32_t LongInputStep = 128;
 #elif defined(LWC_PLATFORM_NODEMCUV2)
@@ -52,6 +52,15 @@ const uint32_t ShortInputStep = 8;
     using timer = timer_micros;
     const uint32_t Trials = 5;
     const uint32_t MaxLongInputLength = 512;
+    const uint32_t MaxShortInputLength = 128;
+    const uint32_t LongInputStep = 128;
+#elif defined(LWC_PLATFORM_ESP32H2) || defined(LWC_PLATFORM_ESP32S3)
+    // ESP32-H2/S3: limit max input length to avoid WDT on very slow ciphers.
+    // Note: noInterrupts() was removed from timer_cycles (see timer_esp32.h)
+    // so the Interrupt WDT no longer fires during cipher measurements.
+    using timer = timer_cycles;
+    const uint32_t Trials = 3;
+    const uint32_t MaxLongInputLength = 640;
     const uint32_t MaxShortInputLength = 128;
     const uint32_t LongInputStep = 128;
 #else

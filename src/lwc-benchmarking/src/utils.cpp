@@ -64,6 +64,12 @@ const char* get_platform_name()
         return "nanoevery";
     #elif defined (LWC_PLATFORM_UNO)
         return "uno";
+    #elif defined (LWC_PLATFORM_NANO)
+        return "nano";
+    #elif defined (LWC_PLATFORM_ESP32S3)
+        return "esp32s3";
+    #elif defined (LWC_PLATFORM_ESP32H2)
+        return "esp32h2";
     #elif defined(LWC_PLATFORM_NODEMCUV2)
         return "nodemcuv2";
     #elif defined(LWC_PLATFORM_PIC32MX3)

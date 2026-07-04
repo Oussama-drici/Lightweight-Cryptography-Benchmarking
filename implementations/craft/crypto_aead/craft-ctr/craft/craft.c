@@ -1,0 +1,75 @@
+#include "craft.h"
+
+const int S[16] =
+    {0xc,0xa,0xd,0x3,0xe,0xb,0xf,0x7,0x8,0x9,0x1,0x5,0x0,0x2,0x4,0x6};
+const int P[16] =
+    {0xf,0xc,0xd,0xe,0xa,0x9,0x8,0xb,0x6,0x5,0x4,0x7,0x1,0x2,0x3,0x0};
+const int Q[16] =
+    {0xc,0xa,0xf,0x5,0xe,0x8,0x9,0x2,0xb,0x3,0x7,0x4,0x6,0x0,0x1,0xd};
+const int RC3[32] =
+    {0x1,0x4,0x2,0x5,0x6,0x7,0x3,0x1,0x4,0x2,0x5,0x6,0x7,0x3,0x1,0x4,
+    0x2,0x5,0x6,0x7,0x3,0x1,0x4,0x2,0x5,0x6,0x7,0x3,0x1,0x4,0x2,0x5};
+const int RC4[32] =
+    {0x1,0x8,0x4,0x2,0x9,0xc,0x6,0xb,0x5,0xa,0xd,0xe,0xf,0x7,0x3,0x1,
+    0x8,0x4,0x2,0x9,0xc,0x6,0xb,0x5,0xa,0xd,0xe,0xf,0x7,0x3,0x1,0x8};
+
+void BytesToNibbles(const uint8_t *src, int *dst, int byte_count) {
+    for (int i=0; i<byte_count; i++) {
+        dst[2*i] = src[i] >> 4;
+        dst[2*i+1] = src[i] & 0xF;
+    }
+}
+
+void NibblesToBytes(const int *src, uint8_t *dst, int byte_count) {
+    for (int i=0; i<byte_count; i++) {
+        dst[i] = (src[2*i] << 4) | (src[2*i+1] & 0xF);
+    }
+}
+
+void Craft_Encrypt_Block(const uint8_t *key, const uint8_t *tweak, const uint8_t *in, uint8_t *out) {
+   int Key[2][16];
+   int Tweak[16];
+   int Stt[16];
+   int TK[4][16];
+   
+   BytesToNibbles(key, Key[0], 8);
+   BytesToNibbles(key+8, Key[1], 8);
+   BytesToNibbles(tweak, Tweak, 8);
+   BytesToNibbles(in, Stt, 8);
+   
+   // Key Schedule
+    for (int i = 0; i < 16; i++) {
+        TK[0][i] = Key[0][i] ^ Tweak[i];
+        TK[1][i] = Key[1][i] ^ Tweak[i];
+        TK[2][i] = Key[0][i] ^ Tweak[Q[i]];
+        TK[3][i] = Key[1][i] ^ Tweak[Q[i]]; }
+        
+   // Encryption
+    for (int r = 0; r < 32; r++) {
+         // MixColumn
+        for (int i = 0; i < 4; i++) { 
+            Stt[i] ^= (Stt[i + 8] ^ Stt[i + 12]);
+            Stt[i + 4] ^= Stt[i + 12]; }
+            
+        // AddConstant
+        Stt[4] ^= RC4[r]; 
+        Stt[5] ^= RC3[r];
+
+        // AddTweakey
+        for (int i = 0; i < 16; i++) 
+            Stt[i] ^= TK[r % 4][i];
+
+        if (r != 31) {
+            int Temp[16];
+            // Permutation
+            for (int i = 0; i < 16; i++) 
+                Temp[P[i]] = Stt[i];
+                
+            // SBox
+            for (int i = 0; i < 16; i++) 
+                Stt[i] = S[Temp[i]]; 
+        }
+    }
+    
+    NibblesToBytes(Stt, out, 8);
+}

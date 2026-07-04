@@ -1,0 +1,27 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\.platformio\penv\Scripts\esptool.exe\__main__.py", line 4, in <module>
+  File "C:\.platformio\packages\tool-esptoolpy\esptool\__init__.py", line 41, in <module>
+^C    import rich_click as click
+  File "C:\.platformio\penv\Lib\site-packages\rich_click\__init__.py", line 16, in <module>
+    from click.core import Argument as Argument
+  File "C:\.platformio\penv\Lib\site-packages\click\__init__.py", line 10, in <module>
+    from .core import Argument as Argument
+  File "C:\.platformio\penv\Lib\site-packages\click\core.py", line 16, in <module>
+    from gettext import gettext as _
+  File "C:\Users\DELL LATITUDE\.platformio\python3\Lib\gettext.py", line 266, in <module>
+    class NullTranslations:
+KeyboardInterrupt
+^Cscons: *** [.pio\build\esp32h2-release-o3\FrameworkArduino\ColorFormat.c.o] Error 3221225786
+*** [.pio\build\esp32h2-release-o3\src\experiments.cpp.o] Error 3
+*** [.pio\build\esp32h2-release-o3\src\utils.cpp.o] Error 3
+*** [.pio\build\esp32h2-release-o3\src\iut\armv7m_small\permutations.c.o] Error 3
+*** [.pio\build\esp32h2-release-o3\src\experiment_size.cpp.o] Error 3
+*** [.pio\build\esp32h2-release-o3\src\iut\armv7m_small\hash.c.o] Error 3
+*** [.pio\build\esp32h2-release-o3\src\arduino_main.cpp.o] Error 3
+*** [.pio\build\esp32h2-release-o3\src\experiment_timing.cpp.o] Error 1
+*** [.pio\build\esp32h2-release-o3\src\experiment_genkat.cpp.o] Error 3
+*** [.pio\build\esp32h2-release-o3\bootloader.bin] Error 3221225786
+*** [.pio\build\esp32h2-release-o3\FrameworkArduino\Esp.cpp.o] Error 3
+AbortedByUser: Aborted by user

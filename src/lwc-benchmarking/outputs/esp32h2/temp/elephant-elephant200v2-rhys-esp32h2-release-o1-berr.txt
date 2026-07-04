@@ -1,0 +1,1 @@
+build.sh: line 383: platformio.exe: command not found

@@ -1,0 +1,18 @@
+Warning! `src_filter` configuration option in section [env] is deprecated and will be removed in the next release! Please use `build_src_filter` instead
+Processing uno-release-os (build_type: release; build_flags: "-DLWC_CONFIG=\"Os\"" "-DLWC_PLATFORM_UNO" "-DAVR_TICK_COUNTER_USE_32BIT"; platform: atmelavr; framework: arduino; board: uno; monitor_speed: 115200; upload_port: COM11; src_filter: +<*> -<iut/felicsv01/>)
+--------------------------------------------------------------------------------
+CONFIGURATION: https://docs.platformio.org/page/boards/atmelavr/uno.html
+PLATFORM: Atmel AVR (5.1.0) > Arduino Uno
+HARDWARE: ATMEGA328P 16MHz, 2KB RAM, 31.50KB Flash
+DEBUG: Current (avr-stub) External (avr-stub, simavr)
+PACKAGES: 
+ - framework-arduino-avr @ 5.2.0 
+ - toolchain-atmelavr @ 1.70300.191015 (7.3.0)
+LDF: Library Dependency Finder -> https://bit.ly/configure-pio-ldf
+LDF Modes: Finder ~ chain, Compatibility ~ soft
+Found 5 compatible libraries
+Scanning dependencies...
+No dependencies
+Building in release mode
+avr-g++ -o .pio\build\uno-release-os\firmware.elf -mmcu=atmega328p -Os -Wl,--gc-sections -flto -fuse-linker-plugin .pio\build\uno-release-os\src\arduino_main.cpp.o .pio\build\uno-release-os\src\experiment_genkat.cpp.o .pio\build\uno-release-os\src\experiment_size.cpp.o .pio\build\uno-release-os\src\experiment_timing.cpp.o .pio\build\uno-release-os\src\experiments.cpp.o .pio\build\uno-release-os\src\utils.cpp.o -L.pio\build\uno-release-os -Wl,--start-group .pio\build\uno-release-os\libFrameworkArduinoVariant.a .pio\build\uno-release-os\libFrameworkArduino.a -lm -Wl,--end-group
+

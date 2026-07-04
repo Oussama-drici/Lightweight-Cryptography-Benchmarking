@@ -45,12 +45,20 @@ void setup()
   // initialize LED digital pin as an output.
    pinMode(LED_BUILTIN, OUTPUT);
 
-   Serial.begin(9600);
+   Serial.begin(115200);
    Serial.println();
 
   // Wait for a few seconds before running the experiments in order to allow
-  // enonugh time for opening the terminal window if run from the IDE
+  // enough time for opening the terminal window if run from the IDE.
+  // On ESP32-H2/S3 (Windows+PlatformIO): the build script takes ~10s from
+  // upload start to monitor open (3s countdown + ~4s upload + 3s sleep).
+  // Fast ciphers (e.g., elephant200v2/rhys with Keccak-p[200]) complete in
+  // milliseconds, so we need a longer delay to avoid missing all output.
+#if defined(LWC_PLATFORM_ESP32H2) || defined(LWC_PLATFORM_ESP32S3)
+  stop_watch(15);
+#else
   stop_watch(5);
+#endif
 #endif  
 
   int ret = do_experiments();
